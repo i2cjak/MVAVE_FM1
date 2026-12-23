@@ -4,3 +4,10 @@
 	(condition "A.memberOfFootprint('U201')")
 	(constraint hole_size (min 0.2mm))
 )
+
+(rule "edge_connector_and_antenna_silk"
+	(condition "A.memberOfFootprint('J101') || A.memberOfFootprint('U201')")
+	(layer "F.Silkscreen")
+	(constraint edge_clearance (min 0mm))
+	(severity ignore)
+)
