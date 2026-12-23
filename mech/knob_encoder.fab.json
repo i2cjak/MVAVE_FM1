@@ -4,9 +4,9 @@
   "source": "knob_encoder.step",
   "qty": 4,
   "options": {
-    "process": "mjf",
-    "material": "pa12",
-    "color": "gray"
+    "process": "fdm",
+    "material": "pla",
+    "color": "red"
   },
   "features": {
     "volume_cm3": 1.404,

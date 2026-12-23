@@ -1,0 +1,31 @@
+{
+  "assembly": "mech/fm1_assembly.sc",
+  "date": "2026-12-22",
+  "bodies": 457,
+  "pairs_with_overlapping_boxes": 1151,
+  "pairs_intersected_exactly": 294,
+  "pairs_not_checked": 0,
+  "unintended_interferences": 0,
+  "intended": [
+    "8 x M2x8 screws in 1.7 mm pilot holes of the top shell",
+    "volume knob press fit on the knurled 6 mm shaft (0.05 mm per side)"
+  ],
+  "clearances_mm": {
+    "plungers_to_tact_switches (37)": 0.1,
+    "key mats and carrier feet to board": 0.13,
+    "encoder knob bore to shaft": 0.08,
+    "slider cap to shells": 0.15,
+    "button caps to top shell": 0.2,
+    "white keys to top shell": 0.22,
+    "black keys to white keys": 0.1,
+    "jack barrels to shells": 0.3,
+    "encoder bushings to top shell": 0.45,
+    "screws to board holes": 0.11
+  },
+  "overall_size_mm": [
+    161.5,
+    96.5,
+    31.1
+  ],
+  "body_height_mm": 18.2
+}

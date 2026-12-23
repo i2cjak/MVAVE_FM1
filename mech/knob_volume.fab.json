@@ -6,7 +6,7 @@
   "options": {
     "process": "mjf",
     "material": "pa12",
-    "color": "black"
+    "color": "gray"
   },
   "features": {
     "volume_cm3": 1.423,

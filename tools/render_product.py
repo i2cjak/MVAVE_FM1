@@ -9,8 +9,8 @@ bpy.ops.import_scene.gltf(filepath=os.path.join(ROOT, "mech/fm1_assembly.glb"))
 sc = bpy.context.scene
 MM = 0.001
 objs = [o for o in sc.objects if o.type == "MESH"]
-ENC = {"Bottom shell": ("#1b1c1f", .55), "Top shell": ("#26282c", .5), "White keymat": ("#e9e6de", .45), "Black keymat": ("#0c0c0d", .4),
-       "Display carrier": ("#3a3c40", .6), "Slider cap": ("#e2561f", .4), "Volume knob": ("#cfcfcb", .4), "Encoder knob": ("#e2561f", .4),
+ENC = {"Bottom shell": ("#17181a", .6), "Top shell": ("#17181a", .55), "White keymat": ("#e4e1d8", .5), "Black keymat": ("#08080a", .45),
+       "Display carrier": ("#17181a", .6), "Slider cap": ("#77797c", .5), "Volume knob": ("#77797c", .5), "Encoder knob": ("#b3140f", .4),
        "Display module": ("#050608", .15), "Speaker": ("#151515", .6), "Battery": ("#b9bdc4", .35), "Screw": ("#a9adb3", .25)}
 def srgb(h):
     c = [int(h[i:i + 2], 16) / 255 for i in (1, 3, 5)]
@@ -50,7 +50,7 @@ def strip(x0, x1, y0, y1, col, s=2.2):
     p.name = "Screen"; p.data.materials.append(mat("scr" + col, col, .5, emit=(col, s))); parts.setdefault("Screen", []).append(p)
 X0, Y0 = 9.4, 5.35
 strip(X0, X0 + 23.4, Y0, Y0 + 23.4, "#04121c", .5)
-strip(X0 + 1, X0 + 22.4, Y0 + 1, Y0 + 3.4, "#e2561f")
+strip(X0 + 1, X0 + 22.4, Y0 + 1, Y0 + 3.4, "#d8261c")
 for i, h in enumerate([15, 9, 12, 6, 10, 4]):
     c = ["#2fd3ff", "#2fd3ff", "#ffb02f", "#ffb02f", "#7dff8a", "#7dff8a"][i]
     for p in parts["Screen"][-1:]: pass
@@ -65,14 +65,14 @@ def lift(k, dz):
         w = o.matrix_world.copy(); w.translation.z += dz * MM; o.matrix_world = w
 C = Vector((78.25 * MM, -45.2 * MM, 3 * MM))
 # floor and light
-bpy.ops.mesh.primitive_plane_add(size=6, location=(C.x, C.y, -7.12 * MM)); floor = bpy.context.object
+bpy.ops.mesh.primitive_plane_add(size=60, location=(C.x, C.y, -7.12 * MM)); floor = bpy.context.object
 floor.data.materials.append(mat("Floor", "#c9ccd0", .6))
 def area(loc, size, power, col="#ffffff"):
     l = bpy.data.lights.new("a", "AREA"); l.size = size; l.energy = power; l.color = srgb(col)[:3]
     o = bpy.data.objects.new("a", l); sc.collection.objects.link(o); o.location = C + Vector(loc); o.rotation_euler = (C - o.location).to_track_quat("-Z", "Y").to_euler()
 area((-.35, .3, .5), .35, 9); area((.45, .15, .35), .3, 4, "#fff1e0"); area((.05, -.5, .45), .4, 4)
 w = bpy.data.worlds.new("w"); sc.world = w; w.use_nodes = True
-w.node_tree.nodes["Background"].inputs[0].default_value = (.75, .8, .88, 1); w.node_tree.nodes["Background"].inputs[1].default_value = .35
+w.node_tree.nodes["Background"].inputs[0].default_value = (.75, .8, .88, 1); w.node_tree.nodes["Background"].inputs[1].default_value = .5
 cam = bpy.data.objects.new("cam", bpy.data.cameras.new("cam")); sc.collection.objects.link(cam); sc.camera = cam
 sc.render.engine = "CYCLES"; sc.cycles.samples = 160; sc.cycles.use_denoising = True
 p = bpy.context.preferences.addons["cycles"].preferences
@@ -82,7 +82,7 @@ for t in ("OPTIX", "CUDA"):
         for d in p.devices: d.use = d.type == t
         sc.cycles.device = "GPU"; break
     except Exception as e: print("gpu", t, e)
-sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Medium High Contrast"; sc.view_settings.exposure = .3
+sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Medium High Contrast"; sc.view_settings.exposure = -.35
 sc.render.resolution_x, sc.render.resolution_y = 1920, 1200
 def shoot(name, loc, target, lens, res=None):
     cam.location = C + Vector(loc) * MM; t = C + Vector(target) * MM
