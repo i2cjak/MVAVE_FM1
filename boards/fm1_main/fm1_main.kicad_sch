@@ -133,7 +133,7 @@
 				(justify left top)
 			)
 		)
-		(pin "MIDI_RX" input
+		(pin "MIDI_RX" passive
 			(at 114.3 33.02 180)
 			(uuid "459ddea4-6c94-4bd9-a105-140685c9033d")
 			(effects
@@ -143,7 +143,7 @@
 				(justify left)
 			)
 		)
-		(pin "USB{D_P D_N}" bidirectional
+		(pin "USB{D_P D_N}" passive
 			(at 114.3 58.42 180)
 			(uuid "71204941-2bc8-496e-b8df-ad722113f493")
 			(effects
@@ -153,7 +153,7 @@
 				(justify left)
 			)
 		)
-		(pin "CC_SNS" input
+		(pin "CC_SNS" passive
 			(at 114.3 66.04 180)
 			(uuid "a397efb3-69ad-4147-a900-25a2906490f2")
 			(effects
@@ -163,7 +163,7 @@
 				(justify left)
 			)
 		)
-		(pin "VBAT_SNS" input
+		(pin "VBAT_SNS" passive
 			(at 114.3 73.66 180)
 			(uuid "4e371674-abf2-49c0-b2e5-99be66c871da")
 			(effects
@@ -173,7 +173,7 @@
 				(justify left)
 			)
 		)
-		(pin "I2S{MCLK BCLK LRCK DOUT}" output
+		(pin "I2S{MCLK BCLK LRCK DOUT}" passive
 			(at 177.8 33.02 0)
 			(uuid "6c723a47-ae13-43d8-8042-e5ba23698200")
 			(effects
@@ -183,7 +183,7 @@
 				(justify right)
 			)
 		)
-		(pin "HP_EN" output
+		(pin "HP_EN" passive
 			(at 177.8 40.64 0)
 			(uuid "ea970adf-4d38-4a49-acc6-dd4b646a08f6")
 			(effects
@@ -193,7 +193,7 @@
 				(justify right)
 			)
 		)
-		(pin "SPK_EN" output
+		(pin "SPK_EN" passive
 			(at 177.8 48.26 0)
 			(uuid "a715cf7b-5d8c-4792-96be-d7b1522a6678")
 			(effects
@@ -203,7 +203,7 @@
 				(justify right)
 			)
 		)
-		(pin "TFT{SCLK MOSI CS DC RST BL}" output
+		(pin "TFT{SCLK MOSI CS DC RST BL}" passive
 			(at 177.8 76.2 0)
 			(uuid "85fde61e-16b8-42f0-a4ff-af94d46c78b0")
 			(effects
@@ -213,7 +213,7 @@
 				(justify right)
 			)
 		)
-		(pin "KB{SCK MOSI MISO LATCH}" bidirectional
+		(pin "KB{SCK MOSI MISO LATCH}" passive
 			(at 177.8 93.98 0)
 			(uuid "a950770a-6fbd-4061-9bf7-480c040f10ac")
 			(effects
@@ -223,7 +223,7 @@
 				(justify right)
 			)
 		)
-		(pin "ENC{A1 B1 A2 B2 A3 B3 A4 B4}" input
+		(pin "ENC{A1 B1 A2 B2 A3 B3 A4 B4}" passive
 			(at 177.8 101.6 0)
 			(uuid "4d40cdc5-52ca-4ebd-9a7a-8d28182fb7cf")
 			(effects
@@ -233,7 +233,7 @@
 				(justify right)
 			)
 		)
-		(pin "VOL" input
+		(pin "VOL" passive
 			(at 177.8 109.22 0)
 			(uuid "e09c3f3b-bb7d-45f7-9d74-096cfad8dd76")
 			(effects
