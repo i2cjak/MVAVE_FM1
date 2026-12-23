@@ -660,6 +660,20 @@
         "wire_width": 6
       },
       {
+        "name": "I2S",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgb(20, 143, 119)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "Panel SPI",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgb(30, 132, 73)",
+        "tuning_profile": ""
+      },
+      {
         "name": "Power",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
@@ -684,19 +698,19 @@
     "netclass_patterns": [
       {
         "netclass": "Power",
-        "pattern": "VBUS"
+        "pattern": "*VBUS"
       },
       {
         "netclass": "Power",
-        "pattern": "VSYS"
+        "pattern": "*VSYS"
       },
       {
         "netclass": "Power",
-        "pattern": "VBAT"
+        "pattern": "*VBAT"
       },
       {
         "netclass": "Power",
-        "pattern": "VSW"
+        "pattern": "*VSW"
       },
       {
         "netclass": "Power",
@@ -704,11 +718,27 @@
       },
       {
         "netclass": "Power",
-        "pattern": "+3V3A"
+        "pattern": "*+3V3A"
       },
       {
         "netclass": "USB",
         "pattern": "*USB.*"
+      },
+      {
+        "netclass": "I2S",
+        "pattern": "*I2S.*"
+      },
+      {
+        "netclass": "I2S",
+        "pattern": "*I2S_*"
+      },
+      {
+        "netclass": "Panel SPI",
+        "pattern": "*TFT.*"
+      },
+      {
+        "netclass": "Panel SPI",
+        "pattern": "*KB.*"
       }
     ]
   },
