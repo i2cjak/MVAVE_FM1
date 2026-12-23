@@ -1,0 +1,6 @@
+(version 2)
+
+(rule "module_thermal_vias"
+	(condition "A.memberOfFootprint('U201')")
+	(constraint hole_size (min 0.2mm))
+)

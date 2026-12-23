@@ -4,20 +4,20 @@
 	(generator_version "10.99")
 	(footprint "Encoder_Bourns_PEC11R-4215F-S"
 		(layer "F.Cu")
-		(property "Reference" ""
+		(property "Reference" "REF**"
 			(at 0 0 0)
 			(layer "F.SilkS")
-			(uuid "85c3612b-90cf-426c-8744-38d4a7dd8037")
+			(uuid "570d3456-4301-425c-af04-f293403e0ba1")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "Encoder_Bourns_PEC11R-4215F-S"
 			(at 0 0 0)
 			(layer "F.Fab")
-			(uuid "58f19ec3-eac8-43f0-a1b4-281ebf93b708")
+			(uuid "98f8cd52-fe5f-49df-8938-bd8a2678fe4f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28,24 +28,87 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4579e8af-dfb4-4aeb-9b24-f3aea8411596")
+			(uuid "b2b18b85-5bf2-4b33-893d-4b726d325b3f")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Rotary encoder, dual channel, incremental quadrate outputs, with switch and MP Pin"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e94d1a8b-3e80-464f-a1cd-64e896ae9912")
+			(uuid "244c617f-7c50-4e8f-84b5-3a36155933ba")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
+		(property "MPN" "PEC11R-4215F-S0024"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3a8199f3-bd54-42f1-ad2f-6c332c45e724")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C143790"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dca3bb91-37f3-4e8c-bd22-2b836108072f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "PEC11R-4215F-S0024"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3a8199f3-bd54-42f1-ad2f-6c332c45e724")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Bourns"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "20db41ce-c7d7-4ba4-a4c2-0d21ea8c2164")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Field0" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(uuid "e0eeaec7-95f0-4d6d-9032-b239c51871ce")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property ki_fp_filters "RotaryEncoder*Switch*")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -6.35 -2.3)
@@ -55,7 +118,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "342003bb-b9a7-411e-b1d7-49d8ab49329f")
+			(uuid "c5074f43-f7fc-42c8-b18b-83af1421472c")
 		)
 		(fp_line
 			(start -6.35 2.3)
@@ -65,7 +128,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "1c5d19a4-b487-42d2-95cf-34b8e7bf61c1")
+			(uuid "2d582dd7-48eb-4d4d-8576-2ae8781b4846")
 		)
 		(fp_line
 			(start -6.35 6.8)
@@ -75,7 +138,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "d5ef75fc-e24e-4094-bc2a-806cd3aafeea")
+			(uuid "73a6a17c-2e07-4fc2-9de8-e3d0af58e5d3")
 		)
 		(fp_line
 			(start 3.75 6.8)
@@ -85,7 +148,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "25432829-ae29-45ef-93fe-391c4e1a1936")
+			(uuid "b6ffa2b5-81c8-4449-bff6-e6805fbaad69")
 		)
 		(fp_line
 			(start 6.35 -2.3)
@@ -95,7 +158,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "9fa6c003-95eb-469b-8d75-84bbc9f1d8ae")
+			(uuid "08699f80-f129-4924-905d-af2a4855ff9b")
 		)
 		(fp_line
 			(start 6.35 2.3)
@@ -105,7 +168,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "4f9614d2-f3bb-46ed-8ace-9b5f72c53f43")
+			(uuid "71ec83bc-d9d8-49dc-8e1d-c81e2b9296ac")
 		)
 		(fp_rect
 			(start -7.15 -8.2)
@@ -116,7 +179,7 @@
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "7c1266e6-51ca-4c0d-80aa-0b0016fedd2d")
+			(uuid "f02533e9-9cb3-4e2b-b9c9-6082f72237d0")
 		)
 		(fp_rect
 			(start -6.25 -6.7)
@@ -127,7 +190,7 @@
 			)
 			(fill no)
 			(layer "F.Fab")
-			(uuid "ee529fe9-62d7-4424-b742-341a1db87c1a")
+			(uuid "5b1de9c8-04d2-4cbb-9c9b-9308d7514c33")
 		)
 		(fp_circle
 			(center 0 0)
@@ -138,7 +201,7 @@
 			)
 			(fill no)
 			(layer "F.Fab")
-			(uuid "ecfdf0d6-5d25-45bb-96bf-1b99b6f06433")
+			(uuid "3b8dc50b-ff74-4795-b0fb-66c477e792b5")
 		)
 		(pad "A" thru_hole circle
 			(at -2.5 7.5)
@@ -146,7 +209,7 @@
 			(drill 1.1)
 			(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
 			(remove_unused_layers no)
-			(uuid "49edb5ed-45c1-4d24-818f-2a778aaed3a4")
+			(uuid "16e6698c-ce8d-4c69-87b3-8406ea01cba4")
 		)
 		(pad "B" thru_hole circle
 			(at 2.5 7.5)
@@ -154,7 +217,7 @@
 			(drill 1.1)
 			(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
 			(remove_unused_layers no)
-			(uuid "9f02e0aa-9d52-4823-9df5-08b6a677aaf8")
+			(uuid "d326df62-fb21-441b-972a-83db3f5eea0e")
 		)
 		(pad "C" thru_hole circle
 			(at 0 7.5)
@@ -162,23 +225,23 @@
 			(drill 1.1)
 			(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
 			(remove_unused_layers no)
-			(uuid "fec6f838-c5fb-4ba5-befd-70418a63cf8e")
+			(uuid "0e273226-e1e6-4ea0-b68d-1d7de1cb4bd7")
 		)
 		(pad "MP" thru_hole oval
 			(at -5.7 0)
-			(size 2.4 3.8)
-			(drill oval 1.4 2.8)
+			(size 2.8 3.6)
+			(drill oval 1.8 2.6)
 			(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
 			(remove_unused_layers no)
-			(uuid "9fd730e9-689c-475b-885b-e4c50e685c28")
+			(uuid "a7b384ac-ca57-4c72-94cf-71cc7c6c2f3d")
 		)
 		(pad "MP" thru_hole oval
 			(at 5.7 0)
-			(size 2.4 3.8)
-			(drill oval 1.4 2.8)
+			(size 2.8 3.6)
+			(drill oval 1.8 2.6)
 			(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
 			(remove_unused_layers no)
-			(uuid "22061fc9-7468-487c-89c0-5fcd9ac25444")
+			(uuid "571f305f-adaf-4b60-ba87-aa859e7ef4b9")
 		)
 		(pad "S1" thru_hole circle
 			(at -2.5 -7)
@@ -186,7 +249,7 @@
 			(drill 1.1)
 			(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
 			(remove_unused_layers no)
-			(uuid "b9de5320-7c82-44fc-8fe2-f2c453e8748a")
+			(uuid "1264f866-5073-4282-a90b-daa3684c4524")
 		)
 		(pad "S2" thru_hole circle
 			(at 2.5 -7)
@@ -194,7 +257,7 @@
 			(drill 1.1)
 			(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
 			(remove_unused_layers no)
-			(uuid "b9ed3af6-788e-46fc-a613-2be6108981de")
+			(uuid "ff30053c-6b77-4dd2-a178-0fa65f9a7210")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/3d/PEC11R-4215F.step"

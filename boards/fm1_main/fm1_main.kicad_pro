@@ -642,7 +642,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.15,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -651,7 +651,7 @@
         "microvia_drill": 0.1,
         "name": "Default",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": -1,
+        "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.2,
         "tuning_profile": "",
@@ -674,18 +674,39 @@
         "tuning_profile": ""
       },
       {
+        "clearance": 0.15,
         "name": "Power",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgb(192, 57, 43)",
-        "tuning_profile": ""
+        "track_width": 0.4,
+        "tuning_profile": "",
+        "via_diameter": 0.7,
+        "via_drill": 0.35
       },
       {
+        "clearance": 0.15,
+        "name": "Supply",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.3,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.15,
+        "diff_pair_gap": 0.15,
+        "diff_pair_width": 0.25,
         "name": "USB",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgb(108, 52, 131)",
-        "tuning_profile": ""
+        "track_width": 0.25,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3
       }
     ],
     "meta": {
@@ -696,6 +717,10 @@
     "net_colors": {},
     "netclass_assignments": {},
     "netclass_patterns": [
+      {
+        "netclass": "USB",
+        "pattern": "*USB.*"
+      },
       {
         "netclass": "Power",
         "pattern": "VBUS"
@@ -714,15 +739,35 @@
       },
       {
         "netclass": "Power",
-        "pattern": "+3V3"
+        "pattern": "/Power/BAT_IN"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "Net-(J102-Pin_1)"
       },
       {
         "netclass": "Power",
         "pattern": "+3V3A"
       },
       {
+        "netclass": "Power",
+        "pattern": "Net-(J302-Pin_*)"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "+3V3"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "GND"
+      },
+      {
         "netclass": "USB",
-        "pattern": "*USB.*"
+        "pattern": "/USB.*"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "Net-(J101-D*"
       }
     ]
   },
