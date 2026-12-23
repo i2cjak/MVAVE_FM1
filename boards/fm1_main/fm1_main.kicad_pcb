@@ -235,6 +235,7 @@
 		(path "/9c38a51b-0c89-4944-9fd1-070ca41b1c9e")
 		(sheetname "/")
 		(sheetfile "fm1_main.kicad_sch")
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -7766,7 +7767,7 @@
 		(path "/cb940018-7e05-4e13-b9a4-df8cced44c87")
 		(sheetname "/")
 		(sheetfile "fm1_main.kicad_sch")
-		(attr smd)
+		(attr smd exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -10064,6 +10065,7 @@
 		(path "/663e0114-d553-4330-8e0d-918f188a9a3a")
 		(sheetname "/")
 		(sheetfile "fm1_main.kicad_sch")
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -14138,6 +14140,7 @@
 		(path "/6edc9508-a278-4882-a9a6-2389d40d20bc")
 		(sheetname "/")
 		(sheetfile "fm1_main.kicad_sch")
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -20370,7 +20373,7 @@
 		(path "/2a7025cd-4969-4776-b00b-130067b520ae")
 		(sheetname "/")
 		(sheetfile "fm1_main.kicad_sch")
-		(attr smd)
+		(attr smd exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -29468,6 +29471,7 @@
 		(path "/26b4eaec-90f8-43bc-8abe-6448ad833130")
 		(sheetname "/")
 		(sheetfile "fm1_main.kicad_sch")
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -32236,6 +32240,7 @@
 		(path "/d6a8ead2-913a-429d-b6c5-b3d5836acf91")
 		(sheetname "/")
 		(sheetfile "fm1_main.kicad_sch")
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -36608,7 +36613,7 @@
 		(path "/1517c17e-0fc7-4cb2-80a4-0a5ab00c8604")
 		(sheetname "/")
 		(sheetfile "fm1_main.kicad_sch")
-		(attr smd)
+		(attr smd exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -48079,6 +48084,7 @@
 		(path "/b3c4a8cc-203a-4408-a3dc-59a0d686e0fe")
 		(sheetname "/")
 		(sheetfile "fm1_main.kicad_sch")
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -51453,6 +51459,7 @@
 		(path "/f7c39371-4a04-4c91-97bf-bf7001e75604")
 		(sheetname "/")
 		(sheetfile "fm1_main.kicad_sch")
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -55927,6 +55934,7 @@
 		(path "/fbc115c1-5688-42ee-95e4-d2359322663a")
 		(sheetname "/")
 		(sheetfile "fm1_main.kicad_sch")
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
