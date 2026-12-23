@@ -721,6 +721,18 @@
         "pattern": "*+3V3A"
       },
       {
+        "netclass": "USB",
+        "pattern": "*USB.*"
+      },
+      {
+        "netclass": "I2S",
+        "pattern": "*I2S.*"
+      },
+      {
+        "netclass": "I2S",
+        "pattern": "*I2S_*"
+      },
+      {
         "netclass": "Panel SPI",
         "pattern": "*TFT.*"
       },
