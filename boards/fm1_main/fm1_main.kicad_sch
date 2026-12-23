@@ -438,7 +438,7 @@
 				(justify left top)
 			)
 		)
-		(pin "KB{SCK MOSI MISO LATCH}" bidirectional
+		(pin "KB{SCK MOSI MISO LATCH}" passive
 			(at 223.52 93.98 180)
 			(uuid "055bcf50-e056-48b7-a373-08d9f8a47344")
 			(effects
@@ -448,7 +448,7 @@
 				(justify left)
 			)
 		)
-		(pin "ENC{A1 B1 A2 B2 A3 B3 A4 B4}" output
+		(pin "ENC{A1 B1 A2 B2 A3 B3 A4 B4}" passive
 			(at 223.52 101.6 180)
 			(uuid "6418a85b-a348-439e-8681-1130d76b372c")
 			(effects
@@ -458,7 +458,7 @@
 				(justify left)
 			)
 		)
-		(pin "VOL" output
+		(pin "VOL" passive
 			(at 223.52 109.22 180)
 			(uuid "2f6f524a-3533-4752-915d-591b16151906")
 			(effects
@@ -468,7 +468,7 @@
 				(justify left)
 			)
 		)
-		(pin "CHG_STAT" input
+		(pin "CHG_STAT" passive
 			(at 223.52 124.46 180)
 			(uuid "f3e6a281-fbf8-4187-8b57-ac381da3508c")
 			(effects
@@ -478,7 +478,7 @@
 				(justify left)
 			)
 		)
-		(pin "CHG_FAST" output
+		(pin "CHG_FAST" passive
 			(at 223.52 132.08 180)
 			(uuid "4cce51d8-78a1-472b-9691-90157cdbe592")
 			(effects
@@ -488,7 +488,7 @@
 				(justify left)
 			)
 		)
-		(pin "HP_DET" input
+		(pin "HP_DET" passive
 			(at 274.32 116.84 0)
 			(uuid "2a1c591f-1af5-4977-9900-4ffda2edcae9")
 			(effects
