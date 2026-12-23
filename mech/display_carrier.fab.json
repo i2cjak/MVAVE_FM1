@@ -1,0 +1,18 @@
+{
+  "kind": "3dp",
+  "name": "Display carrier",
+  "source": "display_carrier.step",
+  "qty": 1,
+  "options": {
+    "process": "mjf",
+    "material": "pa12",
+    "color": "black"
+  },
+  "features": {
+    "volume_cm3": 1.13,
+    "area_cm2": 20.07,
+    "size_x_mm": 31.2,
+    "size_y_mm": 28.2,
+    "size_z_mm": 7.25
+  }
+}

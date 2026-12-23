@@ -40,7 +40,7 @@ jobs = [
      "--ref-range-delimiter", "", "-o", raw_bom, SCH),
     ("sch", "export", "pdf", "-o", OUT / "fm1_main_schematic.pdf", SCH)]
 if "--no-step" not in sys.argv:
-    jobs.append(("pcb", "export", "step", "--force", "--subst-models", "--no-dnp", "-o", OUT / "fm1_main.step", PCB))
+    jobs.append(("pcb", "export", "step", "--force", "--subst-models", "--no-dnp", "--user-origin", "50x50mm", "-o", OUT / "fm1_main.step", PCB))
 with cf.ThreadPoolExecutor() as ex: list(ex.map(lambda a: cli(*a), jobs))
 
 # BOM: one line per orderable part (the key switches differ only in their note name)

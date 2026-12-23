@@ -1,0 +1,18 @@
+{
+  "kind": "3dp",
+  "name": "White key mat (16 keys on flexures)",
+  "source": "keymat_white.step",
+  "qty": 1,
+  "options": {
+    "process": "mjf",
+    "material": "pa12_glass",
+    "color": "white"
+  },
+  "features": {
+    "volume_cm3": 10.279,
+    "area_cm2": 154.54,
+    "size_x_mm": 154.5,
+    "size_y_mm": 35.4,
+    "size_z_mm": 10.45
+  }
+}

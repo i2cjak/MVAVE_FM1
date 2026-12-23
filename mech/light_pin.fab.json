@@ -1,0 +1,18 @@
+{
+  "kind": "3dp",
+  "name": "LED light pin",
+  "source": "light_pin.step",
+  "qty": 3,
+  "options": {
+    "process": "sla",
+    "material": "clear_resin",
+    "color": "transparent"
+  },
+  "features": {
+    "volume_cm3": 0.027,
+    "area_cm2": 0.62,
+    "size_x_mm": 7.9,
+    "size_y_mm": 2.6,
+    "size_z_mm": 2.6
+  }
+}

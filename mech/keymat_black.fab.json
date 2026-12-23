@@ -1,0 +1,18 @@
+{
+  "kind": "3dp",
+  "name": "Black key and button mat (11 keys, 10 buttons)",
+  "source": "keymat_black.step",
+  "qty": 1,
+  "options": {
+    "process": "mjf",
+    "material": "pa12",
+    "color": "black"
+  },
+  "features": {
+    "volume_cm3": 9.842,
+    "area_cm2": 152.27,
+    "size_x_mm": 154.5,
+    "size_y_mm": 38.1,
+    "size_z_mm": 13.45
+  }
+}

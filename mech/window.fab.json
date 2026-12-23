@@ -1,0 +1,18 @@
+{
+  "kind": "cnc",
+  "name": "Display window",
+  "source": "window.step",
+  "qty": 1,
+  "options": {
+    "material": "pmma",
+    "finish": "none",
+    "tolerance": "standard"
+  },
+  "features": {
+    "volume_cm3": 0.838,
+    "area_cm2": 17.88,
+    "size_x_mm": 29,
+    "size_y_mm": 29,
+    "size_z_mm": 1
+  }
+}

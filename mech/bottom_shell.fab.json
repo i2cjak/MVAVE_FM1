@@ -1,0 +1,18 @@
+{
+  "kind": "3dp",
+  "name": "Bottom shell",
+  "source": "bottom_shell.step",
+  "qty": 1,
+  "options": {
+    "process": "mjf",
+    "material": "pa12",
+    "color": "black"
+  },
+  "features": {
+    "volume_cm3": 36.743,
+    "area_cm2": 490.94,
+    "size_x_mm": 161.5,
+    "size_y_mm": 96.5,
+    "size_z_mm": 11.2
+  }
+}
