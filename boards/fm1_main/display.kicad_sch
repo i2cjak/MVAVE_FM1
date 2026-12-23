@@ -2526,8 +2526,8 @@
 				)
 			)
 		)
-		(property "Value" "TFT 1.3in 240x240"
-			(at 73.66 73.66 0)
+		(property "Value" "ER-TFT013-1"
+			(at 71.12 77.47 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects

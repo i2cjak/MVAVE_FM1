@@ -14218,25 +14218,23 @@
 		(dnp no)
 		(uuid "c20d4cbc-b8c3-464d-bc45-a7307df2d166")
 		(property "Reference" "Q104"
-			(at 81.28 188.595 0)
+			(at 76.2 182.88 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "AO3401A"
-			(at 81.28 190.5 0)
+			(at 76.2 185.42 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
