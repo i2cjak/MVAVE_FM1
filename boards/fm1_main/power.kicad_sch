@@ -9681,106 +9681,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Transistor_FET:AO3401A")
-		(lib_id "Transistor_FET:AO3401A")
-		(at 76.2 190.5 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "499f6de6-4cf2-4187-9b4b-3e6ea4012ba1")
-		(property "Reference" "Q104"
-			(at 81.28 188.595 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "AO3401A"
-			(at 81.28 190.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 76.2 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf"
-			(at 81.28 194.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "-4.0A Id, -30V Vds, P-Channel MOSFET, SOT-23"
-			(at 76.2 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "AO3401A"
-			(at 76.2 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(property "LCSC" "C15127"
-			(at 76.2 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(property "Manufacturer" "AOS"
-			(at 76.2 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(pin "1"
-			(uuid "2a293f03-38ae-4d90-9dd1-c799df688238")
-		)
-		(pin "2"
-			(uuid "de4e7ce1-a46a-4498-8ee6-65bafbe41cdd")
-		)
-		(pin "3"
-			(uuid "cf05e1b4-35a4-426e-adc1-b8164f3715a0")
-		)
-		(instances
-			(project "fm1_main"
-				(path "/d7668a66-afe7-44a0-b0e9-cfa86f0e7a50/5dde8abf-1203-4318-bd65-9bb5ce0afed2"
-					(reference "Q104")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 287.02 71.12 0)
@@ -14299,6 +14199,106 @@
 			(project "fm1_main"
 				(path "/d7668a66-afe7-44a0-b0e9-cfa86f0e7a50/5dde8abf-1203-4318-bd65-9bb5ce0afed2"
 					(reference "#PWR044")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "Transistor_FET:AO3401A")
+		(lib_id "Transistor_FET:AO3401A")
+		(at 76.2 190.5 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c20d4cbc-b8c3-464d-bc45-a7307df2d166")
+		(property "Reference" "Q104"
+			(at 81.28 188.595 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "AO3401A"
+			(at 81.28 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 76.2 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf"
+			(at 81.28 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "-4.0A Id, -30V Vds, P-Channel MOSFET, SOT-23"
+			(at 76.2 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "AO3401A"
+			(at 76.2 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "LCSC" "C15127"
+			(at 76.2 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "Manufacturer" "AOS"
+			(at 76.2 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(pin "1"
+			(uuid "72e96a8a-3f2a-490b-baaf-94197e36e895")
+		)
+		(pin "2"
+			(uuid "ab27fd90-b5a1-41b6-a6f7-04d23e48cfaf")
+		)
+		(pin "3"
+			(uuid "6751c310-54a0-465e-884d-60f026608553")
+		)
+		(instances
+			(project "fm1_main"
+				(path "/d7668a66-afe7-44a0-b0e9-cfa86f0e7a50/5dde8abf-1203-4318-bd65-9bb5ce0afed2"
+					(reference "Q104")
 					(unit 1)
 				)
 			)
