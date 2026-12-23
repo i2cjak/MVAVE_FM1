@@ -5,12 +5,13 @@
 	(footprint "Encoder_Bourns_PEC11R-4215F-S"
 		(layer "F.Cu")
 		(property "Reference" "REF**"
-			(at 0 0 0)
+			(at -3.225 10.7 0)
 			(layer "F.SilkS")
 			(uuid "570d3456-4301-425c-af04-f293403e0ba1")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -46,19 +47,6 @@
 				)
 			)
 		)
-		(property "MPN" "PEC11R-4215F-S0024"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "3a8199f3-bd54-42f1-ad2f-6c332c45e724")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "LCSC" "C143790"
 			(at 0 0 0)
 			(unlocked yes)
@@ -85,6 +73,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C143790"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dca3bb91-37f3-4e8c-bd22-2b836108072f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Manufacturer" "Bourns"
 			(at 0 0 0)
 			(unlocked yes)
@@ -101,7 +102,7 @@
 		(property "Field0" ""
 			(at 0 0 0)
 			(layer "F.SilkS")
-			(uuid "e0eeaec7-95f0-4d6d-9032-b239c51871ce")
+			(uuid "f862ec0e-f56e-4b8c-ada3-439c0a1e854f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -207,7 +208,7 @@
 			(at -2.5 7.5)
 			(size 1.8 1.8)
 			(drill 1.1)
-			(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(uuid "16e6698c-ce8d-4c69-87b3-8406ea01cba4")
 		)
@@ -215,7 +216,7 @@
 			(at 2.5 7.5)
 			(size 1.8 1.8)
 			(drill 1.1)
-			(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(uuid "d326df62-fb21-441b-972a-83db3f5eea0e")
 		)
@@ -223,7 +224,7 @@
 			(at 0 7.5)
 			(size 1.8 1.8)
 			(drill 1.1)
-			(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(uuid "0e273226-e1e6-4ea0-b68d-1d7de1cb4bd7")
 		)
@@ -231,7 +232,7 @@
 			(at -5.7 0)
 			(size 2.8 3.6)
 			(drill oval 1.8 2.6)
-			(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(uuid "a7b384ac-ca57-4c72-94cf-71cc7c6c2f3d")
 		)
@@ -239,7 +240,7 @@
 			(at 5.7 0)
 			(size 2.8 3.6)
 			(drill oval 1.8 2.6)
-			(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(uuid "571f305f-adaf-4b60-ba87-aa859e7ef4b9")
 		)
@@ -247,7 +248,7 @@
 			(at -2.5 -7)
 			(size 1.8 1.8)
 			(drill 1.1)
-			(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(uuid "1264f866-5073-4282-a90b-daa3684c4524")
 		)
@@ -255,14 +256,14 @@
 			(at 2.5 -7)
 			(size 1.8 1.8)
 			(drill 1.1)
-			(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(uuid "ff30053c-6b77-4dd2-a178-0fa65f9a7210")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/3d/PEC11R-4215F.step"
 			(offset
-				(xyz 0 -0.25 0)
+				(xyz 0 0 5.5)
 			)
 			(scale
 				(xyz 1 1 1)

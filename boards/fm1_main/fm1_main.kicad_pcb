@@ -10158,6 +10158,19 @@
 				)
 			)
 		)
+		(property "MPN" "RK09K1130A5R"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "90c7cba5-03dd-4ac1-aa93-80870f854284")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "LCSC" "C209779"
 			(at 0 0 0)
 			(unlocked yes)
@@ -10343,7 +10356,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/3d/RK09K1130A5R.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 9.8)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -14415,6 +14428,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C143790"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "91e9b851-80a5-4d0a-b677-338e9c6f227c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "MPN" "PEC11R-4215F-S0024"
 			(at 0 0 0)
 			(unlocked yes)
@@ -14632,7 +14658,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/3d/PEC11R-4215F.step"
 			(offset
-				(xyz 0 -0.25 0)
+				(xyz 0 0 5.5)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -19838,7 +19864,7 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW101"
-			(at 9.625 -1.831 180)
+			(at -4.9 -5.35 180)
 			(layer "F.SilkS")
 			(uuid "9e8d9375-7928-4317-9e6f-5c25ef4f4c05")
 			(effects
@@ -19877,6 +19903,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MSK12C02"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3cc2b9e1-4976-4755-aa78-52671ffc8838")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -19954,8 +19993,8 @@
 			(uuid "d24f88bd-3d3b-49e7-b99a-daeffdb9130d")
 		)
 		(fp_rect
-			(start -4.45 -2.85)
-			(end 4.45 1.7)
+			(start 4.45 1.7)
+			(end -4.45 -2.85)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -19965,19 +20004,8 @@
 			(uuid "9c2ca867-edcd-44b3-94a1-7712e1c77396")
 		)
 		(fp_rect
-			(start -3.35 -1.4)
-			(end 3.35 1.4)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "d1dc1f2c-bb37-4bb0-ad25-b2c3e76d4709")
-		)
-		(fp_rect
-			(start 0.15 1.4)
-			(end 1.45 2.85)
+			(start 1.45 2.85)
+			(end 0.15 1.4)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -19985,6 +20013,17 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "0938561d-7288-4d42-b899-dab3d6ff84d6")
+		)
+		(fp_rect
+			(start 3.35 1.4)
+			(end -3.35 -1.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "d1dc1f2c-bb37-4bb0-ad25-b2c3e76d4709")
 		)
 		(pad "" np_thru_hole circle
 			(at -1.5 0 180)
@@ -20060,7 +20099,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -22159,6 +22198,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C143790"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7d81d2a9-940b-4fe4-a5a9-66f41da9b7e2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "MPN" "PEC11R-4215F-S0024"
 			(at 0 0 0)
 			(unlocked yes)
@@ -22376,7 +22428,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/3d/PEC11R-4215F.step"
 			(offset
-				(xyz 0 -0.25 0)
+				(xyz 0 0 5.5)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -27972,7 +28024,7 @@
 			(scale 1 1)
 		)
 		(property "Reference" "J301"
-			(at 3.25 -4.549 0)
+			(at -6.2 6.15 0)
 			(layer "F.SilkS")
 			(uuid "0287ff3e-f2e8-4b61-90fc-718a00509a38")
 			(effects
@@ -28011,6 +28063,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PJ-327C-4A"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a0664bbe-4e99-4770-b7dc-0940c8bbba9b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -28170,7 +28235,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/3d/PJ-327C-4A.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 4.27 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -31307,6 +31372,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C910544"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "75173117-080b-42c5-9ca6-99b79130aab7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "KiLib_Generator" "package/no_lead"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -31879,7 +31957,7 @@
 			(uuid "339e6f98-cf53-495c-9cc3-f0422eba93b0")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/TQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -37417,6 +37495,19 @@
 				)
 			)
 		)
+		(property "MPN" "PJ-327C-4A"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "12788504-3e46-4cf1-bdfd-d86ec794352b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "LCSC" "C145813"
 			(at 0 0 0)
 			(unlocked yes)
@@ -37573,7 +37664,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/3d/PJ-327C-4A.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 4.27 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -40110,6 +40201,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C2908589"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "401d86a4-1eaf-4c32-832f-b502430fb040")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "LCSC Part" "C2908589"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -40535,7 +40639,7 @@
 			(uuid "06606dcf-bd00-4695-b263-063d4229115f")
 		)
 		(embedded_fonts no)
-		(model "/tmp/ref/ee/vend.3dshapes/FPC-SMD_24P-P0.50_JS_AFC42-S24FMA-1H.wrl"
+		(model "${KIPRJMOD}/3d/AFC42-S24FMA-1H.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -42009,6 +42113,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C54313"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "93fd6beb-95e1-4bba-9466-49a2e42f986c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "KiLib_Generator" "package/no_lead"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -42581,7 +42698,7 @@
 			(uuid "a56016de-6b43-4726-bbdf-b10744123aad")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/WQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -45452,7 +45569,7 @@
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U101"
-			(at 4.15 -0.275 270)
+			(at -1.75 -5.75 270)
 			(layer "F.SilkS")
 			(uuid "a4a5f170-0eb0-45ea-8b68-970d91c7bdf3")
 			(effects
@@ -47259,6 +47376,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C143790"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "693e0e2b-09a9-4aa6-ada8-10ed989cd4a5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "MPN" "PEC11R-4215F-S0024"
 			(at 0 0 0)
 			(unlocked yes)
@@ -47476,7 +47606,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/3d/PEC11R-4215F.step"
 			(offset
-				(xyz 0 -0.25 0)
+				(xyz 0 0 5.5)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -48986,6 +49116,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C165948"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7b12d2ee-e636-4cf9-8783-07a714f687fc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "MPN" "TYPE-C-31-M-12"
 			(at 0 0 180)
 			(unlocked yes)
@@ -49412,15 +49555,15 @@
 			(uuid "0cc1fe68-32c9-4471-a6bd-ca959d382ac7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step"
+		(model "${KIPRJMOD}/3d/TYPE-C-31-M-12.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 -1.05 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -50803,6 +50946,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C143790"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dca3bb91-37f3-4e8c-bd22-2b836108072f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "MPN" "PEC11R-4215F-S0024"
 			(at 0 0 0)
 			(unlocked yes)
@@ -51020,7 +51176,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/3d/PEC11R-4215F.step"
 			(offset
-				(xyz 0 -0.25 0)
+				(xyz 0 0 5.5)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -58457,6 +58613,7 @@
 		(effects
 			(font
 				(size 1 1)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -58467,6 +58624,7 @@
 		(effects
 			(font
 				(size 1 1)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -58477,6 +58635,7 @@
 		(effects
 			(font
 				(size 1 1)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -58487,6 +58646,7 @@
 		(effects
 			(font
 				(size 1 1)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -58497,6 +58657,7 @@
 		(effects
 			(font
 				(size 1 1)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -58507,6 +58668,7 @@
 		(effects
 			(font
 				(size 1 1)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -58517,6 +58679,7 @@
 		(effects
 			(font
 				(size 1 1)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -58527,6 +58690,7 @@
 		(effects
 			(font
 				(size 1 1)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -58537,6 +58701,7 @@
 		(effects
 			(font
 				(size 1 1)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -58547,6 +58712,7 @@
 		(effects
 			(font
 				(size 1 1)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -58557,6 +58723,7 @@
 		(effects
 			(font
 				(size 1 1)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -58567,6 +58734,7 @@
 		(effects
 			(font
 				(size 1 1)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -58577,6 +58745,7 @@
 		(effects
 			(font
 				(size 1 1)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -58587,6 +58756,7 @@
 		(effects
 			(font
 				(size 1 1)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -58597,6 +58767,7 @@
 		(effects
 			(font
 				(size 1 1)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -58607,6 +58778,7 @@
 		(effects
 			(font
 				(size 1 1)
+				(thickness 0.15)
 			)
 		)
 	)

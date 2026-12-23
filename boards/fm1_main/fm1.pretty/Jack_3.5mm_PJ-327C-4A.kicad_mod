@@ -4,20 +4,21 @@
 	(generator_version "10.99")
 	(footprint "Jack_3.5mm_PJ-327C-4A"
 		(layer "F.Cu")
-		(property "Reference" ""
-			(at 0 0 0)
+		(property "Reference" "REF**"
+			(at -7.15 -0.225 0)
 			(layer "F.SilkS")
-			(uuid "7115dbbe-b8e4-4fe8-92ba-69729f85ca32")
+			(uuid "f79145de-7c51-4b9c-872f-8588ccfaa8d9")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "Jack_3.5mm_PJ-327C-4A"
 			(at 0 0 0)
 			(layer "F.Fab")
-			(uuid "fd99d2c8-56dd-4a0d-a52a-878c2075436b")
+			(uuid "6e306bd9-c78d-43f7-84b5-a9473a174c06")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28,24 +29,87 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "87c1b19f-eeec-47ae-a15a-fa3d687a8b52")
+			(uuid "c66fa74c-8a38-4038-9a9d-a36ee3c91744")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Audio Jack, 3 Poles (Stereo / TRS), Switched T Pole (Normalling)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "03e00cb7-9841-46b5-b621-a970296df4a3")
+			(uuid "ad8efa77-c55a-41fa-b11d-f096957fe69e")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
+		(property "MPN" "PJ-327C-4A"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "12788504-3e46-4cf1-bdfd-d86ec794352b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C145813"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "66badee2-a015-4267-b04b-694026dd513c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "PJ-327C-4A"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "12788504-3e46-4cf1-bdfd-d86ec794352b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Korean Hroparts"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "831848ce-17be-4735-9d9a-fe8d86ec0e51")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Field0" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(uuid "662c619a-66b1-4fd6-9e09-f5edc9e5384e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property ki_fp_filters "Jack*")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -3.1 -3.1)
@@ -55,7 +119,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "e1a65c22-cfed-4652-b289-b346fdffc44d")
+			(uuid "374b3a1a-66c1-4688-8b03-ffd6a5c92813")
 		)
 		(fp_line
 			(start -3.1 5.6)
@@ -65,7 +129,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "21e9f34b-81db-49c3-8ea3-6f63f6b87b7d")
+			(uuid "b18e8be1-c9a0-4ea0-8e08-5fa1a7a7bf7e")
 		)
 		(fp_line
 			(start 3.1 -0.35)
@@ -75,7 +139,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "a5113de0-d336-4dd0-9090-f894fea4e8ad")
+			(uuid "4c6a1087-613a-41c3-a3e4-f192dab9946f")
 		)
 		(fp_rect
 			(start -5.05 -6.35)
@@ -86,7 +150,7 @@
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "e64dd53c-3a28-4bda-9f5e-1bc4db50d30a")
+			(uuid "9feb13f3-61b5-4ba3-a91b-09db6edfa5f1")
 		)
 		(fp_rect
 			(start -3 -6.3)
@@ -97,7 +161,7 @@
 			)
 			(fill no)
 			(layer "F.Fab")
-			(uuid "5714874b-33db-4b67-ae56-382746cf5a25")
+			(uuid "c1772ed5-cc0d-46a8-9bc9-85b5f019c183")
 		)
 		(fp_rect
 			(start -2.5 -8.8)
@@ -108,50 +172,50 @@
 			)
 			(fill no)
 			(layer "F.Fab")
-			(uuid "5affb3f2-555e-4c5d-942b-efd740373b4c")
+			(uuid "b7df4ded-7a14-4306-8b40-753859de3750")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -3.83)
 			(size 1.5 1.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "70322a33-69d6-4768-98c5-96b28325b031")
+			(uuid "2fc5479a-51df-4cb2-87e3-7291d61b91be")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 2.18)
 			(size 1.5 1.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "d7cff614-6e9c-4f8c-86e9-da63713b717a")
+			(uuid "c287aed1-c605-4e50-91a6-cf1b587e9bed")
 		)
 		(pad "R" smd rect
 			(at 3.4 -1.52)
 			(size 2.5 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(uuid "657a7dad-2af4-4aea-951d-a8fe3c56833d")
+			(uuid "33d847d8-0f2e-4138-a6f0-3cbdfedd2604")
 		)
 		(pad "S" smd rect
 			(at -3.4 -4.27)
 			(size 2.8 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(uuid "8dffc2b2-2c4d-429b-9c4e-3be6a223db58")
+			(uuid "6ba73811-2d0a-40f1-b0ed-4f6393c7db1c")
 		)
 		(pad "T" smd rect
 			(at -3.4 2.62)
 			(size 2.8 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(uuid "b1de1f50-2328-434c-a6b6-1200abdc2e17")
+			(uuid "b1abbb58-e1e3-445c-9cb1-bf865b1972f5")
 		)
 		(pad "TN" smd rect
 			(at 3.4 4.27)
 			(size 3 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(uuid "5dbba4f4-b56c-4a1a-b74f-1920f5424377")
+			(uuid "c72b62ed-d078-40f2-a9d6-c73b99ff5a2e")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/3d/PJ-327C-4A.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 4.27 0)
 			)
 			(scale
 				(xyz 1 1 1)
