@@ -543,7 +543,7 @@
 				(justify left top)
 			)
 		)
-		(pin "TFT{SCLK MOSI CS DC RST BL}" input
+		(pin "TFT{SCLK MOSI CS DC RST BL}" passive
 			(at 223.52 76.2 180)
 			(uuid "8bb4bbea-18a5-4857-884f-1981068a1252")
 			(effects
