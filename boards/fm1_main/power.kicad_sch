@@ -7465,7 +7465,6 @@
 		(uuid "f55c23a9-6dcb-4b5a-beda-c2f435820e83")
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 261.62 193.04 0)
 		(unit 1)
@@ -7503,6 +7502,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 261.62 193.04 0)
@@ -7531,18 +7535,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0402WGF1001TCE"
 			(at 261.62 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 261.62 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "8b979617-1346-469b-bd37-43b4861659f6")
@@ -7560,7 +7579,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 307.34 71.12 0)
 		(unit 1)
@@ -7598,6 +7616,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 307.34 71.12 0)
@@ -7626,18 +7649,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0402WGF9100TCE"
 			(at 307.34 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 307.34 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "134c204d-a271-49c6-90b5-95ca2eeb9681")
@@ -7655,7 +7693,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 360.68 200.66 0)
 		(unit 1)
@@ -7733,7 +7770,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 307.34 76.2 0)
 		(unit 1)
@@ -7811,7 +7847,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 149.86 60.96 0)
 		(unit 1)
@@ -7889,7 +7924,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 307.34 43.18 0)
 		(unit 1)
@@ -7967,7 +8001,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 360.68 195.58 0)
 		(unit 1)
@@ -8005,6 +8038,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 360.68 195.58 0)
@@ -8033,18 +8071,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "CL05A105KA5NQNC"
 			(at 360.68 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 360.68 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "c9174241-b8b7-436c-b118-92767a5b31ce")
@@ -8062,7 +8115,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 27.94 78.74 0)
 		(unit 1)
@@ -8140,7 +8192,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Power_Protection:USBLC6-2SC6")
 		(lib_id "Power_Protection:USBLC6-2SC6")
 		(at 68.58 53.34 0)
 		(unit 1)
@@ -8178,6 +8229,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
 			(at 69.85 61.595 0)
@@ -8207,18 +8263,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "USBLC6-2SC6"
 			(at 68.58 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "STMicroelectronics"
 			(at 68.58 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "d324ab65-be5a-4a88-a410-0891da90dcb7")
@@ -8248,7 +8319,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:VDD")
 		(lib_id "power:VDD")
 		(at 360.68 190.5 0)
 		(unit 1)
@@ -8326,7 +8396,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Zener_Small")
 		(lib_id "Device:D_Zener_Small")
 		(at 279.4 38.1 270)
 		(unit 1)
@@ -8364,6 +8433,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 279.4 38.1 90)
@@ -8392,18 +8466,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "SMF5.0A"
 			(at 279.4 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "hongjiacheng"
 			(at 279.4 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "fce1b80a-98b9-4852-9c4a-b5fd454cf12c")
@@ -8421,7 +8510,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:USB_C_Receptacle_USB2.0_16P")
 		(lib_id "Connector:USB_C_Receptacle_USB2.0_16P")
 		(at 27.94 53.34 0)
 		(unit 1)
@@ -8457,6 +8545,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
 			(at 31.75 53.34 0)
@@ -8485,18 +8578,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TYPE-C-31-M-12"
 			(at 27.94 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Korean Hroparts"
 			(at 27.94 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "A1"
 			(uuid "2a5b1e4a-8abe-4008-9762-25ec58ff3442")
@@ -8559,7 +8667,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_SPDT")
 		(lib_id "Switch:SW_SPDT")
 		(at 86.36 205.74 0)
 		(unit 1)
@@ -8595,6 +8702,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 86.36 213.36 0)
@@ -8623,18 +8735,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "MSK12C02"
 			(at 86.36 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "SHOU HAN"
 			(at 86.36 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "c972d420-ac4b-4478-8645-13208082d6db")
@@ -8655,7 +8782,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 119.38 63.5 0)
 		(unit 1)
@@ -8693,6 +8819,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 119.38 63.5 0)
@@ -8721,18 +8852,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0402WGF5101TCE"
 			(at 119.38 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 119.38 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "bcd2b6c3-eb52-4a5c-847c-f8b3d768c49b")
@@ -8750,7 +8896,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:PWR_FLAG")
 		(lib_id "power:PWR_FLAG")
 		(at 40.64 76.2 0)
 		(unit 1)
@@ -8828,7 +8973,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Transistor_FET:AO3401A")
 		(lib_id "Transistor_FET:AO3401A")
 		(at 91.44 190.5 0)
 		(mirror x)
@@ -8867,6 +9011,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf"
 			(at 96.52 194.31 0)
@@ -8896,18 +9045,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "AO3401A"
 			(at 91.44 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "AOS"
 			(at 91.44 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "5e83a906-d0b1-492d-a646-ff60c304f969")
@@ -8928,7 +9092,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 342.9 203.2 0)
 		(unit 1)
@@ -9006,7 +9169,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 111.76 205.74 0)
 		(unit 1)
@@ -9084,7 +9246,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:VBUS")
 		(lib_id "power:VBUS")
 		(at 292.1 33.02 0)
 		(unit 1)
@@ -9162,7 +9323,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 93.98 210.82 0)
 		(unit 1)
@@ -9240,7 +9400,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 147.32 124.46 0)
 		(unit 1)
@@ -9278,6 +9437,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 147.32 124.46 0)
@@ -9306,18 +9470,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0402WGF1003TCE"
 			(at 147.32 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 147.32 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "441d9434-4ec9-4012-979e-a101b7b20899")
@@ -9335,7 +9514,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 218.44 200.66 0)
 		(unit 1)
@@ -9413,7 +9591,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 355.6 55.88 0)
 		(unit 1)
@@ -9491,7 +9668,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 320.04 200.66 0)
 		(unit 1)
@@ -9569,7 +9745,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:PWR_FLAG")
 		(lib_id "power:PWR_FLAG")
 		(at 279.4 33.02 0)
 		(unit 1)
@@ -9647,7 +9822,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 287.02 71.12 0)
 		(unit 1)
@@ -9685,6 +9859,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 287.02 71.12 0)
@@ -9713,18 +9892,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0402WGF6802TCE"
 			(at 287.02 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 287.02 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "60f26e28-adce-4cf3-8e21-7f3eee250876")
@@ -9742,7 +9936,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 368.3 55.88 0)
 		(unit 1)
@@ -9820,7 +10013,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 149.86 55.88 0)
 		(unit 1)
@@ -9858,6 +10050,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 149.86 55.88 0)
@@ -9886,18 +10083,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "CL05B103KB5NNNC"
 			(at 149.86 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 149.86 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "3efd541d-0ccc-4219-9699-87600d24c53a")
@@ -9915,7 +10127,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 365.76 142.24 0)
 		(unit 1)
@@ -9993,7 +10204,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:VDD")
 		(lib_id "power:VDD")
 		(at 347.98 53.34 0)
 		(unit 1)
@@ -10071,7 +10281,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 195.58 198.12 0)
 		(unit 1)
@@ -10149,7 +10358,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:+3V3")
 		(lib_id "power:+3V3")
 		(at 236.22 187.96 0)
 		(unit 1)
@@ -10227,7 +10435,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:VDD")
 		(lib_id "power:VDD")
 		(at 320.04 190.5 0)
 		(unit 1)
@@ -10305,7 +10512,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 132.08 142.24 0)
 		(unit 1)
@@ -10343,6 +10549,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 132.08 142.24 0)
@@ -10371,18 +10582,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0402WGF1003TCE"
 			(at 132.08 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 132.08 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "c10de2b1-eee1-4537-b60d-0aebaea93f6b")
@@ -10400,7 +10626,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:LED_Small")
 		(lib_id "Device:LED_Small")
 		(at 48.26 132.08 0)
 		(unit 1)
@@ -10436,6 +10661,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 48.26 132.08 90)
@@ -10464,18 +10694,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "19-217/G7C-AN1P2/6T"
 			(at 48.26 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Everlight"
 			(at 48.26 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "af8c6d29-a945-4257-9394-0df5c7e8f2e6")
@@ -10493,7 +10738,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 124.46 200.66 0)
 		(unit 1)
@@ -10531,6 +10775,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 124.46 200.66 0)
@@ -10559,18 +10808,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "CL10A106KP8NNNC"
 			(at 124.46 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 124.46 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "f69116a8-2cda-4daa-b0d8-2752b6526178")
@@ -10588,7 +10852,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:VDD")
 		(lib_id "power:VDD")
 		(at 195.58 187.96 0)
 		(unit 1)
@@ -10666,7 +10929,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 365.76 137.16 0)
 		(unit 1)
@@ -10704,6 +10966,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 365.76 137.16 0)
@@ -10732,18 +10999,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "CL05B104KO5NNNC"
 			(at 365.76 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 365.76 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "80abb4d7-70a4-4983-9802-0c0cabef3ff5")
@@ -10761,7 +11043,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:Polyfuse_Small")
 		(lib_id "Device:Polyfuse_Small")
 		(at 233.68 121.92 90)
 		(unit 1)
@@ -10797,6 +11078,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 233.68 121.92 0)
@@ -10825,18 +11111,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "BSMD1206-200-12V"
 			(at 233.68 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "BHFUSE"
 			(at 233.68 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "ce0f6b8e-a5c3-46aa-bbd5-6415fd5a43b5")
@@ -10854,7 +11155,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 292.1 43.18 0)
 		(unit 1)
@@ -10932,7 +11232,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:VDD")
 		(lib_id "power:VDD")
 		(at 355.6 45.72 0)
 		(unit 1)
@@ -11010,7 +11309,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 119.38 48.26 0)
 		(unit 1)
@@ -11048,6 +11346,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 119.38 48.26 0)
@@ -11076,18 +11379,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0402WGF5101TCE"
 			(at 119.38 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 119.38 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "64fb4356-d24c-4dce-a473-aee20c013413")
@@ -11105,7 +11423,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 307.34 38.1 0)
 		(unit 1)
@@ -11143,6 +11460,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 307.34 38.1 0)
@@ -11171,18 +11493,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "CL05B104KO5NNNC"
 			(at 307.34 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 307.34 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "3e378bc6-1645-49a2-b5ad-48d993ae12a9")
@@ -11200,7 +11537,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 297.18 76.2 0)
 		(unit 1)
@@ -11278,7 +11614,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Transistor_FET:AO3400A")
 		(lib_id "Transistor_FET:AO3400A")
 		(at 144.78 137.16 0)
 		(unit 1)
@@ -11316,6 +11651,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf"
 			(at 149.86 140.97 0)
@@ -11345,18 +11685,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "AO3400A"
 			(at 144.78 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "AOS"
 			(at 144.78 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "46f0996f-75ae-4b0e-854f-c06a75b5fb8d")
@@ -11377,7 +11732,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:VDD")
 		(lib_id "power:VDD")
 		(at 68.58 121.92 0)
 		(unit 1)
@@ -11455,7 +11809,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:VBUS")
 		(lib_id "power:VBUS")
 		(at 68.58 45.72 0)
 		(unit 1)
@@ -11533,7 +11886,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Battery_Management:BQ24074RGT")
 		(lib_id "Battery_Management:BQ24074RGT")
 		(at 327.66 55.88 0)
 		(unit 1)
@@ -11571,6 +11923,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/bq24074.pdf"
 			(at 335.28 50.8 0)
@@ -11599,18 +11956,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "BQ24074RGTR"
 			(at 327.66 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Texas Instruments"
 			(at 327.66 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "1cae9549-ad55-43d1-9a46-bf4f48e3686f")
@@ -11673,7 +12045,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 254 144.78 0)
 		(unit 1)
@@ -11751,7 +12122,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 304.8 132.08 0)
 		(unit 1)
@@ -11829,7 +12199,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 327.66 73.66 0)
 		(unit 1)
@@ -11907,7 +12276,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 124.46 205.74 0)
 		(unit 1)
@@ -11985,7 +12353,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 274.32 129.54 90)
 		(unit 1)
@@ -12021,6 +12388,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 274.32 129.54 0)
@@ -12049,18 +12421,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0402WGF1003TCE"
 			(at 274.32 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 274.32 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "4d48a73d-9657-4f6b-b16d-b5676ce009d4")
@@ -12078,7 +12465,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 147.32 144.78 0)
 		(unit 1)
@@ -12156,7 +12542,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:VDD")
 		(lib_id "power:VDD")
 		(at 60.96 185.42 0)
 		(unit 1)
@@ -12234,7 +12619,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:LED_Small")
 		(lib_id "Device:LED_Small")
 		(at 48.26 121.92 0)
 		(unit 1)
@@ -12270,6 +12654,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 48.26 121.92 90)
@@ -12298,18 +12687,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "KT-0603R"
 			(at 48.26 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Hubei KENTO"
 			(at 48.26 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "1a73fc02-3972-43f9-976a-b9e6acf99a51")
@@ -12327,7 +12731,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 195.58 193.04 0)
 		(unit 1)
@@ -12365,6 +12768,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 195.58 193.04 0)
@@ -12393,18 +12801,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "CL10A106KP8NNNC"
 			(at 195.58 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 195.58 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "579367b1-172f-47fd-99de-a71a8406a040")
@@ -12422,7 +12845,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 360.68 76.2 0)
 		(unit 1)
@@ -12500,7 +12922,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 276.86 73.66 0)
 		(unit 1)
@@ -12578,7 +12999,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 48.26 142.24 0)
 		(unit 1)
@@ -12614,6 +13034,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 48.26 142.24 90)
@@ -12642,18 +13067,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 48.26 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 48.26 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "b7e79d39-7b83-4df7-811f-e77a6c9c363f")
@@ -12671,7 +13111,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:Thermistor_NTC")
 		(lib_id "Device:Thermistor_NTC")
 		(at 360.68 69.85 0)
 		(unit 1)
@@ -12709,6 +13148,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 360.68 68.58 0)
@@ -12737,18 +13181,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "SDNT1608X103F3435FTF"
 			(at 360.68 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Sunlord"
 			(at 360.68 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "965a0971-587d-41cc-8354-70bec35ef43c")
@@ -12766,7 +13225,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 297.18 71.12 0)
 		(unit 1)
@@ -12804,6 +13262,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 297.18 71.12 0)
@@ -12832,18 +13295,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0402WGF1201TCE"
 			(at 297.18 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 297.18 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "2ff1bddc-7ef0-41ca-be23-7cd34d758672")
@@ -12861,7 +13339,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 20.32 78.74 0)
 		(unit 1)
@@ -12939,7 +13416,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Transistor_FET:AO3401A")
 		(lib_id "Transistor_FET:AO3401A")
 		(at 254 124.46 90)
 		(unit 1)
@@ -12975,6 +13451,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf"
 			(at 259.08 128.27 0)
@@ -13004,18 +13485,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "AO3401A"
 			(at 254 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "AOS"
 			(at 254 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "6e4c998b-aaea-4aa2-9a46-37c35f34246a")
@@ -13036,7 +13532,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 373.38 195.58 0)
 		(unit 1)
@@ -13074,6 +13569,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 373.38 195.58 0)
@@ -13102,18 +13602,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "CL10A106KP8NNNC"
 			(at 373.38 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 373.38 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "3211036b-c303-4d9c-9d65-58a3dedf9d03")
@@ -13131,7 +13646,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Regulator_Linear:LP5907MFX-3.3")
 		(lib_id "Regulator_Linear:LP5907MFX-3.3")
 		(at 342.9 193.04 0)
 		(unit 1)
@@ -13167,6 +13681,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lp5907.pdf"
 			(at 342.9 180.34 0)
@@ -13195,18 +13714,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "LP5907MFX-3.3/NOPB"
 			(at 342.9 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Texas Instruments"
 			(at 342.9 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "2b98e6fd-7e36-4e9e-a631-a2da2a89c01f")
@@ -13233,7 +13767,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 76.2 187.96 0)
 		(unit 1)
@@ -13271,6 +13804,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 76.2 187.96 0)
@@ -13299,18 +13837,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0402WGF1003TCE"
 			(at 76.2 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 76.2 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "fd9fad84-be28-43dd-942b-87e17eef8af7")
@@ -13328,7 +13881,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 304.8 127 0)
 		(unit 1)
@@ -13366,6 +13918,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 304.8 127 0)
@@ -13394,18 +13951,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "CL10A106KP8NNNC"
 			(at 304.8 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 304.8 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "16c3c6e1-21f4-4b25-b886-b636dea3ab86")
@@ -13423,7 +13995,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:VDD")
 		(lib_id "power:VDD")
 		(at 304.8 121.92 0)
 		(unit 1)
@@ -13501,7 +14072,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 60.96 132.08 90)
 		(unit 1)
@@ -13537,6 +14107,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 60.96 132.08 0)
@@ -13565,18 +14140,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0402WGF1001TCE"
 			(at 60.96 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 60.96 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "f789d7a7-13f6-4cb5-9a8e-024cfe030daf")
@@ -13594,7 +14184,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 320.04 195.58 0)
 		(unit 1)
@@ -13632,6 +14221,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 320.04 195.58 0)
@@ -13660,18 +14254,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "CL05A105KA5NQNC"
 			(at 320.04 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 320.04 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "4436ed05-ce19-4f26-8085-eddb69a2478c")
@@ -13689,7 +14298,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 248.92 193.04 0)
 		(unit 1)
@@ -13727,6 +14335,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 248.92 193.04 0)
@@ -13755,18 +14368,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "CL05B104KO5NNNC"
 			(at 248.92 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 248.92 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "a511d64b-162d-4429-abef-60dc434993df")
@@ -13784,7 +14412,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:VBUS")
 		(lib_id "power:VBUS")
 		(at 50.8 38.1 0)
 		(unit 1)
@@ -13862,7 +14489,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 261.62 208.28 0)
 		(unit 1)
@@ -13940,7 +14566,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Regulator_Linear:TLV75733PDBV")
 		(lib_id "Regulator_Linear:TLV75733PDBV")
 		(at 218.44 190.5 0)
 		(unit 1)
@@ -13977,6 +14602,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv757p.pdf"
 			(at 218.44 189.23 0)
@@ -14005,18 +14635,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TLV75733PDBVR"
 			(at 218.44 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Texas Instruments"
 			(at 218.44 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "195602c5-2b0f-4aab-9af5-60c0e1d4346b")
@@ -14043,7 +14688,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 111.76 200.66 0)
 		(unit 1)
@@ -14081,6 +14725,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 111.76 200.66 0)
@@ -14109,18 +14758,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "CL10A106KP8NNNC"
 			(at 111.76 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 111.76 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "25474a5d-82ed-4912-89dc-18e501bbf3f7")
@@ -14138,7 +14802,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 279.4 43.18 0)
 		(unit 1)
@@ -14216,7 +14879,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:VDD")
 		(lib_id "power:VDD")
 		(at 147.32 119.38 0)
 		(unit 1)
@@ -14294,7 +14956,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:VDD")
 		(lib_id "power:VDD")
 		(at 353.06 121.92 0)
 		(unit 1)
@@ -14372,7 +15033,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 287.02 76.2 0)
 		(unit 1)
@@ -14450,7 +15110,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector_Generic:Conn_01x02")
 		(lib_id "Connector_Generic:Conn_01x02")
 		(at 218.44 121.92 0)
 		(mirror y)
@@ -14487,6 +15146,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 218.44 121.92 0)
@@ -14515,18 +15179,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "S2B-PH-K-S(LF)(SN)"
 			(at 218.44 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "JST"
 			(at 218.44 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "fa7b1bf7-2014-4cc6-94c1-adaf7c5413d1")
@@ -14544,7 +15223,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 355.6 50.8 0)
 		(unit 1)
@@ -14582,6 +15260,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 355.6 50.8 0)
@@ -14610,18 +15293,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "CL10A106KP8NNNC"
 			(at 355.6 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 355.6 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "a7301fe8-3bf3-4699-922f-59eea5766ce5")
@@ -14639,7 +15337,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 236.22 193.04 0)
 		(unit 1)
@@ -14677,6 +15374,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 236.22 193.04 0)
@@ -14705,18 +15407,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "CL10A106KP8NNNC"
 			(at 236.22 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 236.22 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "01bb9be5-6c08-484f-b505-00a493174ceb")
@@ -14734,7 +15451,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 254 139.7 0)
 		(unit 1)
@@ -14772,6 +15488,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 254 139.7 0)
@@ -14800,18 +15521,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0402WGF1003TCE"
 			(at 254 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 254 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "6a3ad2ca-e020-4ae2-8d53-868d32ff2f49")
@@ -14829,7 +15565,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 119.38 53.34 0)
 		(unit 1)
@@ -14907,7 +15642,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 132.08 147.32 0)
 		(unit 1)
@@ -14985,7 +15719,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Transistor_FET:AO3401A")
 		(lib_id "Transistor_FET:AO3401A")
 		(at 287.02 129.54 0)
 		(mirror x)
@@ -15024,6 +15757,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf"
 			(at 292.1 133.35 0)
@@ -15053,18 +15791,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "AO3401A"
 			(at 287.02 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "AOS"
 			(at 287.02 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "8b379b3a-d0f8-4a5d-811e-2479966d7f25")
@@ -15085,7 +15838,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 353.06 137.16 0)
 		(unit 1)
@@ -15123,6 +15875,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 353.06 137.16 0)
@@ -15151,18 +15908,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0402WGF1004TCE"
 			(at 353.06 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 353.06 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "4b8a2742-4bfa-43b0-a1fb-d23558162815")
@@ -15180,7 +15952,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 76.2 195.58 0)
 		(unit 1)
@@ -15218,6 +15989,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 76.2 195.58 0)
@@ -15246,18 +16022,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0402WGF1002TCE"
 			(at 76.2 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 76.2 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "fcbd82d9-af92-4b75-8b78-aa7dad9940aa")
@@ -15275,7 +16066,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 248.92 198.12 0)
 		(unit 1)
@@ -15353,7 +16143,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 119.38 68.58 0)
 		(unit 1)
@@ -15431,7 +16220,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 373.38 200.66 0)
 		(unit 1)
@@ -15509,7 +16297,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 292.1 38.1 0)
 		(unit 1)
@@ -15547,6 +16334,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 292.1 38.1 0)
@@ -15575,18 +16367,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "CL21A106KAYNNNE"
 			(at 292.1 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 292.1 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "e2735bcc-47f7-41b5-89c0-50126b41767b")
@@ -15604,7 +16411,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:LED_Small")
 		(lib_id "Device:LED_Small")
 		(at 261.62 203.2 90)
 		(unit 1)
@@ -15642,6 +16448,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 261.62 203.2 90)
@@ -15670,18 +16481,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "19-217/G7C-AN1P2/6T"
 			(at 261.62 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Everlight"
 			(at 261.62 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "fb7721d0-f103-4d87-8b61-7b3ad7a1ba8f")
@@ -15699,7 +16525,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 60.96 187.96 0)
 		(unit 1)
@@ -15737,6 +16562,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 60.96 187.96 0)
@@ -15765,18 +16595,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "CL05B104KO5NNNC"
 			(at 60.96 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 60.96 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "10ce0405-a25e-4e15-ac6a-94fe3e475bd3")
@@ -15794,7 +16639,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:VDD")
 		(lib_id "power:VDD")
 		(at 111.76 195.58 0)
 		(unit 1)
@@ -15872,7 +16716,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 226.06 127 0)
 		(unit 1)
@@ -15950,7 +16793,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 68.58 63.5 0)
 		(unit 1)
@@ -16028,7 +16870,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 368.3 50.8 0)
 		(unit 1)
@@ -16066,6 +16907,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 368.3 50.8 0)
@@ -16094,18 +16940,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "CL10A106KP8NNNC"
 			(at 368.3 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 368.3 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "af1ea56c-91f6-4ce0-966b-52dbce0db6ef")
@@ -16123,7 +16984,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 353.06 142.24 0)
 		(unit 1)
@@ -16201,7 +17061,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 132.08 43.18 90)
 		(unit 1)
@@ -16237,6 +17096,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 132.08 43.18 0)
@@ -16265,18 +17129,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0402WGF1003TCE"
 			(at 132.08 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 132.08 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "993e4bc0-b064-47e1-ab59-43fb7cfa2832")
@@ -16294,7 +17173,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 236.22 198.12 0)
 		(unit 1)
@@ -16372,7 +17250,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:PWR_FLAG")
 		(lib_id "power:PWR_FLAG")
 		(at 124.46 195.58 0)
 		(unit 1)
@@ -16450,7 +17327,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 60.96 121.92 90)
 		(unit 1)
@@ -16486,6 +17362,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 60.96 121.92 0)
@@ -16514,18 +17395,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0402WGF1001TCE"
 			(at 60.96 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 60.96 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "e925193b-067b-4c89-b468-0440276fd84f")
@@ -16543,7 +17439,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 353.06 127 0)
 		(unit 1)
@@ -16581,6 +17476,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 353.06 127 0)
@@ -16609,18 +17509,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0402WGF1004TCE"
 			(at 353.06 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 353.06 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "d042fd77-0654-4990-85cf-89536be20bbb")
@@ -16638,7 +17553,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 132.08 58.42 90)
 		(unit 1)
@@ -16674,6 +17588,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 132.08 58.42 0)
@@ -16702,18 +17621,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0402WGF1003TCE"
 			(at 132.08 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 132.08 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "bbae15d1-df50-41c3-832c-8e7b7b13eefa")

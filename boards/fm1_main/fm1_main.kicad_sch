@@ -511,15 +511,14 @@
 		(uuid "f3868f10-01a6-4ffa-9f42-fefb4fd8b989")
 	)
 	(symbol
-		(lib_name "Mechanical:Fiducial")
 		(lib_id "Mechanical:Fiducial")
 		(at 78.74 167.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "1517c17e-0fc7-4cb2-80a4-0a5ab00c8604")
 		(property "Reference" "FID1"
@@ -547,6 +546,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 78.74 167.64 0)
@@ -580,15 +584,14 @@
 		)
 	)
 	(symbol
-		(lib_name "Mechanical:MountingHole")
 		(lib_id "Mechanical:MountingHole")
 		(at 20.32 177.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "26b4eaec-90f8-43bc-8abe-6448ad833130")
 		(property "Reference" "H5"
@@ -616,6 +619,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 20.32 177.8 0)
@@ -649,15 +657,14 @@
 		)
 	)
 	(symbol
-		(lib_name "Mechanical:Fiducial")
 		(lib_id "Mechanical:Fiducial")
 		(at 93.98 167.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "2a7025cd-4969-4776-b00b-130067b520ae")
 		(property "Reference" "FID2"
@@ -685,6 +692,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 93.98 167.64 0)
@@ -718,15 +730,14 @@
 		)
 	)
 	(symbol
-		(lib_name "Mechanical:MountingHole")
 		(lib_id "Mechanical:MountingHole")
 		(at 45.72 167.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "663e0114-d553-4330-8e0d-918f188a9a3a")
 		(property "Reference" "H3"
@@ -754,6 +765,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 45.72 167.64 0)
@@ -787,15 +803,14 @@
 		)
 	)
 	(symbol
-		(lib_name "Mechanical:MountingHole")
 		(lib_id "Mechanical:MountingHole")
 		(at 58.42 177.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "6edc9508-a278-4882-a9a6-2389d40d20bc")
 		(property "Reference" "H8"
@@ -823,6 +838,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 58.42 177.8 0)
@@ -856,15 +876,14 @@
 		)
 	)
 	(symbol
-		(lib_name "Mechanical:MountingHole")
 		(lib_id "Mechanical:MountingHole")
 		(at 20.32 167.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "9c38a51b-0c89-4944-9fd1-070ca41b1c9e")
 		(property "Reference" "H1"
@@ -892,6 +911,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 20.32 167.64 0)
@@ -925,15 +949,14 @@
 		)
 	)
 	(symbol
-		(lib_name "Mechanical:MountingHole")
 		(lib_id "Mechanical:MountingHole")
 		(at 33.02 177.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "b3c4a8cc-203a-4408-a3dc-59a0d686e0fe")
 		(property "Reference" "H6"
@@ -961,6 +984,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 33.02 177.8 0)
@@ -994,15 +1022,14 @@
 		)
 	)
 	(symbol
-		(lib_name "Mechanical:Fiducial")
 		(lib_id "Mechanical:Fiducial")
 		(at 109.22 167.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "cb940018-7e05-4e13-b9a4-df8cced44c87")
 		(property "Reference" "FID3"
@@ -1030,6 +1057,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 109.22 167.64 0)
@@ -1063,15 +1095,14 @@
 		)
 	)
 	(symbol
-		(lib_name "Mechanical:MountingHole")
 		(lib_id "Mechanical:MountingHole")
 		(at 33.02 167.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "d6a8ead2-913a-429d-b6c5-b3d5836acf91")
 		(property "Reference" "H2"
@@ -1099,6 +1130,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 33.02 167.64 0)
@@ -1132,15 +1168,14 @@
 		)
 	)
 	(symbol
-		(lib_name "Mechanical:MountingHole")
 		(lib_id "Mechanical:MountingHole")
 		(at 45.72 177.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "f7c39371-4a04-4c91-97bf-bf7001e75604")
 		(property "Reference" "H7"
@@ -1168,6 +1203,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 45.72 177.8 0)
@@ -1201,15 +1241,14 @@
 		)
 	)
 	(symbol
-		(lib_name "Mechanical:MountingHole")
 		(lib_id "Mechanical:MountingHole")
 		(at 58.42 167.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "fbc115c1-5688-42ee-95e4-d2359322663a")
 		(property "Reference" "H4"
@@ -1237,6 +1276,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 58.42 167.64 0)

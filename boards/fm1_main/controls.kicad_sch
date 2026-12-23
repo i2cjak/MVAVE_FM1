@@ -7514,7 +7514,6 @@
 		(uuid "f5806d78-4d87-4795-99ff-09575d843eb8")
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 266.7 198.12 0)
 		(unit 1)
@@ -7592,7 +7591,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 558.8 127 0)
 		(unit 1)
@@ -7630,6 +7628,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 558.8 127 0)
@@ -7658,18 +7661,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "CL05B104KO5NNNC"
 			(at 558.8 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 558.8 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "18624fa5-3f09-4c3d-823f-46d018ffae51")
@@ -7687,7 +7705,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:RotaryEncoder_Switch_MP")
 		(lib_id "Device:RotaryEncoder_Switch_MP")
 		(at 487.68 114.3 0)
 		(unit 1)
@@ -7723,6 +7740,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 487.68 127 0)
@@ -7751,18 +7773,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "PEC11R-4215F-S0024"
 			(at 487.68 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Bourns"
 			(at 487.68 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "A"
 			(uuid "be13548c-f4c4-4ab5-841e-7cdabdaf5cdf")
@@ -7792,7 +7829,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 91.44 134.62 90)
 		(unit 1)
@@ -7830,6 +7866,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 91.44 134.62 90)
@@ -7858,18 +7899,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 91.44 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 91.44 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "ab36471d-b76a-4c3c-a9f6-0ba09b0f2f91")
@@ -7887,7 +7943,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 302.26 147.32 0)
 		(unit 1)
@@ -7925,6 +7980,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 302.26 147.32 0)
@@ -7953,18 +8013,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "CL05B104KO5NNNC"
 			(at 302.26 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 302.26 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "56373445-df1a-4aa4-97b6-5d1c54196598")
@@ -7982,7 +8057,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 160.02 83.82 0)
 		(unit 1)
@@ -8018,6 +8092,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 160.02 78.74 0)
@@ -8046,18 +8125,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 160.02 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 160.02 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "3bf62ff1-d927-45f7-93f0-23430e049ace")
@@ -8075,7 +8169,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 220.98 66.04 0)
 		(unit 1)
@@ -8111,6 +8204,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 220.98 60.96 0)
@@ -8139,18 +8237,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 220.98 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 220.98 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "052d6b80-13f5-43b4-b148-588589c8ce4e")
@@ -8168,7 +8281,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 129.54 101.6 0)
 		(unit 1)
@@ -8204,6 +8316,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 129.54 96.52 0)
@@ -8232,18 +8349,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 129.54 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 129.54 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "d9e187cc-fa6d-4a9a-a161-bdbc8012632f")
@@ -8261,7 +8393,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 68.58 137.16 0)
 		(unit 1)
@@ -8297,6 +8428,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 68.58 132.08 0)
@@ -8325,18 +8461,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 68.58 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 68.58 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "1852bc9d-7a5b-4a59-98a4-e850afc0bca7")
@@ -8354,7 +8505,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:+3V3")
 		(lib_id "power:+3V3")
 		(at 363.22 33.02 0)
 		(unit 1)
@@ -8432,7 +8582,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 160.02 154.94 0)
 		(unit 1)
@@ -8468,6 +8617,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 160.02 149.86 0)
@@ -8496,18 +8650,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 160.02 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 160.02 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "579e5e5e-4cf1-4815-bbd2-a94db92706e1")
@@ -8525,7 +8694,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 462.28 35.56 0)
 		(unit 1)
@@ -8563,6 +8731,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 462.28 35.56 0)
@@ -8591,18 +8764,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "CL05B103KB5NNNC"
 			(at 462.28 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 462.28 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "56ab0a33-4445-4b7a-82f4-e34c02a27cfd")
@@ -8620,7 +8808,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 152.4 134.62 90)
 		(unit 1)
@@ -8658,6 +8845,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 152.4 134.62 90)
@@ -8686,18 +8878,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 152.4 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 152.4 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "bd071c4a-2f0f-48cc-a956-a5573f96365e")
@@ -8715,7 +8922,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:RotaryEncoder_Switch_MP")
 		(lib_id "Device:RotaryEncoder_Switch_MP")
 		(at 487.68 40.64 0)
 		(unit 1)
@@ -8751,6 +8957,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 487.68 53.34 0)
@@ -8779,18 +8990,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "PEC11R-4215F-S0024"
 			(at 487.68 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Bourns"
 			(at 487.68 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "A"
 			(uuid "0b89db41-2651-4371-b2f5-fc6cfd07d1d6")
@@ -8820,7 +9046,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 152.4 63.5 90)
 		(unit 1)
@@ -8858,6 +9083,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 152.4 63.5 90)
@@ -8886,18 +9116,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 152.4 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 152.4 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "f026c9bc-7c8f-4211-8385-44407346c177")
@@ -8915,7 +9160,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 129.54 137.16 0)
 		(unit 1)
@@ -8951,6 +9195,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 129.54 132.08 0)
@@ -8979,18 +9228,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 129.54 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 129.54 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "24a821b2-6009-431e-81a8-f1566d8f6816")
@@ -9008,7 +9272,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:+3V3")
 		(lib_id "power:+3V3")
 		(at 281.94 142.24 0)
 		(unit 1)
@@ -9086,7 +9349,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 190.5 66.04 0)
 		(unit 1)
@@ -9122,6 +9384,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 190.5 60.96 0)
@@ -9150,18 +9417,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 190.5 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 190.5 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "ff45c7a0-e8bb-4352-a22f-0c22fcbb5c5f")
@@ -9179,7 +9461,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 190.5 101.6 0)
 		(unit 1)
@@ -9215,6 +9496,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 190.5 96.52 0)
@@ -9243,18 +9529,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 190.5 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 190.5 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "9e58a76c-24e4-4f1b-a91e-268bb8a39a30")
@@ -9272,7 +9573,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 38.1 101.6 0)
 		(unit 1)
@@ -9308,6 +9608,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 38.1 96.52 0)
@@ -9336,18 +9641,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 38.1 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 38.1 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "98823824-b928-4433-9041-2a28bed41009")
@@ -9365,7 +9685,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 99.06 119.38 0)
 		(unit 1)
@@ -9401,6 +9720,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 99.06 114.3 0)
@@ -9429,18 +9753,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 99.06 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 99.06 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "75edf71d-0fe1-47ac-9461-2ad632616ee9")
@@ -9458,7 +9797,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 182.88 99.06 90)
 		(unit 1)
@@ -9496,6 +9834,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 182.88 99.06 90)
@@ -9524,18 +9867,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 182.88 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 182.88 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "4330d492-5daa-4913-a0be-2c7ef3218f56")
@@ -9553,7 +9911,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:RotaryEncoder_Switch_MP")
 		(lib_id "Device:RotaryEncoder_Switch_MP")
 		(at 383.54 190.5 0)
 		(unit 1)
@@ -9589,6 +9946,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 383.54 203.2 0)
@@ -9617,18 +9979,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "PEC11R-4215F-S0024"
 			(at 383.54 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Bourns"
 			(at 383.54 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "A"
 			(uuid "6ae16ef6-9a69-4b57-87b3-547cda7256bc")
@@ -9658,7 +10035,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 269.24 71.12 0)
 		(unit 1)
@@ -9736,7 +10112,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 462.28 185.42 0)
 		(unit 1)
@@ -9774,6 +10149,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 462.28 185.42 0)
@@ -9802,18 +10182,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "CL05B103KB5NNNC"
 			(at 462.28 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 462.28 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "8c95a97e-97fe-4334-8484-d841d9785ea2")
@@ -9831,7 +10226,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 368.3 190.5 0)
 		(unit 1)
@@ -9909,7 +10303,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 358.14 190.5 0)
 		(unit 1)
@@ -9987,7 +10380,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 152.4 99.06 90)
 		(unit 1)
@@ -10025,6 +10417,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 152.4 99.06 90)
@@ -10053,18 +10450,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 152.4 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 152.4 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "20152a78-35ce-452c-a41d-c8db7fc023a7")
@@ -10082,7 +10494,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:+3V3")
 		(lib_id "power:+3V3")
 		(at 335.28 33.02 0)
 		(unit 1)
@@ -10160,7 +10571,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:+3V3")
 		(lib_id "power:+3V3")
 		(at 391.16 33.02 0)
 		(unit 1)
@@ -10238,7 +10648,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 462.28 109.22 0)
 		(unit 1)
@@ -10276,6 +10685,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 462.28 109.22 0)
@@ -10304,18 +10718,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "CL05B103KB5NNNC"
 			(at 462.28 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 462.28 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "7bc1e698-bdab-4f74-b857-5719bbe8e3ac")
@@ -10333,7 +10762,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:+3V3")
 		(lib_id "power:+3V3")
 		(at 546.1 115.57 0)
 		(unit 1)
@@ -10411,7 +10839,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 91.44 99.06 90)
 		(unit 1)
@@ -10449,6 +10876,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 91.44 99.06 90)
@@ -10477,18 +10909,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 91.44 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 91.44 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "f30df108-a4e7-4bc2-82af-b592273d5a4f")
@@ -10506,7 +10953,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 462.28 40.64 0)
 		(unit 1)
@@ -10584,7 +11030,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 68.58 101.6 0)
 		(unit 1)
@@ -10620,6 +11065,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 68.58 96.52 0)
@@ -10648,18 +11098,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 68.58 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 68.58 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "b2f5e97a-9c85-4e35-b79b-26edc857386d")
@@ -10677,7 +11142,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 182.88 63.5 90)
 		(unit 1)
@@ -10715,6 +11179,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 182.88 63.5 90)
@@ -10743,18 +11212,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 182.88 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 182.88 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "6d02b376-b4ba-4808-b272-57453d63561b")
@@ -10772,7 +11256,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 60.96 99.06 90)
 		(unit 1)
@@ -10810,6 +11293,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 60.96 99.06 90)
@@ -10838,18 +11326,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 60.96 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 60.96 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "217f30d7-ad59-4e73-aa35-c1ccbc7be358")
@@ -10867,7 +11370,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 99.06 83.82 0)
 		(unit 1)
@@ -10903,6 +11405,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 99.06 78.74 0)
@@ -10931,18 +11438,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 99.06 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 99.06 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "31c0d0a3-6898-4774-999a-f592289bd29e")
@@ -10960,7 +11482,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 38.1 119.38 0)
 		(unit 1)
@@ -10996,6 +11517,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 38.1 114.3 0)
@@ -11024,18 +11550,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 38.1 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 38.1 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "40b6d1ab-7e28-4662-a000-708da1a7c676")
@@ -11053,7 +11594,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 462.28 114.3 0)
 		(unit 1)
@@ -11131,7 +11671,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 358.14 208.28 0)
 		(unit 1)
@@ -11169,6 +11708,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 358.14 208.28 0)
@@ -11197,18 +11741,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "CL05B103KB5NNNC"
 			(at 358.14 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 358.14 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "f8e4f531-4910-46b1-a6e3-53e032416691")
@@ -11226,7 +11785,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 190.5 137.16 0)
 		(unit 1)
@@ -11262,6 +11820,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 190.5 132.08 0)
@@ -11290,18 +11853,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 190.5 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 190.5 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "b991c218-2369-469d-9917-c8965c2421c1")
@@ -11319,7 +11897,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 30.48 81.28 90)
 		(unit 1)
@@ -11357,6 +11934,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 30.48 81.28 90)
@@ -11385,18 +11967,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 30.48 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 30.48 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "410b488b-cb12-4f67-85c5-38696f88c6df")
@@ -11414,7 +12011,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 60.96 134.62 90)
 		(unit 1)
@@ -11452,6 +12048,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 60.96 134.62 90)
@@ -11480,18 +12081,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 60.96 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 60.96 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "96e05347-6a31-4779-9a2f-849471d9ea87")
@@ -11509,7 +12125,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 99.06 101.6 0)
 		(unit 1)
@@ -11545,6 +12160,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 99.06 96.52 0)
@@ -11573,18 +12193,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 99.06 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 99.06 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "ddfe1cd9-e889-440d-a1e5-f0df51e310bf")
@@ -11602,7 +12237,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 99.06 154.94 0)
 		(unit 1)
@@ -11638,6 +12272,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 99.06 149.86 0)
@@ -11666,18 +12305,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 99.06 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 99.06 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "7a9be349-914a-4f09-91cc-09e3b556e174")
@@ -11695,7 +12349,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Pack04")
 		(lib_id "Device:R_Pack04")
 		(at 391.16 40.64 0)
 		(unit 1)
@@ -11733,6 +12386,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 391.16 40.64 0)
@@ -11761,18 +12419,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "4D03WGJ0103T5E"
 			(at 391.16 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 391.16 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "a5e3b30a-135f-467b-881c-879523ade282")
@@ -11808,7 +12481,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:RotaryEncoder_Switch_MP")
 		(lib_id "Device:RotaryEncoder_Switch_MP")
 		(at 487.68 190.5 0)
 		(unit 1)
@@ -11844,6 +12516,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 487.68 203.2 0)
@@ -11872,18 +12549,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "PEC11R-4215F-S0024"
 			(at 487.68 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Bourns"
 			(at 487.68 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "A"
 			(uuid "ba98fcc2-cf2c-4553-b9c8-45a375f14bba")
@@ -11913,7 +12605,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 505.46 48.26 0)
 		(unit 1)
@@ -11949,6 +12640,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 505.46 48.26 90)
@@ -11977,18 +12673,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 505.46 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 505.46 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "5b5b9fa5-a539-430b-8d66-c8ee7910b3f3")
@@ -12006,7 +12717,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 152.4 81.28 90)
 		(unit 1)
@@ -12044,6 +12754,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 152.4 81.28 90)
@@ -12072,18 +12787,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 152.4 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 152.4 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "ba3ed751-6f6f-4bcd-9a9d-7c1533b383d9")
@@ -12101,7 +12831,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 281.94 83.82 0)
 		(unit 1)
@@ -12179,7 +12908,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 152.4 116.84 90)
 		(unit 1)
@@ -12217,6 +12945,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 152.4 116.84 90)
@@ -12245,18 +12978,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 152.4 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 152.4 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "3b4bce85-d240-42ec-9e41-3fd9cb85862f")
@@ -12274,7 +13022,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 68.58 66.04 0)
 		(unit 1)
@@ -12310,6 +13057,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 68.58 60.96 0)
@@ -12338,18 +13090,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 68.58 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 68.58 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "645199c6-1e57-4903-addb-2a4895f0e7bb")
@@ -12367,7 +13134,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Pack04")
 		(lib_id "Device:R_Pack04")
 		(at 335.28 40.64 0)
 		(unit 1)
@@ -12405,6 +13171,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 335.28 40.64 0)
@@ -12433,18 +13204,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "4D03WGJ0103T5E"
 			(at 335.28 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 335.28 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "9d19924b-b747-4f51-914a-d3ba9fbd0a58")
@@ -12480,7 +13266,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 281.94 205.74 0)
 		(unit 1)
@@ -12558,7 +13343,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 160.02 119.38 0)
 		(unit 1)
@@ -12594,6 +13378,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 160.02 114.3 0)
@@ -12622,18 +13411,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 160.02 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 160.02 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "91a2d0e5-3c98-46b5-a162-bc2a9a990788")
@@ -12651,7 +13455,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 538.48 124.46 0)
 		(unit 1)
@@ -12729,7 +13532,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:+3V3")
 		(lib_id "power:+3V3")
 		(at 251.46 60.96 0)
 		(unit 1)
@@ -12807,7 +13609,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 121.92 63.5 90)
 		(unit 1)
@@ -12845,6 +13646,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 121.92 63.5 90)
@@ -12873,18 +13679,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 121.92 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 121.92 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "5472be77-96a1-4180-b3ad-f50370fdcef9")
@@ -12902,7 +13723,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 182.88 152.4 90)
 		(unit 1)
@@ -12940,6 +13760,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 182.88 152.4 90)
@@ -12968,18 +13793,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 182.88 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 182.88 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "91c42551-2241-47e8-8128-570eb41e1fe7")
@@ -12997,7 +13837,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 68.58 119.38 0)
 		(unit 1)
@@ -13033,6 +13872,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 68.58 114.3 0)
@@ -13061,18 +13905,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 68.58 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 68.58 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "ec074187-d9f4-4539-b7b4-655b7e5542a2")
@@ -13090,7 +13949,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 121.92 99.06 90)
 		(unit 1)
@@ -13128,6 +13986,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 121.92 99.06 90)
@@ -13156,18 +14019,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 121.92 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 121.92 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "f41b6aac-b307-4364-b5c4-61dfc90d53fb")
@@ -13185,7 +14063,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 38.1 154.94 0)
 		(unit 1)
@@ -13221,6 +14098,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 38.1 149.86 0)
@@ -13249,18 +14131,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 38.1 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 38.1 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "550c35b9-96c7-48e2-a8bf-379236759e53")
@@ -13278,7 +14175,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 30.48 99.06 90)
 		(unit 1)
@@ -13316,6 +14212,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 30.48 99.06 90)
@@ -13344,18 +14245,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 30.48 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 30.48 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "d1cf6cbd-a955-496a-8c52-4a53bf4f2f78")
@@ -13373,7 +14289,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 38.1 137.16 0)
 		(unit 1)
@@ -13409,6 +14324,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 38.1 132.08 0)
@@ -13437,18 +14357,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 38.1 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 38.1 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "1650073e-277f-4ae7-b3c2-25502c9b72d4")
@@ -13466,7 +14401,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 472.44 40.64 0)
 		(unit 1)
@@ -13544,7 +14478,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 60.96 63.5 90)
 		(unit 1)
@@ -13582,6 +14515,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 60.96 63.5 90)
@@ -13610,18 +14548,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 60.96 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 60.96 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "695430f6-f3b6-4fdd-9032-56ad9e64ba60")
@@ -13639,7 +14592,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 182.88 116.84 90)
 		(unit 1)
@@ -13677,6 +14629,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 182.88 116.84 90)
@@ -13705,18 +14662,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 182.88 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 182.88 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "11105453-2b5d-42c4-b4ab-183bdfc2fda0")
@@ -13734,7 +14706,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 190.5 83.82 0)
 		(unit 1)
@@ -13770,6 +14741,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 190.5 78.74 0)
@@ -13798,18 +14774,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 190.5 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 190.5 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "e6aa0bba-fcef-4bf0-b1f3-fc671f607baf")
@@ -13827,7 +14818,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 152.4 152.4 90)
 		(unit 1)
@@ -13865,6 +14855,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 152.4 152.4 90)
@@ -13893,18 +14888,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 152.4 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 152.4 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "ef956368-6ef9-479e-bba3-8a072b105332")
@@ -13922,7 +14932,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 160.02 101.6 0)
 		(unit 1)
@@ -13958,6 +14967,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 160.02 96.52 0)
@@ -13986,18 +15000,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 160.02 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 160.02 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "d4c563b4-3bad-442f-82a9-6c30dff1160f")
@@ -14015,7 +15044,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 487.68 200.66 0)
 		(unit 1)
@@ -14093,7 +15121,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 91.44 81.28 90)
 		(unit 1)
@@ -14131,6 +15158,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 91.44 81.28 90)
@@ -14159,18 +15191,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 91.44 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 91.44 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "c45898d9-2842-43f9-8657-9e1c836d0437")
@@ -14188,7 +15235,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 121.92 116.84 90)
 		(unit 1)
@@ -14226,6 +15272,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 121.92 116.84 90)
@@ -14254,18 +15305,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 121.92 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 121.92 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "98f1ed4f-15c0-46fc-825f-9eabba1cb1e1")
@@ -14283,7 +15349,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 462.28 132.08 0)
 		(unit 1)
@@ -14321,6 +15386,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 462.28 132.08 0)
@@ -14349,18 +15419,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "CL05B103KB5NNNC"
 			(at 462.28 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 462.28 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "1b3bd5a6-f989-424c-9cd5-41ef1e120123")
@@ -14378,7 +15463,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 99.06 137.16 0)
 		(unit 1)
@@ -14414,6 +15498,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 99.06 132.08 0)
@@ -14442,18 +15531,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 99.06 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 99.06 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "8d3a19e6-3e6d-4fbc-9715-f0610a6b29dd")
@@ -14471,7 +15575,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 358.14 213.36 0)
 		(unit 1)
@@ -14549,7 +15652,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 121.92 81.28 90)
 		(unit 1)
@@ -14587,6 +15689,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 121.92 81.28 90)
@@ -14615,18 +15722,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 121.92 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 121.92 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "c75113ec-e59a-4df2-af00-4e89f347f050")
@@ -14644,7 +15766,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 462.28 208.28 0)
 		(unit 1)
@@ -14682,6 +15803,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 462.28 208.28 0)
@@ -14710,18 +15836,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "CL05B103KB5NNNC"
 			(at 462.28 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 462.28 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "fbae6daf-36f1-4a98-80b4-cf696e0d8990")
@@ -14739,7 +15880,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 190.5 154.94 0)
 		(unit 1)
@@ -14775,6 +15915,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 190.5 149.86 0)
@@ -14803,18 +15948,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 190.5 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 190.5 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "045c96ba-4b5f-430e-b9d3-417703ba0d09")
@@ -14832,7 +15992,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 462.28 63.5 0)
 		(unit 1)
@@ -14910,7 +16069,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 487.68 50.8 0)
 		(unit 1)
@@ -14988,7 +16146,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 30.48 116.84 90)
 		(unit 1)
@@ -15026,6 +16183,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 30.48 116.84 90)
@@ -15054,18 +16216,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 30.48 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 30.48 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "1459c32e-1fcc-4594-988f-5598c58a40c4")
@@ -15083,7 +16260,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 30.48 152.4 90)
 		(unit 1)
@@ -15121,6 +16297,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 30.48 152.4 90)
@@ -15149,18 +16330,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 30.48 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 30.48 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "2ca1d05a-8a19-456a-ae06-8076fb26f7bc")
@@ -15178,7 +16374,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 302.26 50.8 0)
 		(unit 1)
@@ -15256,7 +16451,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 462.28 190.5 0)
 		(unit 1)
@@ -15334,7 +16528,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:+3V3")
 		(lib_id "power:+3V3")
 		(at 419.1 33.02 0)
 		(unit 1)
@@ -15412,7 +16605,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 91.44 63.5 90)
 		(unit 1)
@@ -15450,6 +16642,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 91.44 63.5 90)
@@ -15478,18 +16675,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 91.44 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 91.44 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "b9c2b93d-10a2-4991-8bab-c8746d29faf2")
@@ -15507,7 +16719,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 182.88 134.62 90)
 		(unit 1)
@@ -15545,6 +16756,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 182.88 134.62 90)
@@ -15573,18 +16789,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 182.88 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 182.88 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "cd511c4b-a9cb-4e88-9c9d-8e2e0c66f9f0")
@@ -15602,7 +16833,6 @@
 		)
 	)
 	(symbol
-		(lib_name "74xx:74HC165")
 		(lib_id "74xx:74HC165")
 		(at 281.94 177.8 0)
 		(unit 1)
@@ -15638,6 +16868,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/74HC_HCT165.pdf"
 			(at 281.94 177.8 0)
@@ -15666,18 +16901,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "74HC165PW,118"
 			(at 281.94 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Nexperia"
 			(at 281.94 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "07e7bbf8-a664-4d38-9851-3d10a94ae348")
@@ -15737,7 +16987,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Pack04")
 		(lib_id "Device:R_Pack04")
 		(at 419.1 40.64 0)
 		(unit 1)
@@ -15775,6 +17024,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 419.1 40.64 0)
@@ -15803,18 +17057,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "4D03WGJ0103T5E"
 			(at 419.1 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 419.1 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "83fe9028-3c43-4d94-a645-73d7a56f2615")
@@ -15850,7 +17119,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 30.48 134.62 90)
 		(unit 1)
@@ -15888,6 +17156,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 30.48 134.62 90)
@@ -15916,18 +17189,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 30.48 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 30.48 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "dd56e851-9d5f-4b37-9130-b068a43b937b")
@@ -15945,7 +17233,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 121.92 134.62 90)
 		(unit 1)
@@ -15983,6 +17270,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 121.92 134.62 90)
@@ -16011,18 +17303,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 121.92 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 121.92 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "8297c167-ee67-4cb0-ad90-d754683a79c9")
@@ -16040,7 +17347,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 248.92 162.56 0)
 		(unit 1)
@@ -16118,7 +17424,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Pack04")
 		(lib_id "Device:R_Pack04")
 		(at 363.22 40.64 0)
 		(unit 1)
@@ -16156,6 +17461,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 363.22 40.64 0)
@@ -16184,18 +17494,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "4D03WGJ0103T5E"
 			(at 363.22 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 363.22 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "86f105f3-c9c9-4093-b72b-44a356e44b47")
@@ -16231,7 +17556,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 99.06 66.04 0)
 		(unit 1)
@@ -16267,6 +17591,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 99.06 60.96 0)
@@ -16295,18 +17624,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 99.06 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 99.06 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "ab53d0b5-1959-4689-91d9-e8ace958403a")
@@ -16324,7 +17668,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 505.46 198.12 0)
 		(unit 1)
@@ -16360,6 +17703,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 505.46 198.12 90)
@@ -16388,18 +17736,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 505.46 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 505.46 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "729bb660-4079-4a9f-8c01-2ca5af485ea0")
@@ -16417,7 +17780,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 302.26 45.72 0)
 		(unit 1)
@@ -16455,6 +17817,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 302.26 45.72 0)
@@ -16483,18 +17850,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "CL05B104KO5NNNC"
 			(at 302.26 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 302.26 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "a41ebff9-4507-4bce-9bc4-6e96f29cf525")
@@ -16512,7 +17894,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 30.48 63.5 90)
 		(unit 1)
@@ -16550,6 +17931,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 30.48 63.5 90)
@@ -16578,18 +17964,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 30.48 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 30.48 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "d4c598a5-7395-4a7c-9b77-a3d0acf69b2b")
@@ -16607,7 +18008,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 121.92 152.4 90)
 		(unit 1)
@@ -16645,6 +18045,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 121.92 152.4 90)
@@ -16673,18 +18078,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 121.92 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 121.92 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "15f647a0-90f6-49db-8b5e-a2acb61530af")
@@ -16702,7 +18122,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 487.68 124.46 0)
 		(unit 1)
@@ -16780,7 +18199,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 401.32 198.12 0)
 		(unit 1)
@@ -16816,6 +18234,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 401.32 198.12 90)
@@ -16844,18 +18267,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 401.32 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 401.32 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "372e192f-ae14-43a5-ae9b-407e93d97bd8")
@@ -16873,7 +18311,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 160.02 137.16 0)
 		(unit 1)
@@ -16909,6 +18346,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 160.02 132.08 0)
@@ -16937,18 +18379,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 160.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 160.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "14e4738e-cab8-400a-b800-f660c377c5b2")
@@ -16966,7 +18423,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 462.28 58.42 0)
 		(unit 1)
@@ -17004,6 +18460,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 462.28 58.42 0)
@@ -17032,18 +18493,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "CL05B103KB5NNNC"
 			(at 462.28 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 462.28 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "4ca8cee1-2933-4c67-ab97-040755e415de")
@@ -17061,7 +18537,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Potentiometer_MountingPin")
 		(lib_id "Device:R_Potentiometer_MountingPin")
 		(at 546.1 121.92 0)
 		(mirror x)
@@ -17100,6 +18575,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 546.1 121.92 0)
@@ -17128,18 +18608,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "RK09K1130A5R"
 			(at 546.1 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "ALPSALPINE"
 			(at 546.1 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "3081546c-1acf-4832-8567-49c7e5dc2b3c")
@@ -17163,7 +18658,6 @@
 		)
 	)
 	(symbol
-		(lib_name "74xx:74HC595")
 		(lib_id "74xx:74HC595")
 		(at 281.94 63.5 0)
 		(unit 1)
@@ -17199,6 +18693,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/sn74hc595.pdf"
 			(at 281.94 63.5 0)
@@ -17227,18 +18726,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "74HC595PW,118"
 			(at 281.94 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Nexperia"
 			(at 281.94 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "0d9ce25f-60d2-4110-8353-eeb7674fbe0c")
@@ -17298,7 +18812,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 91.44 116.84 90)
 		(unit 1)
@@ -17336,6 +18849,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 91.44 116.84 90)
@@ -17364,18 +18882,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 91.44 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 91.44 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "ba3602ed-08ca-4c35-a155-7c63f6870b8e")
@@ -17393,7 +18926,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 558.8 132.08 0)
 		(unit 1)
@@ -17471,7 +19003,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 68.58 83.82 0)
 		(unit 1)
@@ -17507,6 +19038,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 68.58 78.74 0)
@@ -17535,18 +19071,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 68.58 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 68.58 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "d494e33b-3cde-46dd-aa4b-b44ec325ad92")
@@ -17564,7 +19115,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 60.96 152.4 90)
 		(unit 1)
@@ -17602,6 +19152,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 60.96 152.4 90)
@@ -17630,18 +19185,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 60.96 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 60.96 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "db3cccc6-c08b-4eb9-84e6-a518d9310eea")
@@ -17659,7 +19229,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 91.44 152.4 90)
 		(unit 1)
@@ -17697,6 +19266,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 91.44 152.4 90)
@@ -17725,18 +19299,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 91.44 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 91.44 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "cad802d7-8d38-4526-a328-db0fab9be763")
@@ -17754,7 +19343,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:+3V3")
 		(lib_id "power:+3V3")
 		(at 281.94 40.64 0)
 		(unit 1)
@@ -17832,7 +19420,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 472.44 190.5 0)
 		(unit 1)
@@ -17910,7 +19497,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 182.88 81.28 90)
 		(unit 1)
@@ -17948,6 +19534,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 182.88 81.28 90)
@@ -17976,18 +19567,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 182.88 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 182.88 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "88349962-2117-4b78-9997-8a3f4c35f116")
@@ -18005,7 +19611,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 462.28 213.36 0)
 		(unit 1)
@@ -18083,7 +19688,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 213.36 63.5 90)
 		(unit 1)
@@ -18121,6 +19725,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 213.36 63.5 90)
@@ -18149,18 +19758,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 213.36 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 213.36 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "84826418-1733-4ab3-87fe-9cff6481e764")
@@ -18178,7 +19802,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 546.1 128.27 0)
 		(unit 1)
@@ -18256,7 +19879,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 129.54 119.38 0)
 		(unit 1)
@@ -18292,6 +19914,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 129.54 114.3 0)
@@ -18320,18 +19947,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 129.54 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 129.54 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "154b9bb7-a1ed-4158-9f67-265f60d648df")
@@ -18349,7 +19991,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 38.1 83.82 0)
 		(unit 1)
@@ -18385,6 +20026,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 38.1 78.74 0)
@@ -18413,18 +20059,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 38.1 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 38.1 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "70c8df81-3e25-422c-852b-90f7b0e54cdd")
@@ -18442,7 +20103,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 129.54 154.94 0)
 		(unit 1)
@@ -18478,6 +20138,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 129.54 149.86 0)
@@ -18506,18 +20171,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 129.54 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 129.54 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "590c38c9-890d-4738-9a0a-acae91b19d20")
@@ -18535,7 +20215,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 462.28 137.16 0)
 		(unit 1)
@@ -18613,7 +20292,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 302.26 152.4 0)
 		(unit 1)
@@ -18691,7 +20369,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 38.1 66.04 0)
 		(unit 1)
@@ -18727,6 +20404,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 38.1 60.96 0)
@@ -18755,18 +20437,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 38.1 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 38.1 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "433b03b2-9dbf-4338-bc24-f4769e70553f")
@@ -18784,7 +20481,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 60.96 116.84 90)
 		(unit 1)
@@ -18822,6 +20518,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 60.96 116.84 90)
@@ -18850,18 +20551,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 60.96 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 60.96 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "d1d20ae4-ef21-4060-b593-0d4a53fe4b78")
@@ -18879,7 +20595,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 383.54 200.66 0)
 		(unit 1)
@@ -18957,7 +20672,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 129.54 83.82 0)
 		(unit 1)
@@ -18993,6 +20707,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 129.54 78.74 0)
@@ -19021,18 +20740,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 129.54 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 129.54 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "d5f4ced0-cdef-4c47-8afe-70755bb2f866")
@@ -19050,7 +20784,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 129.54 66.04 0)
 		(unit 1)
@@ -19086,6 +20819,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 129.54 60.96 0)
@@ -19114,18 +20852,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 129.54 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 129.54 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "56dc22f4-dec8-48a0-8624-062e45cbca0e")
@@ -19143,7 +20896,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 505.46 121.92 0)
 		(unit 1)
@@ -19179,6 +20931,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 505.46 121.92 90)
@@ -19207,18 +20964,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 505.46 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 505.46 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "ebd11bf1-9ffa-4b6e-a2d8-62442b8d7fd2")
@@ -19236,7 +21008,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 68.58 154.94 0)
 		(unit 1)
@@ -19272,6 +21043,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 68.58 149.86 0)
@@ -19300,18 +21076,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 68.58 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 68.58 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "9c6ee10c-e134-4c89-8f66-c3eacbea999d")
@@ -19329,7 +21120,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 472.44 114.3 0)
 		(unit 1)
@@ -19407,7 +21197,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 160.02 66.04 0)
 		(unit 1)
@@ -19443,6 +21232,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 160.02 60.96 0)
@@ -19471,18 +21265,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 160.02 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 160.02 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "3cb71c55-d8ca-4976-9863-82f7006aae5f")
@@ -19500,7 +21309,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Small")
 		(lib_id "Device:D_Small")
 		(at 60.96 81.28 90)
 		(unit 1)
@@ -19538,6 +21346,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 60.96 81.28 90)
@@ -19566,18 +21379,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "1N4148W"
 			(at 60.96 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Semtech"
 			(at 60.96 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "ae5409ce-2348-402b-9e8e-f866c26ac4a2")
@@ -19595,7 +21423,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Switch:SW_Push")
 		(lib_id "Switch:SW_Push")
 		(at 190.5 119.38 0)
 		(unit 1)
@@ -19631,6 +21458,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 190.5 114.3 0)
@@ -19659,18 +21491,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
 			(at 190.5 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 190.5 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "75998255-64df-4440-8bdc-5958380a7a5a")
@@ -19688,7 +21535,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 358.14 185.42 0)
 		(unit 1)
@@ -19726,6 +21572,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 358.14 185.42 0)
@@ -19754,18 +21605,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "CL05B103KB5NNNC"
 			(at 358.14 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 358.14 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "669aa65a-6874-4df7-960a-1c9e5fccf4ff")
