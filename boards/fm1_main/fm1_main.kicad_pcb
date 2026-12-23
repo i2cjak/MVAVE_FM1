@@ -14358,6 +14358,19 @@
 				)
 			)
 		)
+		(property "MPN" "PEC11R-4215F-S0024"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dbbaf90e-6683-4879-afc5-12a82f9a2ba7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "LCSC" "C143790"
 			(at 0 0 0)
 			(unlocked yes)
@@ -14530,8 +14543,8 @@
 		)
 		(pad "MP" thru_hole oval
 			(at -5.7 0)
-			(size 2.4 3.8)
-			(drill oval 1.4 2.8)
+			(size 2.8 3.6)
+			(drill oval 1.8 2.6)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -14541,8 +14554,8 @@
 		)
 		(pad "MP" thru_hole oval
 			(at 5.7 0)
-			(size 2.4 3.8)
-			(drill oval 1.4 2.8)
+			(size 2.8 3.6)
+			(drill oval 1.8 2.6)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -22070,6 +22083,19 @@
 				)
 			)
 		)
+		(property "MPN" "PEC11R-4215F-S0024"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4a8b8ae1-1cce-43e6-9749-63fb7f9ff1c5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "LCSC" "C143790"
 			(at 0 0 0)
 			(unlocked yes)
@@ -22242,8 +22268,8 @@
 		)
 		(pad "MP" thru_hole oval
 			(at -5.7 0)
-			(size 2.4 3.8)
-			(drill oval 1.4 2.8)
+			(size 2.8 3.6)
+			(drill oval 1.8 2.6)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -22253,8 +22279,8 @@
 		)
 		(pad "MP" thru_hole oval
 			(at 5.7 0)
-			(size 2.4 3.8)
-			(drill oval 1.4 2.8)
+			(size 2.8 3.6)
+			(drill oval 1.8 2.6)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -47049,6 +47075,19 @@
 				)
 			)
 		)
+		(property "MPN" "PEC11R-4215F-S0024"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4b1b5d20-5446-44ce-a315-8fb42bf95153")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "LCSC" "C143790"
 			(at 0 0 0)
 			(unlocked yes)
@@ -47221,8 +47260,8 @@
 		)
 		(pad "MP" thru_hole oval
 			(at -5.7 0)
-			(size 2.4 3.8)
-			(drill oval 1.4 2.8)
+			(size 2.8 3.6)
+			(drill oval 1.8 2.6)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -47232,8 +47271,8 @@
 		)
 		(pad "MP" thru_hole oval
 			(at 5.7 0)
-			(size 2.4 3.8)
-			(drill oval 1.4 2.8)
+			(size 2.8 3.6)
+			(drill oval 1.8 2.6)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -50562,6 +50601,19 @@
 				)
 			)
 		)
+		(property "MPN" "PEC11R-4215F-S0024"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3a8199f3-bd54-42f1-ad2f-6c332c45e724")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "LCSC" "C143790"
 			(at 0 0 0)
 			(unlocked yes)
@@ -50734,8 +50786,8 @@
 		)
 		(pad "MP" thru_hole oval
 			(at -5.7 0)
-			(size 2.4 3.8)
-			(drill oval 1.4 2.8)
+			(size 2.8 3.6)
+			(drill oval 1.8 2.6)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -50745,8 +50797,8 @@
 		)
 		(pad "MP" thru_hole oval
 			(at 5.7 0)
-			(size 2.4 3.8)
-			(drill oval 1.4 2.8)
+			(size 2.8 3.6)
+			(drill oval 1.8 2.6)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -58157,13 +58209,26 @@
 	(gr_rect
 		(start 50 50)
 		(end 206.5 141.5)
+		(radius 3)
 		(stroke
-			(width 0.05)
-			(type default)
+			(width 0.1)
+			(type solid)
 		)
 		(fill no)
 		(layer "Edge.Cuts")
-		(uuid "57c24a30-3598-46cd-89bb-76ba93e4c28f")
+		(uuid "24a08410-542e-4061-8c33-8f24ca154f45")
+	)
+	(gr_rect
+		(start 86 82)
+		(end 92 85)
+		(radius 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "c0928815-d06c-449a-9705-80332838af3b")
 	)
 	(embedded_fonts no)
 )
