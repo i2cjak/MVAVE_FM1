@@ -1,0 +1,186 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "Potentiometer_Alps_RK09K_Vertical"
+		(layer "F.Cu")
+		(property "Reference" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(uuid "628cba19-c46f-4cef-bece-4980cf147eb6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "eafed55c-82d2-4df8-bc41-265af3efaefb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d5cf58d3-069d-4e44-8e5c-b0f92653bd04")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3f030b6a-7410-430b-adfa-4f3fed992cb7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -5 -5.6)
+			(end -5 -2.2)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7aeee50e-35a9-48b5-bb6a-35dd7c98e546")
+		)
+		(fp_line
+			(start -5 -5.6)
+			(end 5 -5.6)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7e8a5ac0-71cf-45fc-b604-a8dcfffd6f7e")
+		)
+		(fp_line
+			(start -5 2.2)
+			(end -5 5.65)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "cc8eb42e-cbff-49bd-8515-89a587b65fd5")
+		)
+		(fp_line
+			(start 5 -5.6)
+			(end 5 -2.2)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a34b6230-da45-4109-8bb7-e76095efafff")
+		)
+		(fp_line
+			(start 5 2.2)
+			(end 5 5.65)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "305a3b34-e5d7-45fd-9f65-9f8a8b89b6f9")
+		)
+		(fp_rect
+			(start -6.15 -5.85)
+			(end 6.15 8.15)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "e4aff039-9449-4754-92d2-6ed2b764bb32")
+		)
+		(fp_rect
+			(start -4.9 -5.5)
+			(end 4.9 5.6)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "d9012148-a91b-4796-a505-a130e9e118f7")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 3 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "ec654c8f-66c5-438f-ab60-b3f6c52817f0")
+		)
+		(pad "1" thru_hole circle
+			(at -2.5 7)
+			(size 1.8 1.8)
+			(drill 1)
+			(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+			(remove_unused_layers no)
+			(uuid "d8d059cf-a9dc-4488-98a1-7e2d9e152968")
+		)
+		(pad "2" thru_hole circle
+			(at 0 7)
+			(size 1.8 1.8)
+			(drill 1)
+			(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+			(remove_unused_layers no)
+			(uuid "eeae22a8-8387-4a35-b586-633e65e2ded2")
+		)
+		(pad "3" thru_hole circle
+			(at 2.5 7)
+			(size 1.8 1.8)
+			(drill 1)
+			(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+			(remove_unused_layers no)
+			(uuid "259775a1-89b1-49a5-8e19-595544cd8ef0")
+		)
+		(pad "MP" thru_hole oval
+			(at -4.4 0)
+			(size 3 3.6)
+			(drill oval 1.8 2.1)
+			(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+			(remove_unused_layers no)
+			(uuid "692a4a6c-1ba4-4621-bc65-d3b64c26a113")
+		)
+		(pad "MP" thru_hole oval
+			(at 4.4 0)
+			(size 3 3.6)
+			(drill oval 1.8 2.1)
+			(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+			(remove_unused_layers no)
+			(uuid "4c1cd6dc-c97b-44da-94c3-b5a4f4f031bf")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/3d/RK09K1130A5R.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+)
