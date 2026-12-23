@@ -74,10 +74,10 @@ static void pitchAndSpectrum() {
     p.op[1].level = 79;  // -15 dB: index 4 pi x 0.178 = 2.235
     Engine f; f.setPatch(p); f.noteOn(69, 100); run(f, 150); v = run(f, 1500);
     const double index = 4 * M_PI * pow(10, -15 / 20.), trim = pow(10, -4.8 / 20);
-    for (int n = 1; n <= 5; ++n) {  // the sidebands of negative frequency fold back onto the harmonics; modulator and carrier start in phase
-        const double want = fabs(jn(n - 1, index) - (n % 2 ? -1 : 1) * -1 * jn(n + 1, index) * -1) * trim, got = tone(v, 440. * n);
-        const double alt = fabs(jn(n - 1, index) + (n % 2 ? -1 : 1) * jn(n + 1, index)) * trim;
-        CHECK(fmin(fabs(got - want), fabs(got - alt)) < .01, "harmonic %d: %.4f, theory %.4f or %.4f", n, got, want, alt);
+    for (int n = 1; n <= 5; ++n) {  // sin(x + I sin x): the sidebands of negative frequency fold back onto the harmonics
+        const double want = fabs(jn(n - 1, index) + (n % 2 ? -1 : 1) * jn(n + 1, index)) * trim, got = tone(v, 440. * n);
+        CHECK(fabs(got - want) < .005, "harmonic %d: %.4f, theory %.4f", n, got, want);
+        printf("  FM harmonic %d: %.4f, theory %.4f\n", n, got, want);
     }
 }
 
@@ -105,7 +105,7 @@ static void effectsRun() {
     for (int k = 0; k <= FxCount; ++k) {
         Effects fx(memory.data()); Engine e; e.noteOn(60, 110);
         for (int i = 0; i < FxCount; ++i) fx.fx[i] = {k == FxCount || i == k, .8f, .7f, .95f};
-        float l[kBlock], r[kBlock], peak = 0, diff = 0, late = 0; int32_t mix[kBlock];
+        float l[kBlock], r[kBlock], peak = 0, diff = 0, mid = 0, late = 0; int32_t mix[kBlock];
         for (int b = 0; b < 15000; ++b) {  // 10 s, the key goes up after 0.5 s
             if (b == 750) e.noteOff(60);
             memset(mix, 0, sizeof mix); e.render(mix); fx.process(mix, .5f, l, r, kBlock);
@@ -113,11 +113,12 @@ static void effectsRun() {
                 CHECK(std::isfinite(l[i]) && std::isfinite(r[i]), "effect %d", k); if (failures) return;
                 peak = fmaxf(peak, fmaxf(fabsf(l[i]), fabsf(r[i])));
                 diff = fmaxf(diff, fabsf(l[i] - mix[i] / 32768.f * .5f));
+                if (b > 6500 && b <= 7500) mid = fmaxf(mid, fabsf(l[i]));
                 if (b > 14000) late = fmaxf(late, fabsf(l[i]));
             }
         }
         CHECK(peak <= 1.f && peak > .05f && diff > .01f, "effect %d peak %.3f change %.3f", k, peak, diff);
-        CHECK(late < .05f, "effect %d still rings at %.3f", k, late);
+        CHECK(late < .002f || late < .6f * mid, "effect %d does not decay: %.3f, then %.3f", k, mid, late);  // 5 s and 10 s after the start
     }
 }
 
