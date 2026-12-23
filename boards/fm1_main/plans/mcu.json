@@ -1,0 +1,1568 @@
+{
+ "paper": "A3",
+ "title": "MCU: ESP32-S3 with USB and Bluetooth LE",
+ "rev": "A",
+ "date": "2026-12-22",
+ "company": "FM1 pocket FM synthesizer",
+ "comments": [
+  "Dual-core 240 MHz with FPU: FM engine on core 1, UI, USB and BLE on core 0"
+ ],
+ "blocks": [
+  {
+   "title": "ESP32-S3 module (16 MB flash, 8 MB PSRAM)",
+   "color": "blue",
+   "parts": [
+    {
+     "ref": "U201",
+     "lib": "RF_Module:ESP32-S3-WROOM-1",
+     "value": "ESP32-S3-WROOM-1",
+     "at": [
+      0,
+      0
+     ],
+     "fp": "RF_Module:ESP32-S3-WROOM-1",
+     "mpn": "ESP32-S3-WROOM-1-N16R8",
+     "fields": {
+      "LCSC": "C2913202",
+      "Manufacturer": "Espressif"
+     }
+    },
+    {
+     "ref": "RN201",
+     "lib": "Device:R_Pack04",
+     "value": "4x33R",
+     "at": [
+      24,
+      6
+     ],
+     "fp": "Resistor_SMD:R_Array_Convex_4x0402",
+     "mpn": "4D02WGJ0330TCE",
+     "rot": 90,
+     "text": "above",
+     "fields": {
+      "LCSC": "C25501",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    }
+   ],
+   "wires": [
+    [
+     "U201.35",
+     "RN201.8"
+    ],
+    [
+     "U201.34",
+     "RN201.7"
+    ],
+    [
+     "U201.33",
+     "RN201.6"
+    ],
+    [
+     "U201.32",
+     "RN201.5"
+    ]
+   ],
+   "power": [
+    {
+     "net": "+3V3",
+     "pin": "U201.2"
+    },
+    {
+     "net": "GND",
+     "pin": "U201.1"
+    }
+   ],
+   "labels": [
+    {
+     "net": "EN",
+     "pin": "U201.3"
+    },
+    {
+     "net": "BOOT",
+     "pin": "U201.27"
+    },
+    {
+     "net": "VBAT_SNS",
+     "pin": "U201.39"
+    },
+    {
+     "net": "CC_SNS",
+     "pin": "U201.38"
+    },
+    {
+     "net": "TFT.RST",
+     "pin": "U201.15"
+    },
+    {
+     "net": "KB.SCK",
+     "pin": "U201.4"
+    },
+    {
+     "net": "KB.MOSI",
+     "pin": "U201.5"
+    },
+    {
+     "net": "KB.MISO",
+     "pin": "U201.6"
+    },
+    {
+     "net": "KB.LATCH",
+     "pin": "U201.7"
+    },
+    {
+     "net": "MIDI_RX",
+     "pin": "U201.12"
+    },
+    {
+     "net": "ENC.B4",
+     "pin": "U201.17"
+    },
+    {
+     "net": "VOL",
+     "pin": "U201.18"
+    },
+    {
+     "net": "ENC.A4",
+     "pin": "U201.19"
+    },
+    {
+     "net": "ENC.B3",
+     "pin": "U201.20"
+    },
+    {
+     "net": "ENC.A3",
+     "pin": "U201.21"
+    },
+    {
+     "net": "ENC.B2",
+     "pin": "U201.22"
+    },
+    {
+     "net": "I2S_MCLK",
+     "pin": "U201.8"
+    },
+    {
+     "net": "I2S_BCLK",
+     "pin": "U201.9"
+    },
+    {
+     "net": "UART_TX",
+     "pin": "U201.37"
+    },
+    {
+     "net": "UART_RX",
+     "pin": "U201.36"
+    },
+    {
+     "net": "I2S_LRCK",
+     "pin": "U201.10"
+    },
+    {
+     "net": "I2S_DOUT",
+     "pin": "U201.11"
+    },
+    {
+     "net": "USB.D_N",
+     "pin": "U201.13"
+    },
+    {
+     "net": "USB.D_P",
+     "pin": "U201.14"
+    },
+    {
+     "net": "ENC.A2",
+     "pin": "U201.23"
+    },
+    {
+     "net": "TFT.BL",
+     "pin": "U201.31"
+    },
+    {
+     "net": "SPK_EN",
+     "pin": "U201.26"
+    },
+    {
+     "net": "HP_EN",
+     "pin": "U201.16"
+    },
+    {
+     "net": "ENC.B1",
+     "pin": "U201.24"
+    },
+    {
+     "net": "ENC.A1",
+     "pin": "U201.25"
+    },
+    {
+     "net": "TFT.MOSI",
+     "pin": "RN201.1"
+    },
+    {
+     "net": "TFT.DC",
+     "pin": "RN201.2"
+    },
+    {
+     "net": "TFT.SCLK",
+     "pin": "RN201.3"
+    },
+    {
+     "net": "TFT.CS",
+     "pin": "RN201.4"
+    }
+   ],
+   "nc": [
+    "U201.28",
+    "U201.29",
+    "U201.30"
+   ],
+   "flags": []
+  },
+  {
+   "title": "Sheet interface",
+   "color": "grey",
+   "parts": [],
+   "wires": [
+    [
+     [
+      -24,
+      0
+     ],
+     [
+      2,
+      0
+     ]
+    ],
+    [
+     [
+      4,
+      4
+     ],
+     [
+      10,
+      4
+     ]
+    ],
+    [
+     [
+      4,
+      6
+     ],
+     [
+      10,
+      6
+     ]
+    ],
+    [
+     [
+      4,
+      14
+     ],
+     [
+      10,
+      14
+     ]
+    ],
+    [
+     [
+      4,
+      16
+     ],
+     [
+      10,
+      16
+     ]
+    ],
+    [
+     [
+      4,
+      18
+     ],
+     [
+      10,
+      18
+     ]
+    ],
+    [
+     [
+      4,
+      20
+     ],
+     [
+      10,
+      20
+     ]
+    ],
+    [
+     [
+      4,
+      28
+     ],
+     [
+      10,
+      28
+     ]
+    ],
+    [
+     [
+      4,
+      30
+     ],
+     [
+      10,
+      30
+     ]
+    ],
+    [
+     [
+      4,
+      32
+     ],
+     [
+      10,
+      32
+     ]
+    ],
+    [
+     [
+      4,
+      34
+     ],
+     [
+      10,
+      34
+     ]
+    ],
+    [
+     [
+      4,
+      42
+     ],
+     [
+      10,
+      42
+     ]
+    ],
+    [
+     [
+      4,
+      44
+     ],
+     [
+      10,
+      44
+     ]
+    ],
+    [
+     [
+      4,
+      46
+     ],
+     [
+      10,
+      46
+     ]
+    ],
+    [
+     [
+      4,
+      48
+     ],
+     [
+      10,
+      48
+     ]
+    ],
+    [
+     [
+      4,
+      50
+     ],
+     [
+      10,
+      50
+     ]
+    ],
+    [
+     [
+      4,
+      52
+     ],
+     [
+      10,
+      52
+     ]
+    ],
+    [
+     [
+      4,
+      60
+     ],
+     [
+      10,
+      60
+     ]
+    ],
+    [
+     [
+      4,
+      62
+     ],
+     [
+      10,
+      62
+     ]
+    ],
+    [
+     [
+      4,
+      64
+     ],
+     [
+      10,
+      64
+     ]
+    ],
+    [
+     [
+      4,
+      66
+     ],
+     [
+      10,
+      66
+     ]
+    ],
+    [
+     [
+      4,
+      68
+     ],
+     [
+      10,
+      68
+     ]
+    ],
+    [
+     [
+      4,
+      70
+     ],
+     [
+      10,
+      70
+     ]
+    ],
+    [
+     [
+      4,
+      72
+     ],
+     [
+      10,
+      72
+     ]
+    ],
+    [
+     [
+      4,
+      74
+     ],
+     [
+      10,
+      74
+     ]
+    ],
+    [
+     [
+      4,
+      78
+     ],
+     [
+      10,
+      78
+     ]
+    ],
+    [
+     [
+      4,
+      82
+     ],
+     [
+      10,
+      82
+     ]
+    ],
+    [
+     [
+      4,
+      86
+     ],
+     [
+      10,
+      86
+     ]
+    ],
+    [
+     [
+      4,
+      90
+     ],
+     [
+      10,
+      90
+     ]
+    ],
+    [
+     [
+      4,
+      94
+     ],
+     [
+      10,
+      94
+     ]
+    ],
+    [
+     [
+      4,
+      98
+     ],
+     [
+      10,
+      98
+     ]
+    ]
+   ],
+   "power": [],
+   "labels": [
+    {
+     "net": "ROOM",
+     "at": [
+      -24,
+      0
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "ROOM",
+     "at": [
+      2,
+      0
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "USB.D_P",
+     "at": [
+      4,
+      4
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "USB.D_P",
+     "at": [
+      10,
+      4
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "USB.D_N",
+     "at": [
+      4,
+      6
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "USB.D_N",
+     "at": [
+      10,
+      6
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "I2S.MCLK",
+     "at": [
+      4,
+      14
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "I2S.MCLK",
+     "at": [
+      10,
+      14
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "I2S.BCLK",
+     "at": [
+      4,
+      16
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "I2S.BCLK",
+     "at": [
+      10,
+      16
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "I2S.LRCK",
+     "at": [
+      4,
+      18
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "I2S.LRCK",
+     "at": [
+      10,
+      18
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "I2S.DOUT",
+     "at": [
+      4,
+      20
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "I2S.DOUT",
+     "at": [
+      10,
+      20
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "KB.SCK",
+     "at": [
+      4,
+      28
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "KB.SCK",
+     "at": [
+      10,
+      28
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "KB.MOSI",
+     "at": [
+      4,
+      30
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "KB.MOSI",
+     "at": [
+      10,
+      30
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "KB.MISO",
+     "at": [
+      4,
+      32
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "KB.MISO",
+     "at": [
+      10,
+      32
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "KB.LATCH",
+     "at": [
+      4,
+      34
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "KB.LATCH",
+     "at": [
+      10,
+      34
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "TFT.SCLK",
+     "at": [
+      4,
+      42
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "TFT.SCLK",
+     "at": [
+      10,
+      42
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "TFT.MOSI",
+     "at": [
+      4,
+      44
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "TFT.MOSI",
+     "at": [
+      10,
+      44
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "TFT.CS",
+     "at": [
+      4,
+      46
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "TFT.CS",
+     "at": [
+      10,
+      46
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "TFT.DC",
+     "at": [
+      4,
+      48
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "TFT.DC",
+     "at": [
+      10,
+      48
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "TFT.RST",
+     "at": [
+      4,
+      50
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "TFT.RST",
+     "at": [
+      10,
+      50
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "TFT.BL",
+     "at": [
+      4,
+      52
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "TFT.BL",
+     "at": [
+      10,
+      52
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "ENC.A1",
+     "at": [
+      4,
+      60
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "ENC.A1",
+     "at": [
+      10,
+      60
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "ENC.B1",
+     "at": [
+      4,
+      62
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "ENC.B1",
+     "at": [
+      10,
+      62
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "ENC.A2",
+     "at": [
+      4,
+      64
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "ENC.A2",
+     "at": [
+      10,
+      64
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "ENC.B2",
+     "at": [
+      4,
+      66
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "ENC.B2",
+     "at": [
+      10,
+      66
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "ENC.A3",
+     "at": [
+      4,
+      68
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "ENC.A3",
+     "at": [
+      10,
+      68
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "ENC.B3",
+     "at": [
+      4,
+      70
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "ENC.B3",
+     "at": [
+      10,
+      70
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "ENC.A4",
+     "at": [
+      4,
+      72
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "ENC.A4",
+     "at": [
+      10,
+      72
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "ENC.B4",
+     "at": [
+      4,
+      74
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "ENC.B4",
+     "at": [
+      10,
+      74
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "VBAT_SNS",
+     "at": [
+      4,
+      78
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "VBAT_SNS",
+     "at": [
+      10,
+      78
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "CC_SNS",
+     "at": [
+      4,
+      82
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "CC_SNS",
+     "at": [
+      10,
+      82
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "VOL",
+     "at": [
+      4,
+      86
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "VOL",
+     "at": [
+      10,
+      86
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "MIDI_RX",
+     "at": [
+      4,
+      90
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "MIDI_RX",
+     "at": [
+      10,
+      90
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "HP_EN",
+     "at": [
+      4,
+      94
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "HP_EN",
+     "at": [
+      10,
+      94
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "SPK_EN",
+     "at": [
+      4,
+      98
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "SPK_EN",
+     "at": [
+      10,
+      98
+     ],
+     "dir": "right"
+    }
+   ],
+   "nc": [],
+   "flags": []
+  },
+  {
+   "title": "Module supply decoupling",
+   "color": "red",
+   "parts": [
+    {
+     "ref": "C201",
+     "lib": "Device:C_Small",
+     "value": "10uF",
+     "at": [
+      0,
+      0
+     ],
+     "fp": "Capacitor_SMD:C_0603_1608Metric",
+     "mpn": "CL10A106KP8NNNC",
+     "fields": {
+      "LCSC": "C19702",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "C202",
+     "lib": "Device:C_Small",
+     "value": "10uF",
+     "at": [
+      10,
+      0
+     ],
+     "fp": "Capacitor_SMD:C_0603_1608Metric",
+     "mpn": "CL10A106KP8NNNC",
+     "fields": {
+      "LCSC": "C19702",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "C203",
+     "lib": "Device:C_Small",
+     "value": "100nF",
+     "at": [
+      20,
+      0
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05B104KO5NNNC",
+     "fields": {
+      "LCSC": "C1525",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "C204",
+     "lib": "Device:C_Small",
+     "value": "100nF",
+     "at": [
+      30,
+      0
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05B104KO5NNNC",
+     "fields": {
+      "LCSC": "C1525",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    }
+   ],
+   "wires": [
+    [
+     "C201.1",
+     "C202.1"
+    ],
+    [
+     "C202.1",
+     "C203.1"
+    ],
+    [
+     "C203.1",
+     "C204.1"
+    ],
+    [
+     "C201.2",
+     "C202.2"
+    ],
+    [
+     "C202.2",
+     "C203.2"
+    ],
+    [
+     "C203.2",
+     "C204.2"
+    ]
+   ],
+   "power": [
+    {
+     "net": "+3V3",
+     "pin": "C201.1"
+    },
+    {
+     "net": "GND",
+     "pin": "C201.2"
+    }
+   ],
+   "labels": [],
+   "nc": [],
+   "flags": []
+  },
+  {
+   "title": "Reset and boot",
+   "color": "orange",
+   "parts": [
+    {
+     "ref": "R201",
+     "lib": "Device:R_Small_US",
+     "value": "10k",
+     "at": [
+      0,
+      0
+     ],
+     "fp": "Resistor_SMD:R_0402_1005Metric",
+     "mpn": "0402WGF1002TCE",
+     "fields": {
+      "LCSC": "C25744",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    },
+    {
+     "ref": "C205",
+     "lib": "Device:C_Small",
+     "value": "1uF",
+     "at": [
+      0,
+      8
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05A105KA5NQNC",
+     "fields": {
+      "LCSC": "C52923",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "R202",
+     "lib": "Device:R_Small_US",
+     "value": "10k",
+     "at": [
+      26,
+      0
+     ],
+     "fp": "Resistor_SMD:R_0402_1005Metric",
+     "mpn": "0402WGF1002TCE",
+     "fields": {
+      "LCSC": "C25744",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    },
+    {
+     "ref": "SW201",
+     "lib": "Switch:SW_Push",
+     "value": "BOOT",
+     "at": [
+      38,
+      4
+     ],
+     "fp": "Button_Switch_SMD:SW_SPST_EVQP7C",
+     "mpn": "EVQP7C01P",
+     "fields": {
+      "LCSC": "C388883",
+      "Manufacturer": "Panasonic"
+     }
+    }
+   ],
+   "wires": [
+    [
+     "R201.2",
+     "C205.1"
+    ],
+    [
+     [
+      0,
+      4
+     ],
+     [
+      8,
+      4
+     ]
+    ],
+    [
+     "R202.2",
+     [
+      26,
+      4
+     ],
+     [
+      30,
+      4
+     ],
+     "SW201.1"
+    ],
+    [
+     "SW201.2",
+     [
+      44,
+      4
+     ],
+     [
+      44,
+      8
+     ]
+    ],
+    [
+     [
+      26,
+      4
+     ],
+     [
+      26,
+      10
+     ]
+    ]
+   ],
+   "power": [
+    {
+     "net": "+3V3",
+     "pin": "R201.1"
+    },
+    {
+     "net": "GND",
+     "pin": "C205.2"
+    },
+    {
+     "net": "+3V3",
+     "pin": "R202.1"
+    },
+    {
+     "net": "GND",
+     "at": [
+      44,
+      8
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "net": "EN",
+     "at": [
+      8,
+      4
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "BOOT",
+     "at": [
+      26,
+      10
+     ],
+     "dir": "bottom"
+    }
+   ],
+   "nc": [],
+   "flags": []
+  },
+  {
+   "title": "I2S source termination",
+   "color": "teal",
+   "parts": [
+    {
+     "ref": "RN202",
+     "lib": "Device:R_Pack04",
+     "value": "4x33R",
+     "at": [
+      0,
+      0
+     ],
+     "fp": "Resistor_SMD:R_Array_Convex_4x0402",
+     "mpn": "4D02WGJ0330TCE",
+     "rot": 90,
+     "text": "above",
+     "fields": {
+      "LCSC": "C25501",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    }
+   ],
+   "wires": [],
+   "power": [],
+   "labels": [
+    {
+     "net": "I2S_MCLK",
+     "pin": "RN202.8"
+    },
+    {
+     "net": "I2S.MCLK",
+     "pin": "RN202.1"
+    },
+    {
+     "net": "I2S_BCLK",
+     "pin": "RN202.7"
+    },
+    {
+     "net": "I2S.BCLK",
+     "pin": "RN202.2"
+    },
+    {
+     "net": "I2S_LRCK",
+     "pin": "RN202.6"
+    },
+    {
+     "net": "I2S.LRCK",
+     "pin": "RN202.3"
+    },
+    {
+     "net": "I2S_DOUT",
+     "pin": "RN202.5"
+    },
+    {
+     "net": "I2S.DOUT",
+     "pin": "RN202.4"
+    }
+   ],
+   "nc": [],
+   "flags": []
+  },
+  {
+   "title": "Amplifier enables stay low at reset",
+   "color": "green",
+   "parts": [
+    {
+     "ref": "R203",
+     "lib": "Device:R_Small_US",
+     "value": "100k",
+     "at": [
+      0,
+      4
+     ],
+     "fp": "Resistor_SMD:R_0402_1005Metric",
+     "mpn": "0402WGF1003TCE",
+     "fields": {
+      "LCSC": "C25741",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    },
+    {
+     "ref": "R204",
+     "lib": "Device:R_Small_US",
+     "value": "100k",
+     "at": [
+      18,
+      4
+     ],
+     "fp": "Resistor_SMD:R_0402_1005Metric",
+     "mpn": "0402WGF1003TCE",
+     "fields": {
+      "LCSC": "C25741",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    }
+   ],
+   "wires": [
+    [
+     [
+      0,
+      0
+     ],
+     "R203.1"
+    ],
+    [
+     [
+      -4,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      18,
+      0
+     ],
+     "R204.1"
+    ],
+    [
+     [
+      14,
+      0
+     ],
+     [
+      18,
+      0
+     ]
+    ]
+   ],
+   "power": [
+    {
+     "net": "GND",
+     "pin": "R203.2"
+    },
+    {
+     "net": "GND",
+     "pin": "R204.2"
+    }
+   ],
+   "labels": [
+    {
+     "net": "SPK_EN",
+     "at": [
+      -4,
+      0
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "HP_EN",
+     "at": [
+      14,
+      0
+     ],
+     "dir": "left"
+    }
+   ],
+   "nc": [],
+   "flags": []
+  },
+  {
+   "title": "Debug header (UART, reset, boot), not fitted",
+   "color": "grey",
+   "parts": [
+    {
+     "ref": "J201",
+     "lib": "Connector_Generic:Conn_01x06",
+     "value": "DEBUG",
+     "at": [
+      0,
+      0
+     ],
+     "fp": "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical",
+     "mpn": "DNP",
+     "text": "right"
+    }
+   ],
+   "wires": [
+    [
+     "J201.1",
+     [
+      -16,
+      -4
+     ]
+    ]
+   ],
+   "power": [
+    {
+     "net": "+3V3",
+     "at": [
+      -16,
+      -4
+     ]
+    },
+    {
+     "net": "GND",
+     "pin": "J201.6"
+    }
+   ],
+   "labels": [
+    {
+     "net": "EN",
+     "pin": "J201.2"
+    },
+    {
+     "net": "UART_TX",
+     "pin": "J201.3"
+    },
+    {
+     "net": "UART_RX",
+     "pin": "J201.4"
+    },
+    {
+     "net": "BOOT",
+     "pin": "J201.5"
+    }
+   ],
+   "nc": [],
+   "flags": []
+  }
+ ],
+ "netclasses": [
+  {
+   "name": "Power",
+   "color": "red",
+   "nets": [
+    "VBUS",
+    "VSYS",
+    "VBAT",
+    "VSW",
+    "+3V3",
+    "+3V3A"
+   ]
+  },
+  {
+   "name": "USB",
+   "color": "purple",
+   "nets": [
+    "USB.*"
+   ]
+  },
+  {
+   "name": "I2S",
+   "color": "teal",
+   "nets": [
+    "I2S.*",
+    "I2S_*"
+   ]
+  },
+  {
+   "name": "Panel SPI",
+   "color": "green",
+   "nets": [
+    "TFT.*",
+    "KB.*"
+   ]
+  }
+ ],
+ "notes": [
+  "1. GPIO35 to 37 are used by the octal PSRAM inside the N16R8 module.",
+  "2. GPIO45 and GPIO46 are strapping pins and must be low at reset: they drive the two amplifier enables, which want the same.",
+  "3. Native USB on GPIO19/20 carries USB audio, USB MIDI and the USB-JTAG debug port.",
+  "4. Hold BOOT while plugging in USB to enter the ROM loader; the button is behind a hole in the rear wall.",
+  "5. Encoders use the four pulse counters; volume, battery and CC sensing use ADC1, which works while the radio is on."
+ ]
+}

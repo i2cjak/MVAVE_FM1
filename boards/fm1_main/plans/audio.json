@@ -1,0 +1,1718 @@
+{
+ "paper": "A3",
+ "title": "Audio: DAC, headphone amplifier, speaker amplifier",
+ "rev": "A",
+ "date": "2026-12-22",
+ "company": "FM1 pocket FM synthesizer",
+ "comments": [
+  "48 kHz stereo; speaker mutes in hardware when headphones are plugged in"
+ ],
+ "blocks": [
+  {
+   "title": "Stereo I2S DAC",
+   "color": "teal",
+   "parts": [
+    {
+     "ref": "U301",
+     "lib": "Audio:CS4344",
+     "value": "CJC4344H",
+     "at": [
+      0,
+      0
+     ],
+     "fp": "Package_SO:MSOP-10_3x3mm_P0.5mm",
+     "mpn": "CJC4344H",
+     "fields": {
+      "LCSC": "C41417669",
+      "Manufacturer": "ESHINE"
+     }
+    },
+    {
+     "ref": "C305",
+     "lib": "Device:C_Small",
+     "value": "10uF",
+     "at": [
+      -24,
+      -18
+     ],
+     "fp": "Capacitor_SMD:C_0603_1608Metric",
+     "mpn": "CL10A106KP8NNNC",
+     "fields": {
+      "LCSC": "C19702",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "C306",
+     "lib": "Device:C_Small",
+     "value": "100nF",
+     "at": [
+      -12,
+      -18
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05B104KO5NNNC",
+     "fields": {
+      "LCSC": "C1525",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "C301",
+     "lib": "Device:C_Small",
+     "value": "10uF",
+     "at": [
+      -26,
+      10
+     ],
+     "fp": "Capacitor_SMD:C_0603_1608Metric",
+     "mpn": "CL10A106KP8NNNC",
+     "fields": {
+      "LCSC": "C19702",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "C302",
+     "lib": "Device:C_Small",
+     "value": "100nF",
+     "at": [
+      -16,
+      10
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05B104KO5NNNC",
+     "fields": {
+      "LCSC": "C1525",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "C303",
+     "lib": "Device:C_Small",
+     "value": "10uF",
+     "at": [
+      26,
+      10
+     ],
+     "fp": "Capacitor_SMD:C_0603_1608Metric",
+     "mpn": "CL10A106KP8NNNC",
+     "fields": {
+      "LCSC": "C19702",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "C304",
+     "lib": "Device:C_Small",
+     "value": "100nF",
+     "at": [
+      16,
+      10
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05B104KO5NNNC",
+     "fields": {
+      "LCSC": "C1525",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "R302",
+     "lib": "Device:R_Small_US",
+     "value": "470R",
+     "at": [
+      20,
+      -22
+     ],
+     "fp": "Resistor_SMD:R_0402_1005Metric",
+     "mpn": "0402WGF4700TCE",
+     "rot": 90,
+     "fields": {
+      "LCSC": "C25117",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    },
+    {
+     "ref": "C308",
+     "lib": "Device:C_Small",
+     "value": "2.2nF",
+     "at": [
+      30,
+      -18
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "0402B222K500NT",
+     "fields": {
+      "LCSC": "C1531",
+      "Manufacturer": "Fenghua"
+     }
+    },
+    {
+     "ref": "R301",
+     "lib": "Device:R_Small_US",
+     "value": "470R",
+     "at": [
+      20,
+      -8
+     ],
+     "fp": "Resistor_SMD:R_0402_1005Metric",
+     "mpn": "0402WGF4700TCE",
+     "rot": 90,
+     "fields": {
+      "LCSC": "C25117",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    },
+    {
+     "ref": "C307",
+     "lib": "Device:C_Small",
+     "value": "2.2nF",
+     "at": [
+      30,
+      -4
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "0402B222K500NT",
+     "fields": {
+      "LCSC": "C1531",
+      "Manufacturer": "Fenghua"
+     }
+    }
+   ],
+   "wires": [
+    [
+     "U301.9",
+     [
+      0,
+      -22
+     ],
+     [
+      -24,
+      -22
+     ]
+    ],
+    [
+     [
+      -24,
+      -22
+     ],
+     "C305.1"
+    ],
+    [
+     [
+      -12,
+      -22
+     ],
+     "C306.1"
+    ],
+    [
+     "U301.5",
+     [
+      -16,
+      6
+     ],
+     [
+      -26,
+      6
+     ]
+    ],
+    [
+     [
+      -26,
+      6
+     ],
+     "C301.1"
+    ],
+    [
+     [
+      -16,
+      6
+     ],
+     "C302.1"
+    ],
+    [
+     "U301.6",
+     [
+      16,
+      6
+     ],
+     [
+      26,
+      6
+     ]
+    ],
+    [
+     [
+      26,
+      6
+     ],
+     "C303.1"
+    ],
+    [
+     [
+      16,
+      6
+     ],
+     "C304.1"
+    ],
+    [
+     "U301.10",
+     [
+      12,
+      -4
+     ],
+     [
+      12,
+      -22
+     ],
+     "R302.1"
+    ],
+    [
+     "R302.2",
+     [
+      30,
+      -22
+     ],
+     [
+      36,
+      -22
+     ]
+    ],
+    [
+     [
+      30,
+      -22
+     ],
+     "C308.1"
+    ],
+    [
+     "U301.7",
+     [
+      14,
+      0
+     ],
+     [
+      14,
+      -8
+     ],
+     "R301.1"
+    ],
+    [
+     "R301.2",
+     [
+      30,
+      -8
+     ],
+     [
+      36,
+      -8
+     ]
+    ],
+    [
+     [
+      30,
+      -8
+     ],
+     "C307.1"
+    ]
+   ],
+   "power": [
+    {
+     "net": "+3V3A",
+     "at": [
+      -24,
+      -22
+     ]
+    },
+    {
+     "net": "GND",
+     "pin": "C305.2"
+    },
+    {
+     "net": "GND",
+     "pin": "C306.2"
+    },
+    {
+     "net": "GND",
+     "pin": "U301.8"
+    },
+    {
+     "net": "GND",
+     "pin": "C301.2"
+    },
+    {
+     "net": "GND",
+     "pin": "C302.2"
+    },
+    {
+     "net": "GND",
+     "pin": "C303.2"
+    },
+    {
+     "net": "GND",
+     "pin": "C304.2"
+    },
+    {
+     "net": "GND",
+     "pin": "C308.2"
+    },
+    {
+     "net": "GND",
+     "pin": "C307.2"
+    }
+   ],
+   "labels": [
+    {
+     "net": "I2S.DOUT",
+     "pin": "U301.1"
+    },
+    {
+     "net": "I2S.BCLK",
+     "pin": "U301.2"
+    },
+    {
+     "net": "I2S.LRCK",
+     "pin": "U301.3"
+    },
+    {
+     "net": "I2S.MCLK",
+     "pin": "U301.4"
+    },
+    {
+     "net": "DAC_R",
+     "at": [
+      36,
+      -22
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "DAC_L",
+     "at": [
+      36,
+      -8
+     ],
+     "dir": "right"
+    }
+   ],
+   "nc": [],
+   "flags": []
+  },
+  {
+   "title": "Headphone amplifier input coupling",
+   "color": "teal",
+   "parts": [
+    {
+     "ref": "C309",
+     "lib": "Device:C_Small",
+     "value": "1uF",
+     "at": [
+      0,
+      0
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05A105KA5NQNC",
+     "rot": 90,
+     "fields": {
+      "LCSC": "C52923",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "C310",
+     "lib": "Device:C_Small",
+     "value": "1uF",
+     "at": [
+      0,
+      8
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05A105KA5NQNC",
+     "rot": 90,
+     "fields": {
+      "LCSC": "C52923",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "C311",
+     "lib": "Device:C_Small",
+     "value": "1uF",
+     "at": [
+      0,
+      16
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05A105KA5NQNC",
+     "rot": 90,
+     "fields": {
+      "LCSC": "C52923",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "C312",
+     "lib": "Device:C_Small",
+     "value": "1uF",
+     "at": [
+      0,
+      24
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05A105KA5NQNC",
+     "rot": 90,
+     "fields": {
+      "LCSC": "C52923",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    }
+   ],
+   "wires": [
+    [
+     "C309.2",
+     [
+      6,
+      0
+     ]
+    ],
+    [
+     [
+      -6,
+      0
+     ],
+     "C309.1"
+    ],
+    [
+     "C310.2",
+     [
+      6,
+      8
+     ]
+    ],
+    [
+     [
+      -8,
+      8
+     ],
+     "C310.1"
+    ],
+    [
+     "C311.2",
+     [
+      6,
+      16
+     ]
+    ],
+    [
+     [
+      -6,
+      16
+     ],
+     "C311.1"
+    ],
+    [
+     "C312.2",
+     [
+      6,
+      24
+     ]
+    ],
+    [
+     [
+      -8,
+      24
+     ],
+     "C312.1"
+    ]
+   ],
+   "power": [
+    {
+     "net": "GND",
+     "at": [
+      -8,
+      8
+     ]
+    },
+    {
+     "net": "GND",
+     "at": [
+      -8,
+      24
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "net": "INL_P",
+     "at": [
+      6,
+      0
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "DAC_L",
+     "at": [
+      -6,
+      0
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "INL_N",
+     "at": [
+      6,
+      8
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "INR_P",
+     "at": [
+      6,
+      16
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "DAC_R",
+     "at": [
+      -6,
+      16
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "INR_N",
+     "at": [
+      6,
+      24
+     ],
+     "dir": "right"
+    }
+   ],
+   "nc": [],
+   "flags": []
+  },
+  {
+   "title": "Ground-referenced headphone amplifier, 0 dB",
+   "color": "green",
+   "parts": [
+    {
+     "ref": "U302",
+     "lib": "Amplifier_Audio:PAM8908",
+     "value": "PAM8908",
+     "at": [
+      0,
+      0
+     ],
+     "fp": "Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm",
+     "mpn": "PAM8908JER",
+     "fields": {
+      "LCSC": "C33233",
+      "Manufacturer": "Diodes Incorporated"
+     }
+    },
+    {
+     "ref": "C316",
+     "lib": "Device:C_Small",
+     "value": "10uF",
+     "at": [
+      -26,
+      -24
+     ],
+     "fp": "Capacitor_SMD:C_0603_1608Metric",
+     "mpn": "CL10A106KP8NNNC",
+     "fields": {
+      "LCSC": "C19702",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "C317",
+     "lib": "Device:C_Small",
+     "value": "100nF",
+     "at": [
+      -14,
+      -24
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05B104KO5NNNC",
+     "fields": {
+      "LCSC": "C1525",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "C313",
+     "lib": "Device:C_Small",
+     "value": "2.2uF",
+     "at": [
+      20,
+      -10
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05A225MQ5NSNC",
+     "fields": {
+      "LCSC": "C12530",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "C314",
+     "lib": "Device:C_Small",
+     "value": "2.2uF",
+     "at": [
+      26,
+      14
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05A225MQ5NSNC",
+     "fields": {
+      "LCSC": "C12530",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "C315",
+     "lib": "Device:C_Small",
+     "value": "2.2uF",
+     "at": [
+      16,
+      16
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05A225MQ5NSNC",
+     "fields": {
+      "LCSC": "C12530",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    }
+   ],
+   "wires": [
+    [
+     "U302.14",
+     [
+      0,
+      -28
+     ],
+     [
+      -26,
+      -28
+     ]
+    ],
+    [
+     [
+      -26,
+      -28
+     ],
+     "C316.1"
+    ],
+    [
+     [
+      -14,
+      -28
+     ],
+     "C317.1"
+    ],
+    [
+     "U302.6",
+     [
+      -32,
+      -10
+     ]
+    ],
+    [
+     "U302.7",
+     [
+      -26,
+      -8
+     ]
+    ],
+    [
+     "U302.11",
+     "C313.1"
+    ],
+    [
+     "U302.9",
+     [
+      20,
+      -6
+     ],
+     "C313.2"
+    ],
+    [
+     "U302.12",
+     [
+      26,
+      10
+     ],
+     "C314.1"
+    ],
+    [
+     "U302.8",
+     [
+      16,
+      12
+     ],
+     "C315.1"
+    ],
+    [
+     "U302.17",
+     [
+      -2,
+      18
+     ],
+     [
+      2,
+      18
+     ],
+     "U302.15"
+    ],
+    [
+     "U302.10",
+     [
+      0,
+      18
+     ]
+    ]
+   ],
+   "power": [
+    {
+     "net": "+3V3A",
+     "at": [
+      -26,
+      -28
+     ]
+    },
+    {
+     "net": "GND",
+     "pin": "C316.2"
+    },
+    {
+     "net": "GND",
+     "pin": "C317.2"
+    },
+    {
+     "net": "+3V3A",
+     "at": [
+      -32,
+      -10
+     ]
+    },
+    {
+     "net": "GND",
+     "at": [
+      -26,
+      -8
+     ]
+    },
+    {
+     "net": "GND",
+     "pin": "C314.2"
+    },
+    {
+     "net": "GND",
+     "pin": "C315.2"
+    },
+    {
+     "net": "GND",
+     "at": [
+      0,
+      18
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "net": "HP_EN",
+     "pin": "U302.13"
+    },
+    {
+     "net": "INL_P",
+     "pin": "U302.2"
+    },
+    {
+     "net": "INL_N",
+     "pin": "U302.1"
+    },
+    {
+     "net": "INR_P",
+     "pin": "U302.3"
+    },
+    {
+     "net": "INR_N",
+     "pin": "U302.4"
+    },
+    {
+     "net": "HP_L",
+     "pin": "U302.16"
+    },
+    {
+     "net": "HP_R",
+     "pin": "U302.5"
+    }
+   ],
+   "nc": [],
+   "flags": []
+  },
+  {
+   "title": "Headphone / line output jack",
+   "color": "green",
+   "parts": [
+    {
+     "ref": "J301",
+     "lib": "Connector_Audio:AudioJack3_SwitchT",
+     "value": "PHONES",
+     "at": [
+      52,
+      0
+     ],
+     "fp": "fm1:Jack_3.5mm_PJ-327C-4A",
+     "mpn": "PJ-327C-4A",
+     "rot": 180,
+     "text": "above",
+     "fields": {
+      "LCSC": "C145813",
+      "Manufacturer": "Korean Hroparts"
+     }
+    },
+    {
+     "ref": "FB301",
+     "lib": "Device:FerriteBead_Small",
+     "value": "600R@100MHz",
+     "at": [
+      8,
+      -16
+     ],
+     "fp": "Inductor_SMD:L_0603_1608Metric",
+     "mpn": "GZ1608D601TF",
+     "rot": 90,
+     "fields": {
+      "LCSC": "C1002",
+      "Manufacturer": "Sunlord"
+     }
+    },
+    {
+     "ref": "R303",
+     "lib": "Device:R_Small_US",
+     "value": "10k",
+     "at": [
+      20,
+      -12
+     ],
+     "fp": "Resistor_SMD:R_0402_1005Metric",
+     "mpn": "0402WGF1002TCE",
+     "fields": {
+      "LCSC": "C25744",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    },
+    {
+     "ref": "D302",
+     "lib": "Device:D_TVS_Small",
+     "value": "H5VND5B",
+     "at": [
+      30,
+      -12
+     ],
+     "fp": "Diode_SMD:D_SOD-523",
+     "mpn": "H5VND5B",
+     "rot": 90,
+     "fields": {
+      "LCSC": "C20615818",
+      "Manufacturer": "hongjiacheng"
+     }
+    },
+    {
+     "ref": "FB302",
+     "lib": "Device:FerriteBead_Small",
+     "value": "600R@100MHz",
+     "at": [
+      8,
+      0
+     ],
+     "fp": "Inductor_SMD:L_0603_1608Metric",
+     "mpn": "GZ1608D601TF",
+     "rot": 90,
+     "fields": {
+      "LCSC": "C1002",
+      "Manufacturer": "Sunlord"
+     }
+    },
+    {
+     "ref": "R304",
+     "lib": "Device:R_Small_US",
+     "value": "10k",
+     "at": [
+      20,
+      4
+     ],
+     "fp": "Resistor_SMD:R_0402_1005Metric",
+     "mpn": "0402WGF1002TCE",
+     "fields": {
+      "LCSC": "C25744",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    },
+    {
+     "ref": "D303",
+     "lib": "Device:D_TVS_Small",
+     "value": "H5VND5B",
+     "at": [
+      30,
+      4
+     ],
+     "fp": "Diode_SMD:D_SOD-523",
+     "mpn": "H5VND5B",
+     "rot": 90,
+     "fields": {
+      "LCSC": "C20615818",
+      "Manufacturer": "hongjiacheng"
+     }
+    }
+   ],
+   "wires": [
+    [
+     [
+      0,
+      -16
+     ],
+     "FB301.1"
+    ],
+    [
+     "FB301.2",
+     [
+      20,
+      -16
+     ],
+     [
+      30,
+      -16
+     ],
+     [
+      40,
+      -16
+     ],
+     [
+      40,
+      -4
+     ],
+     "J301.T"
+    ],
+    [
+     [
+      20,
+      -16
+     ],
+     "R303.1"
+    ],
+    [
+     [
+      30,
+      -16
+     ],
+     "D302.2"
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     "FB302.1"
+    ],
+    [
+     "FB302.2",
+     [
+      20,
+      0
+     ],
+     [
+      30,
+      0
+     ],
+     "J301.R"
+    ],
+    [
+     [
+      20,
+      0
+     ],
+     "R304.1"
+    ],
+    [
+     [
+      30,
+      0
+     ],
+     "D303.2"
+    ],
+    [
+     "J301.TN",
+     [
+      44,
+      -6
+     ],
+     [
+      44,
+      -12
+     ]
+    ]
+   ],
+   "power": [
+    {
+     "net": "GND",
+     "pin": "R303.2"
+    },
+    {
+     "net": "GND",
+     "pin": "D302.1"
+    },
+    {
+     "net": "GND",
+     "pin": "R304.2"
+    },
+    {
+     "net": "GND",
+     "pin": "D303.1"
+    },
+    {
+     "net": "GND",
+     "pin": "J301.S"
+    }
+   ],
+   "labels": [
+    {
+     "net": "HP_L",
+     "at": [
+      0,
+      -16
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "HP_R",
+     "at": [
+      0,
+      0
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "HP_SW",
+     "at": [
+      44,
+      -12
+     ],
+     "dir": "top"
+    }
+   ],
+   "nc": [],
+   "flags": []
+  },
+  {
+   "title": "Plug detect and speaker auto-mute",
+   "color": "orange",
+   "parts": [
+    {
+     "ref": "R305",
+     "lib": "Device:R_Small_US",
+     "value": "1M",
+     "at": [
+      4,
+      -4
+     ],
+     "fp": "Resistor_SMD:R_0402_1005Metric",
+     "mpn": "0402WGF1004TCE",
+     "fields": {
+      "LCSC": "C26083",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    },
+    {
+     "ref": "R306",
+     "lib": "Device:R_Small_US",
+     "value": "100k",
+     "at": [
+      12,
+      0
+     ],
+     "fp": "Resistor_SMD:R_0402_1005Metric",
+     "mpn": "0402WGF1003TCE",
+     "rot": 90,
+     "fields": {
+      "LCSC": "C25741",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    },
+    {
+     "ref": "C318",
+     "lib": "Device:C_Small",
+     "value": "100nF",
+     "at": [
+      22,
+      4
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05B104KO5NNNC",
+     "fields": {
+      "LCSC": "C1525",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "Q301",
+     "lib": "Transistor_FET:AO3400A",
+     "value": "AO3400A",
+     "at": [
+      42,
+      0
+     ],
+     "fp": "Package_TO_SOT_SMD:SOT-23",
+     "mpn": "AO3400A",
+     "fields": {
+      "LCSC": "C20917",
+      "Manufacturer": "AOS"
+     }
+    },
+    {
+     "ref": "R307",
+     "lib": "Device:R_Small_US",
+     "value": "620k",
+     "at": [
+      54,
+      -8
+     ],
+     "fp": "Resistor_SMD:R_0402_1005Metric",
+     "mpn": "RC0402FR-07620KL",
+     "rot": 90,
+     "fields": {
+      "LCSC": "C137952",
+      "Manufacturer": "YAGEO"
+     }
+    }
+   ],
+   "wires": [
+    [
+     [
+      -4,
+      0
+     ],
+     [
+      4,
+      0
+     ],
+     "R306.1"
+    ],
+    [
+     "R305.2",
+     [
+      4,
+      0
+     ]
+    ],
+    [
+     "R306.2",
+     [
+      22,
+      0
+     ],
+     [
+      32,
+      0
+     ],
+     "Q301.1"
+    ],
+    [
+     [
+      22,
+      0
+     ],
+     "C318.1"
+    ],
+    [
+     [
+      32,
+      0
+     ],
+     [
+      32,
+      8
+     ]
+    ],
+    [
+     "Q301.3",
+     [
+      44,
+      -8
+     ],
+     "R307.1"
+    ],
+    [
+     "R307.2",
+     [
+      60,
+      -8
+     ]
+    ],
+    [
+     [
+      44,
+      -8
+     ],
+     [
+      44,
+      -12
+     ]
+    ]
+   ],
+   "power": [
+    {
+     "net": "+3V3",
+     "pin": "R305.1"
+    },
+    {
+     "net": "GND",
+     "pin": "C318.2"
+    },
+    {
+     "net": "GND",
+     "pin": "Q301.2"
+    }
+   ],
+   "labels": [
+    {
+     "net": "HP_SW",
+     "at": [
+      -4,
+      0
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "HP_DET",
+     "at": [
+      32,
+      8
+     ],
+     "dir": "bottom"
+    },
+    {
+     "net": "SPK_EN",
+     "at": [
+      60,
+      -8
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "SPK_SD",
+     "at": [
+      44,
+      -12
+     ],
+     "dir": "top"
+    }
+   ],
+   "nc": [],
+   "flags": []
+  },
+  {
+   "title": "Class-D speaker amplifier, 6 dB, (L+R)/2 mono",
+   "color": "red",
+   "parts": [
+    {
+     "ref": "U303",
+     "lib": "fm1:MAX98357A",
+     "value": "MAX98357AETE",
+     "at": [
+      0,
+      0
+     ],
+     "fp": "Package_DFN_QFN:TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm",
+     "mpn": "MAX98357AETE+T",
+     "fields": {
+      "LCSC": "C910544",
+      "Manufacturer": "Analog Devices"
+     }
+    },
+    {
+     "ref": "C319",
+     "lib": "Device:C_Small",
+     "value": "10uF",
+     "at": [
+      -24,
+      -18
+     ],
+     "fp": "Capacitor_SMD:C_0603_1608Metric",
+     "mpn": "CL10A106KP8NNNC",
+     "fields": {
+      "LCSC": "C19702",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "C320",
+     "lib": "Device:C_Small",
+     "value": "100nF",
+     "at": [
+      -12,
+      -18
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05B104KO5NNNC",
+     "fields": {
+      "LCSC": "C1525",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "J302",
+     "lib": "Connector_Generic:Conn_01x02",
+     "value": "SPEAKER 8R",
+     "at": [
+      28,
+      -6
+     ],
+     "fp": "Connector_Molex:Molex_PicoBlade_53261-0271_1x02-1MP_P1.25mm_Horizontal",
+     "mpn": "ZX-MX1.25-2PWT",
+     "text": "right",
+     "fields": {
+      "LCSC": "C7430468",
+      "Manufacturer": "Megastar"
+     }
+    }
+   ],
+   "wires": [
+    [
+     "U303.2",
+     [
+      -28,
+      4
+     ]
+    ],
+    [
+     "U303.7",
+     [
+      0,
+      -22
+     ],
+     [
+      -24,
+      -22
+     ]
+    ],
+    [
+     [
+      -24,
+      -22
+     ],
+     "C319.1"
+    ],
+    [
+     [
+      -12,
+      -22
+     ],
+     "C320.1"
+    ],
+    [
+     "U303.3",
+     [
+      -2,
+      12
+     ],
+     [
+      2,
+      12
+     ],
+     "U303.17"
+    ],
+    [
+     "U303.9",
+     "J302.1"
+    ],
+    [
+     "U303.10",
+     "J302.2"
+    ]
+   ],
+   "power": [
+    {
+     "net": "VSW",
+     "at": [
+      -28,
+      4
+     ]
+    },
+    {
+     "net": "VSW",
+     "at": [
+      -24,
+      -22
+     ]
+    },
+    {
+     "net": "GND",
+     "pin": "C319.2"
+    },
+    {
+     "net": "GND",
+     "pin": "C320.2"
+    },
+    {
+     "net": "GND",
+     "at": [
+      0,
+      12
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "net": "I2S.DOUT",
+     "pin": "U303.1"
+    },
+    {
+     "net": "I2S.BCLK",
+     "pin": "U303.16"
+    },
+    {
+     "net": "I2S.LRCK",
+     "pin": "U303.14"
+    },
+    {
+     "net": "SPK_SD",
+     "pin": "U303.4"
+    }
+   ],
+   "nc": [],
+   "flags": []
+  },
+  {
+   "title": "Sheet interface",
+   "color": "grey",
+   "parts": [],
+   "wires": [
+    [
+     [
+      4,
+      4
+     ],
+     [
+      10,
+      4
+     ]
+    ],
+    [
+     [
+      4,
+      6
+     ],
+     [
+      10,
+      6
+     ]
+    ],
+    [
+     [
+      4,
+      8
+     ],
+     [
+      10,
+      8
+     ]
+    ],
+    [
+     [
+      4,
+      10
+     ],
+     [
+      10,
+      10
+     ]
+    ],
+    [
+     [
+      4,
+      14
+     ],
+     [
+      10,
+      14
+     ]
+    ],
+    [
+     [
+      4,
+      18
+     ],
+     [
+      10,
+      18
+     ]
+    ],
+    [
+     [
+      4,
+      22
+     ],
+     [
+      10,
+      22
+     ]
+    ]
+   ],
+   "power": [],
+   "labels": [
+    {
+     "net": "I2S.MCLK",
+     "at": [
+      4,
+      4
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "I2S.MCLK",
+     "at": [
+      10,
+      4
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "I2S.BCLK",
+     "at": [
+      4,
+      6
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "I2S.BCLK",
+     "at": [
+      10,
+      6
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "I2S.LRCK",
+     "at": [
+      4,
+      8
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "I2S.LRCK",
+     "at": [
+      10,
+      8
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "I2S.DOUT",
+     "at": [
+      4,
+      10
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "I2S.DOUT",
+     "at": [
+      10,
+      10
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "HP_EN",
+     "at": [
+      4,
+      14
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "HP_EN",
+     "at": [
+      10,
+      14
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "SPK_EN",
+     "at": [
+      4,
+      18
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "SPK_EN",
+     "at": [
+      10,
+      18
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "HP_DET",
+     "at": [
+      4,
+      22
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "HP_DET",
+     "at": [
+      10,
+      22
+     ],
+     "dir": "right"
+    }
+   ],
+   "nc": [],
+   "flags": []
+  }
+ ],
+ "netclasses": [
+  {
+   "name": "Power",
+   "color": "red",
+   "nets": [
+    "VBUS",
+    "VSYS",
+    "VBAT",
+    "VSW",
+    "+3V3",
+    "+3V3A"
+   ]
+  },
+  {
+   "name": "I2S",
+   "color": "teal",
+   "nets": [
+    "I2S.*",
+    "I2S_*"
+   ]
+  }
+ ],
+ "notes": [
+  "1. MCLK is 256 x fs; the DAC works out the ratio by itself.",
+  "2. R301/C307 and R302/C308 roll off the DAC images at 154 kHz.",
+  "3. The headphone amplifier makes its own negative rail, so the jack needs no output capacitors and doubles as a line output.",
+  "4. The jack tip switch opens on insertion: HP_DET goes high and Q301 pulls SPK_SD low, which shuts the speaker amplifier down without firmware.",
+  "5. R307 with the 100 k inside U303 puts 0.46 V on SD_MODE, which selects the left plus right mix.",
+  "6. U301 is pin compatible with CS4344 and GC4344."
+ ]
+}

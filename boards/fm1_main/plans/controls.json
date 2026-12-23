@@ -1,0 +1,4045 @@
+{
+ "paper": "A2",
+ "title": "Controls: 27-key keyboard, 10 buttons, 4 encoders, volume",
+ "rev": "A",
+ "date": "2026-12-22",
+ "company": "FM1 pocket FM synthesizer",
+ "comments": [
+  "One SPI byte per column scans 41 switches every 0.5 ms"
+ ],
+ "blocks": [
+  {
+   "title": "Key matrix, 7 columns x 6 rows, one diode per key (full N-key rollover)",
+   "color": "blue",
+   "parts": [
+    {
+     "ref": "D501",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      0,
+      4
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW501",
+     "lib": "Switch:SW_Push",
+     "value": "C3",
+     "at": [
+      6,
+      6
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    },
+    {
+     "ref": "D502",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      0,
+      18
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW502",
+     "lib": "Switch:SW_Push",
+     "value": "C#3",
+     "at": [
+      6,
+      20
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    },
+    {
+     "ref": "D503",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      0,
+      32
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW503",
+     "lib": "Switch:SW_Push",
+     "value": "D3",
+     "at": [
+      6,
+      34
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    },
+    {
+     "ref": "D504",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      0,
+      46
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW504",
+     "lib": "Switch:SW_Push",
+     "value": "D#3",
+     "at": [
+      6,
+      48
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    },
+    {
+     "ref": "D505",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      0,
+      60
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW505",
+     "lib": "Switch:SW_Push",
+     "value": "E3",
+     "at": [
+      6,
+      62
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    },
+    {
+     "ref": "D506",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      0,
+      74
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW506",
+     "lib": "Switch:SW_Push",
+     "value": "F3",
+     "at": [
+      6,
+      76
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    },
+    {
+     "ref": "D507",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      24,
+      4
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW507",
+     "lib": "Switch:SW_Push",
+     "value": "F#3",
+     "at": [
+      30,
+      6
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    },
+    {
+     "ref": "D508",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      24,
+      18
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW508",
+     "lib": "Switch:SW_Push",
+     "value": "G3",
+     "at": [
+      30,
+      20
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    },
+    {
+     "ref": "D509",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      24,
+      32
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW509",
+     "lib": "Switch:SW_Push",
+     "value": "G#3",
+     "at": [
+      30,
+      34
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    },
+    {
+     "ref": "D510",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      24,
+      46
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW510",
+     "lib": "Switch:SW_Push",
+     "value": "A3",
+     "at": [
+      30,
+      48
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    },
+    {
+     "ref": "D511",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      24,
+      60
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW511",
+     "lib": "Switch:SW_Push",
+     "value": "A#3",
+     "at": [
+      30,
+      62
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    },
+    {
+     "ref": "D512",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      24,
+      74
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW512",
+     "lib": "Switch:SW_Push",
+     "value": "B3",
+     "at": [
+      30,
+      76
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    },
+    {
+     "ref": "D513",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      48,
+      4
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW513",
+     "lib": "Switch:SW_Push",
+     "value": "C4",
+     "at": [
+      54,
+      6
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    },
+    {
+     "ref": "D514",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      48,
+      18
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW514",
+     "lib": "Switch:SW_Push",
+     "value": "C#4",
+     "at": [
+      54,
+      20
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    },
+    {
+     "ref": "D515",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      48,
+      32
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW515",
+     "lib": "Switch:SW_Push",
+     "value": "D4",
+     "at": [
+      54,
+      34
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    },
+    {
+     "ref": "D516",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      48,
+      46
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW516",
+     "lib": "Switch:SW_Push",
+     "value": "D#4",
+     "at": [
+      54,
+      48
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    },
+    {
+     "ref": "D517",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      48,
+      60
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW517",
+     "lib": "Switch:SW_Push",
+     "value": "E4",
+     "at": [
+      54,
+      62
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    },
+    {
+     "ref": "D518",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      48,
+      74
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW518",
+     "lib": "Switch:SW_Push",
+     "value": "F4",
+     "at": [
+      54,
+      76
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    },
+    {
+     "ref": "D519",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      72,
+      4
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW519",
+     "lib": "Switch:SW_Push",
+     "value": "F#4",
+     "at": [
+      78,
+      6
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    },
+    {
+     "ref": "D520",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      72,
+      18
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW520",
+     "lib": "Switch:SW_Push",
+     "value": "G4",
+     "at": [
+      78,
+      20
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    },
+    {
+     "ref": "D521",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      72,
+      32
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW521",
+     "lib": "Switch:SW_Push",
+     "value": "G#4",
+     "at": [
+      78,
+      34
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    },
+    {
+     "ref": "D522",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      72,
+      46
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW522",
+     "lib": "Switch:SW_Push",
+     "value": "A4",
+     "at": [
+      78,
+      48
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    },
+    {
+     "ref": "D523",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      72,
+      60
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW523",
+     "lib": "Switch:SW_Push",
+     "value": "A#4",
+     "at": [
+      78,
+      62
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    },
+    {
+     "ref": "D524",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      72,
+      74
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW524",
+     "lib": "Switch:SW_Push",
+     "value": "B4",
+     "at": [
+      78,
+      76
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    },
+    {
+     "ref": "D525",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      96,
+      4
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW525",
+     "lib": "Switch:SW_Push",
+     "value": "C5",
+     "at": [
+      102,
+      6
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    },
+    {
+     "ref": "D526",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      96,
+      18
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW526",
+     "lib": "Switch:SW_Push",
+     "value": "C#5",
+     "at": [
+      102,
+      20
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    },
+    {
+     "ref": "D527",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      96,
+      32
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW527",
+     "lib": "Switch:SW_Push",
+     "value": "D5",
+     "at": [
+      102,
+      34
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    },
+    {
+     "ref": "D531",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      96,
+      46
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW531",
+     "lib": "Switch:SW_Push",
+     "value": "OCT-",
+     "at": [
+      102,
+      48
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    },
+    {
+     "ref": "D532",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      96,
+      60
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW532",
+     "lib": "Switch:SW_Push",
+     "value": "OCT+",
+     "at": [
+      102,
+      62
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    },
+    {
+     "ref": "D533",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      96,
+      74
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW533",
+     "lib": "Switch:SW_Push",
+     "value": "SHIFT",
+     "at": [
+      102,
+      76
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    },
+    {
+     "ref": "D534",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      120,
+      4
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW534",
+     "lib": "Switch:SW_Push",
+     "value": "MENU",
+     "at": [
+      126,
+      6
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    },
+    {
+     "ref": "D535",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      120,
+      18
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW535",
+     "lib": "Switch:SW_Push",
+     "value": "MODE",
+     "at": [
+      126,
+      20
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    },
+    {
+     "ref": "D536",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      120,
+      32
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW536",
+     "lib": "Switch:SW_Push",
+     "value": "FX",
+     "at": [
+      126,
+      34
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    },
+    {
+     "ref": "D537",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      120,
+      46
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW537",
+     "lib": "Switch:SW_Push",
+     "value": "ARP",
+     "at": [
+      126,
+      48
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    },
+    {
+     "ref": "D538",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      120,
+      60
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW538",
+     "lib": "Switch:SW_Push",
+     "value": "SEQ",
+     "at": [
+      126,
+      62
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    },
+    {
+     "ref": "D539",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      120,
+      74
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW539",
+     "lib": "Switch:SW_Push",
+     "value": "REC",
+     "at": [
+      126,
+      76
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    },
+    {
+     "ref": "D540",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      144,
+      4
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 90,
+     "text": "left",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "SW540",
+     "lib": "Switch:SW_Push",
+     "value": "PLAY",
+     "at": [
+      150,
+      6
+     ],
+     "fp": "fm1:SW_Push_XKB_TS-1187A",
+     "mpn": "TS-1187A-B-A-B",
+     "text": "below",
+     "fields": {
+      "LCSC": "C318884",
+      "Manufacturer": "XKB Connection"
+     }
+    }
+   ],
+   "wires": [
+    [
+     [
+      0,
+      0
+     ],
+     "D501.2"
+    ],
+    [
+     "D501.1",
+     "SW501.1"
+    ],
+    [
+     "SW501.2",
+     [
+      14,
+      6
+     ]
+    ],
+    [
+     [
+      0,
+      14
+     ],
+     "D502.2"
+    ],
+    [
+     "D502.1",
+     "SW502.1"
+    ],
+    [
+     "SW502.2",
+     [
+      14,
+      20
+     ]
+    ],
+    [
+     [
+      0,
+      28
+     ],
+     "D503.2"
+    ],
+    [
+     "D503.1",
+     "SW503.1"
+    ],
+    [
+     "SW503.2",
+     [
+      14,
+      34
+     ]
+    ],
+    [
+     [
+      0,
+      42
+     ],
+     "D504.2"
+    ],
+    [
+     "D504.1",
+     "SW504.1"
+    ],
+    [
+     "SW504.2",
+     [
+      14,
+      48
+     ]
+    ],
+    [
+     [
+      0,
+      56
+     ],
+     "D505.2"
+    ],
+    [
+     "D505.1",
+     "SW505.1"
+    ],
+    [
+     "SW505.2",
+     [
+      14,
+      62
+     ]
+    ],
+    [
+     [
+      0,
+      70
+     ],
+     "D506.2"
+    ],
+    [
+     "D506.1",
+     "SW506.1"
+    ],
+    [
+     "SW506.2",
+     [
+      14,
+      76
+     ]
+    ],
+    [
+     [
+      24,
+      0
+     ],
+     "D507.2"
+    ],
+    [
+     "D507.1",
+     "SW507.1"
+    ],
+    [
+     "SW507.2",
+     [
+      38,
+      6
+     ]
+    ],
+    [
+     [
+      24,
+      14
+     ],
+     "D508.2"
+    ],
+    [
+     "D508.1",
+     "SW508.1"
+    ],
+    [
+     "SW508.2",
+     [
+      38,
+      20
+     ]
+    ],
+    [
+     [
+      24,
+      28
+     ],
+     "D509.2"
+    ],
+    [
+     "D509.1",
+     "SW509.1"
+    ],
+    [
+     "SW509.2",
+     [
+      38,
+      34
+     ]
+    ],
+    [
+     [
+      24,
+      42
+     ],
+     "D510.2"
+    ],
+    [
+     "D510.1",
+     "SW510.1"
+    ],
+    [
+     "SW510.2",
+     [
+      38,
+      48
+     ]
+    ],
+    [
+     [
+      24,
+      56
+     ],
+     "D511.2"
+    ],
+    [
+     "D511.1",
+     "SW511.1"
+    ],
+    [
+     "SW511.2",
+     [
+      38,
+      62
+     ]
+    ],
+    [
+     [
+      24,
+      70
+     ],
+     "D512.2"
+    ],
+    [
+     "D512.1",
+     "SW512.1"
+    ],
+    [
+     "SW512.2",
+     [
+      38,
+      76
+     ]
+    ],
+    [
+     [
+      48,
+      0
+     ],
+     "D513.2"
+    ],
+    [
+     "D513.1",
+     "SW513.1"
+    ],
+    [
+     "SW513.2",
+     [
+      62,
+      6
+     ]
+    ],
+    [
+     [
+      48,
+      14
+     ],
+     "D514.2"
+    ],
+    [
+     "D514.1",
+     "SW514.1"
+    ],
+    [
+     "SW514.2",
+     [
+      62,
+      20
+     ]
+    ],
+    [
+     [
+      48,
+      28
+     ],
+     "D515.2"
+    ],
+    [
+     "D515.1",
+     "SW515.1"
+    ],
+    [
+     "SW515.2",
+     [
+      62,
+      34
+     ]
+    ],
+    [
+     [
+      48,
+      42
+     ],
+     "D516.2"
+    ],
+    [
+     "D516.1",
+     "SW516.1"
+    ],
+    [
+     "SW516.2",
+     [
+      62,
+      48
+     ]
+    ],
+    [
+     [
+      48,
+      56
+     ],
+     "D517.2"
+    ],
+    [
+     "D517.1",
+     "SW517.1"
+    ],
+    [
+     "SW517.2",
+     [
+      62,
+      62
+     ]
+    ],
+    [
+     [
+      48,
+      70
+     ],
+     "D518.2"
+    ],
+    [
+     "D518.1",
+     "SW518.1"
+    ],
+    [
+     "SW518.2",
+     [
+      62,
+      76
+     ]
+    ],
+    [
+     [
+      72,
+      0
+     ],
+     "D519.2"
+    ],
+    [
+     "D519.1",
+     "SW519.1"
+    ],
+    [
+     "SW519.2",
+     [
+      86,
+      6
+     ]
+    ],
+    [
+     [
+      72,
+      14
+     ],
+     "D520.2"
+    ],
+    [
+     "D520.1",
+     "SW520.1"
+    ],
+    [
+     "SW520.2",
+     [
+      86,
+      20
+     ]
+    ],
+    [
+     [
+      72,
+      28
+     ],
+     "D521.2"
+    ],
+    [
+     "D521.1",
+     "SW521.1"
+    ],
+    [
+     "SW521.2",
+     [
+      86,
+      34
+     ]
+    ],
+    [
+     [
+      72,
+      42
+     ],
+     "D522.2"
+    ],
+    [
+     "D522.1",
+     "SW522.1"
+    ],
+    [
+     "SW522.2",
+     [
+      86,
+      48
+     ]
+    ],
+    [
+     [
+      72,
+      56
+     ],
+     "D523.2"
+    ],
+    [
+     "D523.1",
+     "SW523.1"
+    ],
+    [
+     "SW523.2",
+     [
+      86,
+      62
+     ]
+    ],
+    [
+     [
+      72,
+      70
+     ],
+     "D524.2"
+    ],
+    [
+     "D524.1",
+     "SW524.1"
+    ],
+    [
+     "SW524.2",
+     [
+      86,
+      76
+     ]
+    ],
+    [
+     [
+      96,
+      0
+     ],
+     "D525.2"
+    ],
+    [
+     "D525.1",
+     "SW525.1"
+    ],
+    [
+     "SW525.2",
+     [
+      110,
+      6
+     ]
+    ],
+    [
+     [
+      96,
+      14
+     ],
+     "D526.2"
+    ],
+    [
+     "D526.1",
+     "SW526.1"
+    ],
+    [
+     "SW526.2",
+     [
+      110,
+      20
+     ]
+    ],
+    [
+     [
+      96,
+      28
+     ],
+     "D527.2"
+    ],
+    [
+     "D527.1",
+     "SW527.1"
+    ],
+    [
+     "SW527.2",
+     [
+      110,
+      34
+     ]
+    ],
+    [
+     [
+      96,
+      42
+     ],
+     "D531.2"
+    ],
+    [
+     "D531.1",
+     "SW531.1"
+    ],
+    [
+     "SW531.2",
+     [
+      110,
+      48
+     ]
+    ],
+    [
+     [
+      96,
+      56
+     ],
+     "D532.2"
+    ],
+    [
+     "D532.1",
+     "SW532.1"
+    ],
+    [
+     "SW532.2",
+     [
+      110,
+      62
+     ]
+    ],
+    [
+     [
+      96,
+      70
+     ],
+     "D533.2"
+    ],
+    [
+     "D533.1",
+     "SW533.1"
+    ],
+    [
+     "SW533.2",
+     [
+      110,
+      76
+     ]
+    ],
+    [
+     [
+      120,
+      0
+     ],
+     "D534.2"
+    ],
+    [
+     "D534.1",
+     "SW534.1"
+    ],
+    [
+     "SW534.2",
+     [
+      134,
+      6
+     ]
+    ],
+    [
+     [
+      120,
+      14
+     ],
+     "D535.2"
+    ],
+    [
+     "D535.1",
+     "SW535.1"
+    ],
+    [
+     "SW535.2",
+     [
+      134,
+      20
+     ]
+    ],
+    [
+     [
+      120,
+      28
+     ],
+     "D536.2"
+    ],
+    [
+     "D536.1",
+     "SW536.1"
+    ],
+    [
+     "SW536.2",
+     [
+      134,
+      34
+     ]
+    ],
+    [
+     [
+      120,
+      42
+     ],
+     "D537.2"
+    ],
+    [
+     "D537.1",
+     "SW537.1"
+    ],
+    [
+     "SW537.2",
+     [
+      134,
+      48
+     ]
+    ],
+    [
+     [
+      120,
+      56
+     ],
+     "D538.2"
+    ],
+    [
+     "D538.1",
+     "SW538.1"
+    ],
+    [
+     "SW538.2",
+     [
+      134,
+      62
+     ]
+    ],
+    [
+     [
+      120,
+      70
+     ],
+     "D539.2"
+    ],
+    [
+     "D539.1",
+     "SW539.1"
+    ],
+    [
+     "SW539.2",
+     [
+      134,
+      76
+     ]
+    ],
+    [
+     [
+      144,
+      0
+     ],
+     "D540.2"
+    ],
+    [
+     "D540.1",
+     "SW540.1"
+    ],
+    [
+     "SW540.2",
+     [
+      158,
+      6
+     ]
+    ],
+    [
+     [
+      -4,
+      0
+     ],
+     [
+      144,
+      0
+     ]
+    ],
+    [
+     [
+      -4,
+      14
+     ],
+     [
+      120,
+      14
+     ]
+    ],
+    [
+     [
+      -4,
+      28
+     ],
+     [
+      120,
+      28
+     ]
+    ],
+    [
+     [
+      -4,
+      42
+     ],
+     [
+      120,
+      42
+     ]
+    ],
+    [
+     [
+      -4,
+      56
+     ],
+     [
+      120,
+      56
+     ]
+    ],
+    [
+     [
+      -4,
+      70
+     ],
+     [
+      120,
+      70
+     ]
+    ],
+    [
+     [
+      14,
+      -4
+     ],
+     [
+      14,
+      76
+     ]
+    ],
+    [
+     [
+      38,
+      -4
+     ],
+     [
+      38,
+      76
+     ]
+    ],
+    [
+     [
+      62,
+      -4
+     ],
+     [
+      62,
+      76
+     ]
+    ],
+    [
+     [
+      86,
+      -4
+     ],
+     [
+      86,
+      76
+     ]
+    ],
+    [
+     [
+      110,
+      -4
+     ],
+     [
+      110,
+      76
+     ]
+    ],
+    [
+     [
+      134,
+      -4
+     ],
+     [
+      134,
+      76
+     ]
+    ],
+    [
+     [
+      158,
+      -4
+     ],
+     [
+      158,
+      6
+     ]
+    ]
+   ],
+   "power": [],
+   "labels": [
+    {
+     "net": "ROW0",
+     "at": [
+      -4,
+      0
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "ROW1",
+     "at": [
+      -4,
+      14
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "ROW2",
+     "at": [
+      -4,
+      28
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "ROW3",
+     "at": [
+      -4,
+      42
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "ROW4",
+     "at": [
+      -4,
+      56
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "ROW5",
+     "at": [
+      -4,
+      70
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "COL0",
+     "at": [
+      14,
+      -4
+     ],
+     "dir": "top"
+    },
+    {
+     "net": "COL1",
+     "at": [
+      38,
+      -4
+     ],
+     "dir": "top"
+    },
+    {
+     "net": "COL2",
+     "at": [
+      62,
+      -4
+     ],
+     "dir": "top"
+    },
+    {
+     "net": "COL3",
+     "at": [
+      86,
+      -4
+     ],
+     "dir": "top"
+    },
+    {
+     "net": "COL4",
+     "at": [
+      110,
+      -4
+     ],
+     "dir": "top"
+    },
+    {
+     "net": "COL5",
+     "at": [
+      134,
+      -4
+     ],
+     "dir": "top"
+    },
+    {
+     "net": "COL6",
+     "at": [
+      158,
+      -4
+     ],
+     "dir": "top"
+    }
+   ],
+   "nc": [],
+   "flags": []
+  },
+  {
+   "title": "Column driver",
+   "color": "green",
+   "parts": [
+    {
+     "ref": "U501",
+     "lib": "74xx:74HC595",
+     "value": "74HC595PW",
+     "at": [
+      0,
+      0
+     ],
+     "fp": "Package_SO:TSSOP-16_4.4x5mm_P0.65mm",
+     "mpn": "74HC595PW,118",
+     "fields": {
+      "LCSC": "C5948",
+      "Manufacturer": "Nexperia"
+     }
+    },
+    {
+     "ref": "C501",
+     "lib": "Device:C_Small",
+     "value": "100nF",
+     "at": [
+      16,
+      -14
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05B104KO5NNNC",
+     "fields": {
+      "LCSC": "C1525",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    }
+   ],
+   "wires": [
+    [
+     "U501.10",
+     [
+      -24,
+      -2
+     ]
+    ],
+    [
+     "U501.16",
+     [
+      0,
+      -18
+     ],
+     [
+      16,
+      -18
+     ]
+    ],
+    [
+     [
+      16,
+      -18
+     ],
+     "C501.1"
+    ]
+   ],
+   "power": [
+    {
+     "net": "+3V3",
+     "at": [
+      -24,
+      -2
+     ]
+    },
+    {
+     "net": "GND",
+     "pin": "U501.13"
+    },
+    {
+     "net": "GND",
+     "pin": "U501.8"
+    },
+    {
+     "net": "+3V3",
+     "at": [
+      0,
+      -18
+     ]
+    },
+    {
+     "net": "GND",
+     "pin": "C501.2"
+    }
+   ],
+   "labels": [
+    {
+     "net": "KB.MOSI",
+     "pin": "U501.14"
+    },
+    {
+     "net": "KB.SCK",
+     "pin": "U501.11"
+    },
+    {
+     "net": "KB.LATCH",
+     "pin": "U501.12"
+    },
+    {
+     "net": "COL0",
+     "pin": "U501.15"
+    },
+    {
+     "net": "COL1",
+     "pin": "U501.1"
+    },
+    {
+     "net": "COL2",
+     "pin": "U501.2"
+    },
+    {
+     "net": "COL3",
+     "pin": "U501.3"
+    },
+    {
+     "net": "COL4",
+     "pin": "U501.4"
+    },
+    {
+     "net": "COL5",
+     "pin": "U501.5"
+    },
+    {
+     "net": "COL6",
+     "pin": "U501.6"
+    },
+    {
+     "net": "CHG_FAST",
+     "pin": "U501.7"
+    }
+   ],
+   "nc": [
+    "U501.9"
+   ],
+   "flags": []
+  },
+  {
+   "title": "Row reader",
+   "color": "green",
+   "parts": [
+    {
+     "ref": "U502",
+     "lib": "74xx:74HC165",
+     "value": "74HC165PW",
+     "at": [
+      0,
+      0
+     ],
+     "fp": "Package_SO:TSSOP-16_4.4x5mm_P0.65mm",
+     "mpn": "74HC165PW,118",
+     "fields": {
+      "LCSC": "C80696",
+      "Manufacturer": "Nexperia"
+     }
+    },
+    {
+     "ref": "C502",
+     "lib": "Device:C_Small",
+     "value": "100nF",
+     "at": [
+      16,
+      -24
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05B104KO5NNNC",
+     "fields": {
+      "LCSC": "C1525",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    }
+   ],
+   "wires": [
+    [
+     "U502.10",
+     [
+      -26,
+      -12
+     ]
+    ],
+    [
+     "U502.16",
+     [
+      0,
+      -28
+     ],
+     [
+      16,
+      -28
+     ]
+    ],
+    [
+     [
+      16,
+      -28
+     ],
+     "C502.1"
+    ]
+   ],
+   "power": [
+    {
+     "net": "GND",
+     "at": [
+      -26,
+      -12
+     ]
+    },
+    {
+     "net": "GND",
+     "pin": "U502.15"
+    },
+    {
+     "net": "GND",
+     "pin": "U502.8"
+    },
+    {
+     "net": "+3V3",
+     "at": [
+      0,
+      -28
+     ]
+    },
+    {
+     "net": "GND",
+     "pin": "C502.2"
+    }
+   ],
+   "labels": [
+    {
+     "net": "ROW0",
+     "pin": "U502.11"
+    },
+    {
+     "net": "ROW1",
+     "pin": "U502.12"
+    },
+    {
+     "net": "ROW2",
+     "pin": "U502.13"
+    },
+    {
+     "net": "ROW3",
+     "pin": "U502.14"
+    },
+    {
+     "net": "ROW4",
+     "pin": "U502.3"
+    },
+    {
+     "net": "ROW5",
+     "pin": "U502.4"
+    },
+    {
+     "net": "HP_DET",
+     "pin": "U502.5"
+    },
+    {
+     "net": "CHG_STAT",
+     "pin": "U502.6"
+    },
+    {
+     "net": "KB.LATCH",
+     "pin": "U502.1"
+    },
+    {
+     "net": "KB.SCK",
+     "pin": "U502.2"
+    },
+    {
+     "net": "KB.MISO",
+     "pin": "U502.9"
+    }
+   ],
+   "nc": [
+    "U502.7"
+   ],
+   "flags": []
+  },
+  {
+   "title": "Pull-ups",
+   "color": "orange",
+   "parts": [
+    {
+     "ref": "RN501",
+     "lib": "Device:R_Pack04",
+     "value": "4x10k",
+     "at": [
+      0,
+      0
+     ],
+     "fp": "Resistor_SMD:R_Array_Convex_4x0603",
+     "mpn": "4D03WGJ0103T5E",
+     "text": "right",
+     "fields": {
+      "LCSC": "C29718",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    },
+    {
+     "ref": "RN502",
+     "lib": "Device:R_Pack04",
+     "value": "4x10k",
+     "at": [
+      22,
+      0
+     ],
+     "fp": "Resistor_SMD:R_Array_Convex_4x0603",
+     "mpn": "4D03WGJ0103T5E",
+     "text": "right",
+     "fields": {
+      "LCSC": "C29718",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    },
+    {
+     "ref": "RN503",
+     "lib": "Device:R_Pack04",
+     "value": "4x10k",
+     "at": [
+      44,
+      0
+     ],
+     "fp": "Resistor_SMD:R_Array_Convex_4x0603",
+     "mpn": "4D03WGJ0103T5E",
+     "text": "right",
+     "fields": {
+      "LCSC": "C29718",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    },
+    {
+     "ref": "RN504",
+     "lib": "Device:R_Pack04",
+     "value": "4x10k",
+     "at": [
+      66,
+      0
+     ],
+     "fp": "Resistor_SMD:R_Array_Convex_4x0603",
+     "mpn": "4D03WGJ0103T5E",
+     "text": "right",
+     "fields": {
+      "LCSC": "C29718",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    }
+   ],
+   "wires": [
+    [
+     "RN501.8",
+     [
+      -4,
+      -6
+     ],
+     [
+      2,
+      -6
+     ],
+     "RN501.5"
+    ],
+    [
+     "RN501.7",
+     [
+      -2,
+      -6
+     ]
+    ],
+    [
+     "RN501.6",
+     [
+      0,
+      -6
+     ]
+    ],
+    [
+     "RN502.8",
+     [
+      18,
+      -6
+     ],
+     [
+      24,
+      -6
+     ],
+     "RN502.5"
+    ],
+    [
+     "RN502.7",
+     [
+      20,
+      -6
+     ]
+    ],
+    [
+     "RN502.6",
+     [
+      22,
+      -6
+     ]
+    ],
+    [
+     "RN503.8",
+     [
+      40,
+      -6
+     ],
+     [
+      46,
+      -6
+     ],
+     "RN503.5"
+    ],
+    [
+     "RN503.7",
+     [
+      42,
+      -6
+     ]
+    ],
+    [
+     "RN503.6",
+     [
+      44,
+      -6
+     ]
+    ],
+    [
+     "RN504.8",
+     [
+      62,
+      -6
+     ],
+     [
+      68,
+      -6
+     ],
+     "RN504.5"
+    ],
+    [
+     "RN504.7",
+     [
+      64,
+      -6
+     ]
+    ],
+    [
+     "RN504.6",
+     [
+      66,
+      -6
+     ]
+    ]
+   ],
+   "power": [
+    {
+     "net": "+3V3",
+     "at": [
+      0,
+      -6
+     ]
+    },
+    {
+     "net": "+3V3",
+     "at": [
+      22,
+      -6
+     ]
+    },
+    {
+     "net": "+3V3",
+     "at": [
+      44,
+      -6
+     ]
+    },
+    {
+     "net": "+3V3",
+     "at": [
+      66,
+      -6
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "net": "ROW0",
+     "pin": "RN501.1"
+    },
+    {
+     "net": "ROW1",
+     "pin": "RN501.2"
+    },
+    {
+     "net": "ROW2",
+     "pin": "RN501.3"
+    },
+    {
+     "net": "ROW3",
+     "pin": "RN501.4"
+    },
+    {
+     "net": "ROW4",
+     "pin": "RN502.1"
+    },
+    {
+     "net": "ROW5",
+     "pin": "RN502.2"
+    },
+    {
+     "net": "CHG_STAT",
+     "pin": "RN502.3"
+    },
+    {
+     "net": "ENC.A1",
+     "pin": "RN503.1"
+    },
+    {
+     "net": "ENC.B1",
+     "pin": "RN503.2"
+    },
+    {
+     "net": "ENC.A2",
+     "pin": "RN503.3"
+    },
+    {
+     "net": "ENC.B2",
+     "pin": "RN503.4"
+    },
+    {
+     "net": "ENC.A3",
+     "pin": "RN504.1"
+    },
+    {
+     "net": "ENC.B3",
+     "pin": "RN504.2"
+    },
+    {
+     "net": "ENC.A4",
+     "pin": "RN504.3"
+    },
+    {
+     "net": "ENC.B4",
+     "pin": "RN504.4"
+    }
+   ],
+   "nc": [
+    "RN502.4"
+   ],
+   "flags": []
+  },
+  {
+   "title": "Sheet interface",
+   "color": "grey",
+   "parts": [],
+   "wires": [
+    [
+     [
+      4,
+      4
+     ],
+     [
+      10,
+      4
+     ]
+    ],
+    [
+     [
+      4,
+      6
+     ],
+     [
+      10,
+      6
+     ]
+    ],
+    [
+     [
+      4,
+      8
+     ],
+     [
+      10,
+      8
+     ]
+    ],
+    [
+     [
+      4,
+      10
+     ],
+     [
+      10,
+      10
+     ]
+    ],
+    [
+     [
+      4,
+      18
+     ],
+     [
+      10,
+      18
+     ]
+    ],
+    [
+     [
+      4,
+      20
+     ],
+     [
+      10,
+      20
+     ]
+    ],
+    [
+     [
+      4,
+      22
+     ],
+     [
+      10,
+      22
+     ]
+    ],
+    [
+     [
+      4,
+      24
+     ],
+     [
+      10,
+      24
+     ]
+    ],
+    [
+     [
+      4,
+      26
+     ],
+     [
+      10,
+      26
+     ]
+    ],
+    [
+     [
+      4,
+      28
+     ],
+     [
+      10,
+      28
+     ]
+    ],
+    [
+     [
+      4,
+      30
+     ],
+     [
+      10,
+      30
+     ]
+    ],
+    [
+     [
+      4,
+      32
+     ],
+     [
+      10,
+      32
+     ]
+    ],
+    [
+     [
+      4,
+      36
+     ],
+     [
+      10,
+      36
+     ]
+    ],
+    [
+     [
+      4,
+      40
+     ],
+     [
+      10,
+      40
+     ]
+    ],
+    [
+     [
+      4,
+      44
+     ],
+     [
+      10,
+      44
+     ]
+    ],
+    [
+     [
+      4,
+      48
+     ],
+     [
+      10,
+      48
+     ]
+    ]
+   ],
+   "power": [],
+   "labels": [
+    {
+     "net": "KB.SCK",
+     "at": [
+      4,
+      4
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "KB.SCK",
+     "at": [
+      10,
+      4
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "KB.MOSI",
+     "at": [
+      4,
+      6
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "KB.MOSI",
+     "at": [
+      10,
+      6
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "KB.MISO",
+     "at": [
+      4,
+      8
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "KB.MISO",
+     "at": [
+      10,
+      8
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "KB.LATCH",
+     "at": [
+      4,
+      10
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "KB.LATCH",
+     "at": [
+      10,
+      10
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "ENC.A1",
+     "at": [
+      4,
+      18
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "ENC.A1",
+     "at": [
+      10,
+      18
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "ENC.B1",
+     "at": [
+      4,
+      20
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "ENC.B1",
+     "at": [
+      10,
+      20
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "ENC.A2",
+     "at": [
+      4,
+      22
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "ENC.A2",
+     "at": [
+      10,
+      22
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "ENC.B2",
+     "at": [
+      4,
+      24
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "ENC.B2",
+     "at": [
+      10,
+      24
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "ENC.A3",
+     "at": [
+      4,
+      26
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "ENC.A3",
+     "at": [
+      10,
+      26
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "ENC.B3",
+     "at": [
+      4,
+      28
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "ENC.B3",
+     "at": [
+      10,
+      28
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "ENC.A4",
+     "at": [
+      4,
+      30
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "ENC.A4",
+     "at": [
+      10,
+      30
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "ENC.B4",
+     "at": [
+      4,
+      32
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "ENC.B4",
+     "at": [
+      10,
+      32
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "VOL",
+     "at": [
+      4,
+      36
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "VOL",
+     "at": [
+      10,
+      36
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "HP_DET",
+     "at": [
+      4,
+      40
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "HP_DET",
+     "at": [
+      10,
+      40
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "CHG_STAT",
+     "at": [
+      4,
+      44
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "CHG_STAT",
+     "at": [
+      10,
+      44
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "CHG_FAST",
+     "at": [
+      4,
+      48
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "CHG_FAST",
+     "at": [
+      10,
+      48
+     ],
+     "dir": "right"
+    }
+   ],
+   "nc": [],
+   "flags": []
+  },
+  {
+   "title": "Encoder 1",
+   "color": "purple",
+   "parts": [
+    {
+     "ref": "ENC501",
+     "lib": "Device:RotaryEncoder_Switch_MP",
+     "value": "PEC11R",
+     "at": [
+      0,
+      0
+     ],
+     "fp": "fm1:Encoder_Bourns_PEC11R-4215F-S",
+     "mpn": "PEC11R-4215F-S0024",
+     "text": "above",
+     "fields": {
+      "LCSC": "C143790",
+      "Manufacturer": "Bourns"
+     }
+    },
+    {
+     "ref": "C511",
+     "lib": "Device:C_Small",
+     "value": "10nF",
+     "at": [
+      -20,
+      -4
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05B103KB5NNNC",
+     "fields": {
+      "LCSC": "C15195",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "C512",
+     "lib": "Device:C_Small",
+     "value": "10nF",
+     "at": [
+      -20,
+      14
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05B103KB5NNNC",
+     "fields": {
+      "LCSC": "C15195",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "D541",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      14,
+      6
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    }
+   ],
+   "wires": [
+    [
+     "ENC501.A",
+     [
+      -8,
+      -2
+     ],
+     [
+      -8,
+      -8
+     ],
+     [
+      -20,
+      -8
+     ],
+     [
+      -26,
+      -8
+     ]
+    ],
+    [
+     "ENC501.B",
+     [
+      -8,
+      2
+     ],
+     [
+      -8,
+      10
+     ],
+     [
+      -20,
+      10
+     ],
+     [
+      -26,
+      10
+     ]
+    ],
+    [
+     "ENC501.C",
+     [
+      -12,
+      0
+     ]
+    ],
+    [
+     [
+      -20,
+      -8
+     ],
+     "C511.1"
+    ],
+    [
+     [
+      -20,
+      10
+     ],
+     "C512.1"
+    ],
+    [
+     "ENC501.S2",
+     [
+      8,
+      2
+     ],
+     [
+      8,
+      6
+     ],
+     "D541.1"
+    ],
+    [
+     "D541.2",
+     [
+      18,
+      6
+     ]
+    ]
+   ],
+   "power": [
+    {
+     "net": "GND",
+     "at": [
+      -12,
+      0
+     ]
+    },
+    {
+     "net": "GND",
+     "pin": "ENC501.MP"
+    },
+    {
+     "net": "GND",
+     "pin": "C511.2"
+    },
+    {
+     "net": "GND",
+     "pin": "C512.2"
+    }
+   ],
+   "labels": [
+    {
+     "net": "ENC.A1",
+     "at": [
+      -26,
+      -8
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "ENC.B1",
+     "at": [
+      -26,
+      10
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "COL6",
+     "pin": "ENC501.S1"
+    },
+    {
+     "net": "ROW1",
+     "at": [
+      18,
+      6
+     ],
+     "dir": "right"
+    }
+   ],
+   "nc": [],
+   "flags": []
+  },
+  {
+   "title": "Encoder 2",
+   "color": "purple",
+   "parts": [
+    {
+     "ref": "ENC502",
+     "lib": "Device:RotaryEncoder_Switch_MP",
+     "value": "PEC11R",
+     "at": [
+      0,
+      0
+     ],
+     "fp": "fm1:Encoder_Bourns_PEC11R-4215F-S",
+     "mpn": "PEC11R-4215F-S0024",
+     "text": "above",
+     "fields": {
+      "LCSC": "C143790",
+      "Manufacturer": "Bourns"
+     }
+    },
+    {
+     "ref": "C513",
+     "lib": "Device:C_Small",
+     "value": "10nF",
+     "at": [
+      -20,
+      -4
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05B103KB5NNNC",
+     "fields": {
+      "LCSC": "C15195",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "C514",
+     "lib": "Device:C_Small",
+     "value": "10nF",
+     "at": [
+      -20,
+      14
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05B103KB5NNNC",
+     "fields": {
+      "LCSC": "C15195",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "D542",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      14,
+      6
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    }
+   ],
+   "wires": [
+    [
+     "ENC502.A",
+     [
+      -8,
+      -2
+     ],
+     [
+      -8,
+      -8
+     ],
+     [
+      -20,
+      -8
+     ],
+     [
+      -26,
+      -8
+     ]
+    ],
+    [
+     "ENC502.B",
+     [
+      -8,
+      2
+     ],
+     [
+      -8,
+      10
+     ],
+     [
+      -20,
+      10
+     ],
+     [
+      -26,
+      10
+     ]
+    ],
+    [
+     "ENC502.C",
+     [
+      -12,
+      0
+     ]
+    ],
+    [
+     [
+      -20,
+      -8
+     ],
+     "C513.1"
+    ],
+    [
+     [
+      -20,
+      10
+     ],
+     "C514.1"
+    ],
+    [
+     "ENC502.S2",
+     [
+      8,
+      2
+     ],
+     [
+      8,
+      6
+     ],
+     "D542.1"
+    ],
+    [
+     "D542.2",
+     [
+      18,
+      6
+     ]
+    ]
+   ],
+   "power": [
+    {
+     "net": "GND",
+     "at": [
+      -12,
+      0
+     ]
+    },
+    {
+     "net": "GND",
+     "pin": "ENC502.MP"
+    },
+    {
+     "net": "GND",
+     "pin": "C513.2"
+    },
+    {
+     "net": "GND",
+     "pin": "C514.2"
+    }
+   ],
+   "labels": [
+    {
+     "net": "ENC.A2",
+     "at": [
+      -26,
+      -8
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "ENC.B2",
+     "at": [
+      -26,
+      10
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "COL6",
+     "pin": "ENC502.S1"
+    },
+    {
+     "net": "ROW2",
+     "at": [
+      18,
+      6
+     ],
+     "dir": "right"
+    }
+   ],
+   "nc": [],
+   "flags": []
+  },
+  {
+   "title": "Encoder 3",
+   "color": "purple",
+   "parts": [
+    {
+     "ref": "ENC503",
+     "lib": "Device:RotaryEncoder_Switch_MP",
+     "value": "PEC11R",
+     "at": [
+      0,
+      0
+     ],
+     "fp": "fm1:Encoder_Bourns_PEC11R-4215F-S",
+     "mpn": "PEC11R-4215F-S0024",
+     "text": "above",
+     "fields": {
+      "LCSC": "C143790",
+      "Manufacturer": "Bourns"
+     }
+    },
+    {
+     "ref": "C515",
+     "lib": "Device:C_Small",
+     "value": "10nF",
+     "at": [
+      -20,
+      -4
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05B103KB5NNNC",
+     "fields": {
+      "LCSC": "C15195",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "C516",
+     "lib": "Device:C_Small",
+     "value": "10nF",
+     "at": [
+      -20,
+      14
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05B103KB5NNNC",
+     "fields": {
+      "LCSC": "C15195",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "D543",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      14,
+      6
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    }
+   ],
+   "wires": [
+    [
+     "ENC503.A",
+     [
+      -8,
+      -2
+     ],
+     [
+      -8,
+      -8
+     ],
+     [
+      -20,
+      -8
+     ],
+     [
+      -26,
+      -8
+     ]
+    ],
+    [
+     "ENC503.B",
+     [
+      -8,
+      2
+     ],
+     [
+      -8,
+      10
+     ],
+     [
+      -20,
+      10
+     ],
+     [
+      -26,
+      10
+     ]
+    ],
+    [
+     "ENC503.C",
+     [
+      -12,
+      0
+     ]
+    ],
+    [
+     [
+      -20,
+      -8
+     ],
+     "C515.1"
+    ],
+    [
+     [
+      -20,
+      10
+     ],
+     "C516.1"
+    ],
+    [
+     "ENC503.S2",
+     [
+      8,
+      2
+     ],
+     [
+      8,
+      6
+     ],
+     "D543.1"
+    ],
+    [
+     "D543.2",
+     [
+      18,
+      6
+     ]
+    ]
+   ],
+   "power": [
+    {
+     "net": "GND",
+     "at": [
+      -12,
+      0
+     ]
+    },
+    {
+     "net": "GND",
+     "pin": "ENC503.MP"
+    },
+    {
+     "net": "GND",
+     "pin": "C515.2"
+    },
+    {
+     "net": "GND",
+     "pin": "C516.2"
+    }
+   ],
+   "labels": [
+    {
+     "net": "ENC.A3",
+     "at": [
+      -26,
+      -8
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "ENC.B3",
+     "at": [
+      -26,
+      10
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "COL6",
+     "pin": "ENC503.S1"
+    },
+    {
+     "net": "ROW3",
+     "at": [
+      18,
+      6
+     ],
+     "dir": "right"
+    }
+   ],
+   "nc": [],
+   "flags": []
+  },
+  {
+   "title": "Encoder 4",
+   "color": "purple",
+   "parts": [
+    {
+     "ref": "ENC504",
+     "lib": "Device:RotaryEncoder_Switch_MP",
+     "value": "PEC11R",
+     "at": [
+      0,
+      0
+     ],
+     "fp": "fm1:Encoder_Bourns_PEC11R-4215F-S",
+     "mpn": "PEC11R-4215F-S0024",
+     "text": "above",
+     "fields": {
+      "LCSC": "C143790",
+      "Manufacturer": "Bourns"
+     }
+    },
+    {
+     "ref": "C517",
+     "lib": "Device:C_Small",
+     "value": "10nF",
+     "at": [
+      -20,
+      -4
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05B103KB5NNNC",
+     "fields": {
+      "LCSC": "C15195",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "C518",
+     "lib": "Device:C_Small",
+     "value": "10nF",
+     "at": [
+      -20,
+      14
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05B103KB5NNNC",
+     "fields": {
+      "LCSC": "C15195",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "D544",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      14,
+      6
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    }
+   ],
+   "wires": [
+    [
+     "ENC504.A",
+     [
+      -8,
+      -2
+     ],
+     [
+      -8,
+      -8
+     ],
+     [
+      -20,
+      -8
+     ],
+     [
+      -26,
+      -8
+     ]
+    ],
+    [
+     "ENC504.B",
+     [
+      -8,
+      2
+     ],
+     [
+      -8,
+      10
+     ],
+     [
+      -20,
+      10
+     ],
+     [
+      -26,
+      10
+     ]
+    ],
+    [
+     "ENC504.C",
+     [
+      -12,
+      0
+     ]
+    ],
+    [
+     [
+      -20,
+      -8
+     ],
+     "C517.1"
+    ],
+    [
+     [
+      -20,
+      10
+     ],
+     "C518.1"
+    ],
+    [
+     "ENC504.S2",
+     [
+      8,
+      2
+     ],
+     [
+      8,
+      6
+     ],
+     "D544.1"
+    ],
+    [
+     "D544.2",
+     [
+      18,
+      6
+     ]
+    ]
+   ],
+   "power": [
+    {
+     "net": "GND",
+     "at": [
+      -12,
+      0
+     ]
+    },
+    {
+     "net": "GND",
+     "pin": "ENC504.MP"
+    },
+    {
+     "net": "GND",
+     "pin": "C517.2"
+    },
+    {
+     "net": "GND",
+     "pin": "C518.2"
+    }
+   ],
+   "labels": [
+    {
+     "net": "ENC.A4",
+     "at": [
+      -26,
+      -8
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "ENC.B4",
+     "at": [
+      -26,
+      10
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "COL6",
+     "pin": "ENC504.S1"
+    },
+    {
+     "net": "ROW4",
+     "at": [
+      18,
+      6
+     ],
+     "dir": "right"
+    }
+   ],
+   "nc": [],
+   "flags": []
+  },
+  {
+   "title": "Volume",
+   "color": "teal",
+   "parts": [
+    {
+     "ref": "RV501",
+     "lib": "Device:R_Potentiometer_MountingPin",
+     "value": "10k lin",
+     "at": [
+      0,
+      0
+     ],
+     "fp": "fm1:Potentiometer_Alps_RK09K_Vertical",
+     "mpn": "RK09K1130A5R",
+     "mirror": "x",
+     "text": "right",
+     "fields": {
+      "LCSC": "C209779",
+      "Manufacturer": "ALPSALPINE"
+     }
+    },
+    {
+     "ref": "C503",
+     "lib": "Device:C_Small",
+     "value": "100nF",
+     "at": [
+      10,
+      4
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05B104KO5NNNC",
+     "fields": {
+      "LCSC": "C1525",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    }
+   ],
+   "wires": [
+    [
+     "RV501.2",
+     [
+      10,
+      0
+     ],
+     [
+      16,
+      0
+     ]
+    ],
+    [
+     [
+      10,
+      0
+     ],
+     "C503.1"
+    ]
+   ],
+   "power": [
+    {
+     "net": "+3V3",
+     "pin": "RV501.3"
+    },
+    {
+     "net": "GND",
+     "pin": "RV501.1"
+    },
+    {
+     "net": "GND",
+     "pin": "RV501.MP"
+    },
+    {
+     "net": "GND",
+     "pin": "C503.2"
+    }
+   ],
+   "labels": [
+    {
+     "net": "VOL",
+     "at": [
+      16,
+      0
+     ],
+     "dir": "right"
+    }
+   ],
+   "nc": [],
+   "flags": []
+  }
+ ],
+ "netclasses": [
+  {
+   "name": "Power",
+   "color": "red",
+   "nets": [
+    "VBUS",
+    "VSYS",
+    "VBAT",
+    "VSW",
+    "+3V3",
+    "+3V3A"
+   ]
+  },
+  {
+   "name": "Panel SPI",
+   "color": "green",
+   "nets": [
+    "TFT.*",
+    "KB.*"
+   ]
+  }
+ ],
+ "notes": [
+  "1. The SPI chip select is active high and idles low: its rising edge latches the next column in U501 and freezes the rows in U502.",
+  "2. A pressed key pulls its row to about 0.6 V through one diode, below the 0.99 V input low limit of U502 at 3.3 V.",
+  "3. One diode per switch gives full N-key rollover with no ghost notes.",
+  "4. Encoder pushes sit in column 6, rows 1 to 4.",
+  "5. U502 also reads headphone detect and charge status; the spare output of U501 selects fast charging."
+ ]
+}

@@ -1,0 +1,517 @@
+{
+ "paper": "A4",
+ "title": "Display",
+ "rev": "A",
+ "date": "2026-12-22",
+ "company": "FM1 pocket FM synthesizer",
+ "comments": [
+  "EastRising ER-TFT013-1 panel plugs into J601; backlight dimmed by PWM"
+ ],
+ "blocks": [
+  {
+   "title": "1.3 inch 240 x 240 IPS TFT (ST7789), 4-wire SPI",
+   "color": "blue",
+   "parts": [
+    {
+     "ref": "J601",
+     "lib": "fm1:ER-TFT013-1_FPC24",
+     "value": "TFT 1.3in 240x240",
+     "at": [
+      0,
+      0
+     ],
+     "fp": "fm1:FPC_24P_P0.50_AFC42-S24FMA-1H",
+     "mpn": "AFC42-S24FMA-1H",
+     "text": "right",
+     "fields": {
+      "LCSC": "C2908589",
+      "Manufacturer": "JUSHUO"
+     }
+    },
+    {
+     "ref": "C601",
+     "lib": "Device:C_Small",
+     "value": "1uF",
+     "at": [
+      -26,
+      -20
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05A105KA5NQNC",
+     "fields": {
+      "LCSC": "C52923",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "C602",
+     "lib": "Device:C_Small",
+     "value": "100nF",
+     "at": [
+      -14,
+      -20
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05B104KO5NNNC",
+     "fields": {
+      "LCSC": "C1525",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "R601",
+     "lib": "Device:R_Small_US",
+     "value": "47R",
+     "at": [
+      22,
+      -8
+     ],
+     "fp": "Resistor_SMD:R_0402_1005Metric",
+     "mpn": "0402WGF470JTCE",
+     "rot": 90,
+     "fields": {
+      "LCSC": "C25118",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    },
+    {
+     "ref": "Q601",
+     "lib": "Transistor_FET:AO3400A",
+     "value": "AO3400A",
+     "at": [
+      26,
+      6
+     ],
+     "fp": "Package_TO_SOT_SMD:SOT-23",
+     "mpn": "AO3400A",
+     "mirror": "y",
+     "text": "left",
+     "fields": {
+      "LCSC": "C20917",
+      "Manufacturer": "AOS"
+     }
+    },
+    {
+     "ref": "R602",
+     "lib": "Device:R_Small_US",
+     "value": "100k",
+     "at": [
+      34,
+      10
+     ],
+     "fp": "Resistor_SMD:R_0402_1005Metric",
+     "mpn": "0402WGF1003TCE",
+     "fields": {
+      "LCSC": "C25741",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    }
+   ],
+   "wires": [
+    [
+     "J601.14",
+     [
+      -14,
+      4
+     ],
+     [
+      -26,
+      4
+     ]
+    ],
+    [
+     "J601.19",
+     [
+      -14,
+      6
+     ],
+     [
+      -14,
+      4
+     ]
+    ],
+    [
+     "J601.21",
+     [
+      -2,
+      -24
+     ],
+     [
+      -14,
+      -24
+     ],
+     [
+      -26,
+      -24
+     ]
+    ],
+    [
+     "J601.20",
+     [
+      2,
+      -14
+     ],
+     [
+      -2,
+      -14
+     ]
+    ],
+    [
+     [
+      -26,
+      -24
+     ],
+     "C601.1"
+    ],
+    [
+     [
+      -14,
+      -24
+     ],
+     "C602.1"
+    ],
+    [
+     "J601.22",
+     [
+      -4,
+      14
+     ],
+     [
+      4,
+      14
+     ],
+     "J601.25"
+    ],
+    [
+     "J601.12",
+     [
+      0,
+      14
+     ]
+    ],
+    [
+     "J601.24",
+     "R601.1"
+    ],
+    [
+     "R601.2",
+     [
+      30,
+      -8
+     ]
+    ],
+    [
+     "J601.23",
+     [
+      14,
+      -6
+     ],
+     [
+      14,
+      0
+     ],
+     [
+      24,
+      0
+     ],
+     "Q601.3"
+    ],
+    [
+     "Q601.1",
+     [
+      34,
+      6
+     ],
+     [
+      40,
+      6
+     ]
+    ],
+    [
+     [
+      34,
+      6
+     ],
+     "R602.1"
+    ]
+   ],
+   "power": [
+    {
+     "net": "+3V3",
+     "at": [
+      -26,
+      4
+     ]
+    },
+    {
+     "net": "+3V3",
+     "at": [
+      -26,
+      -24
+     ]
+    },
+    {
+     "net": "GND",
+     "pin": "C601.2"
+    },
+    {
+     "net": "GND",
+     "pin": "C602.2"
+    },
+    {
+     "net": "GND",
+     "at": [
+      0,
+      14
+     ]
+    },
+    {
+     "net": "VSW",
+     "at": [
+      30,
+      -8
+     ]
+    },
+    {
+     "net": "GND",
+     "pin": "Q601.2"
+    },
+    {
+     "net": "GND",
+     "pin": "R602.2"
+    }
+   ],
+   "labels": [
+    {
+     "net": "TFT.RST",
+     "pin": "J601.18"
+    },
+    {
+     "net": "TFT.CS",
+     "pin": "J601.17"
+    },
+    {
+     "net": "TFT.SCLK",
+     "pin": "J601.16"
+    },
+    {
+     "net": "TFT.DC",
+     "pin": "J601.15"
+    },
+    {
+     "net": "TFT.MOSI",
+     "pin": "J601.13"
+    },
+    {
+     "net": "TFT.BL",
+     "at": [
+      40,
+      6
+     ],
+     "dir": "right"
+    }
+   ],
+   "nc": [
+    "J601.4",
+    "J601.3"
+   ],
+   "flags": []
+  },
+  {
+   "title": "Sheet interface",
+   "color": "grey",
+   "parts": [],
+   "wires": [
+    [
+     [
+      4,
+      4
+     ],
+     [
+      10,
+      4
+     ]
+    ],
+    [
+     [
+      4,
+      6
+     ],
+     [
+      10,
+      6
+     ]
+    ],
+    [
+     [
+      4,
+      8
+     ],
+     [
+      10,
+      8
+     ]
+    ],
+    [
+     [
+      4,
+      10
+     ],
+     [
+      10,
+      10
+     ]
+    ],
+    [
+     [
+      4,
+      12
+     ],
+     [
+      10,
+      12
+     ]
+    ],
+    [
+     [
+      4,
+      14
+     ],
+     [
+      10,
+      14
+     ]
+    ]
+   ],
+   "power": [],
+   "labels": [
+    {
+     "net": "TFT.SCLK",
+     "at": [
+      4,
+      4
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "TFT.SCLK",
+     "at": [
+      10,
+      4
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "TFT.MOSI",
+     "at": [
+      4,
+      6
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "TFT.MOSI",
+     "at": [
+      10,
+      6
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "TFT.CS",
+     "at": [
+      4,
+      8
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "TFT.CS",
+     "at": [
+      10,
+      8
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "TFT.DC",
+     "at": [
+      4,
+      10
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "TFT.DC",
+     "at": [
+      10,
+      10
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "TFT.RST",
+     "at": [
+      4,
+      12
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "TFT.RST",
+     "at": [
+      10,
+      12
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "TFT.BL",
+     "at": [
+      4,
+      14
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "TFT.BL",
+     "at": [
+      10,
+      14
+     ],
+     "dir": "right"
+    }
+   ],
+   "nc": [],
+   "flags": []
+  }
+ ],
+ "netclasses": [
+  {
+   "name": "Power",
+   "color": "red",
+   "nets": [
+    "VBUS",
+    "VSYS",
+    "VBAT",
+    "VSW",
+    "+3V3",
+    "+3V3A"
+   ]
+  },
+  {
+   "name": "Panel SPI",
+   "color": "green",
+   "nets": [
+    "TFT.*",
+    "KB.*"
+   ]
+  }
+ ],
+ "notes": [
+  "1. J601 pad n is panel pin 25 - n: the tail folds under the panel and enters the connector from the front.",
+  "2. IM1/2 high selects the 4-wire serial interface; the unused parallel bus is grounded.",
+  "3. R601 sets about 28 mA backlight current at 4.3 V and 13 mA at 3.6 V.",
+  "4. R602 keeps the backlight off until the firmware starts."
+ ]
+}

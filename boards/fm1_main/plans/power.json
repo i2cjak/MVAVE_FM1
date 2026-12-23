@@ -1,0 +1,2154 @@
+{
+ "paper": "A3",
+ "title": "Power: USB-C, charger, battery, rails",
+ "rev": "A",
+ "date": "2026-12-22",
+ "company": "FM1 pocket FM synthesizer",
+ "comments": [
+  "VBUS 5 V in, 1S LiPo, VSYS 4.4 V max, VSW switched, +3V3 and +3V3A"
+ ],
+ "blocks": [
+  {
+   "title": "USB-C receptacle and data ESD",
+   "color": "purple",
+   "parts": [
+    {
+     "ref": "J101",
+     "lib": "Connector:USB_C_Receptacle_USB2.0_16P",
+     "value": "USB-C",
+     "at": [
+      0,
+      0
+     ],
+     "fp": "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+     "mpn": "TYPE-C-31-M-12",
+     "fields": {
+      "LCSC": "C165948",
+      "Manufacturer": "Korean Hroparts"
+     }
+    },
+    {
+     "ref": "U101",
+     "lib": "Power_Protection:USBLC6-2SC6",
+     "value": "USBLC6-2SC6",
+     "at": [
+      32,
+      0
+     ],
+     "fp": "Package_TO_SOT_SMD:SOT-23-6",
+     "mpn": "USBLC6-2SC6",
+     "fields": {
+      "LCSC": "C7519",
+      "Manufacturer": "STMicroelectronics"
+     }
+    }
+   ],
+   "wires": [
+    [
+     "J101.A4",
+     [
+      18,
+      -12
+     ]
+    ],
+    [
+     "J101.A7",
+     [
+      14,
+      -2
+     ],
+     [
+      14,
+      0
+     ]
+    ],
+    [
+     "J101.B7",
+     "U101.1"
+    ],
+    [
+     "J101.A6",
+     "U101.3"
+    ],
+    [
+     "J101.B6",
+     [
+      14,
+      4
+     ],
+     [
+      14,
+      2
+     ]
+    ],
+    [
+     "J101.A1",
+     [
+      10,
+      18
+     ]
+    ]
+   ],
+   "power": [
+    {
+     "net": "VBUS",
+     "at": [
+      18,
+      -12
+     ]
+    },
+    {
+     "net": "GND",
+     "pin": "J101.SH"
+    },
+    {
+     "net": "GND",
+     "pin": "J101.A1"
+    },
+    {
+     "net": "GND",
+     "pin": "U101.2"
+    },
+    {
+     "net": "VBUS",
+     "pin": "U101.5"
+    }
+   ],
+   "labels": [
+    {
+     "net": "CC1",
+     "pin": "J101.A5"
+    },
+    {
+     "net": "CC2",
+     "pin": "J101.B5"
+    },
+    {
+     "net": "USB.D_N",
+     "pin": "U101.6"
+    },
+    {
+     "net": "USB.D_P",
+     "pin": "U101.4"
+    }
+   ],
+   "nc": [
+    "J101.A8",
+    "J101.B8"
+   ],
+   "flags": [
+    [
+     10,
+     18
+    ]
+   ]
+  },
+  {
+   "title": "CC termination and source sensing",
+   "color": "purple",
+   "parts": [
+    {
+     "ref": "R101",
+     "lib": "Device:R_Small_US",
+     "value": "5.1k",
+     "at": [
+      0,
+      4
+     ],
+     "fp": "Resistor_SMD:R_0402_1005Metric",
+     "mpn": "0402WGF5101TCE",
+     "fields": {
+      "LCSC": "C25905",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    },
+    {
+     "ref": "R103",
+     "lib": "Device:R_Small_US",
+     "value": "100k",
+     "at": [
+      10,
+      0
+     ],
+     "fp": "Resistor_SMD:R_0402_1005Metric",
+     "mpn": "0402WGF1003TCE",
+     "rot": 90,
+     "fields": {
+      "LCSC": "C25741",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    },
+    {
+     "ref": "R102",
+     "lib": "Device:R_Small_US",
+     "value": "5.1k",
+     "at": [
+      0,
+      16
+     ],
+     "fp": "Resistor_SMD:R_0402_1005Metric",
+     "mpn": "0402WGF5101TCE",
+     "fields": {
+      "LCSC": "C25905",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    },
+    {
+     "ref": "R104",
+     "lib": "Device:R_Small_US",
+     "value": "100k",
+     "at": [
+      10,
+      12
+     ],
+     "fp": "Resistor_SMD:R_0402_1005Metric",
+     "mpn": "0402WGF1003TCE",
+     "rot": 90,
+     "fields": {
+      "LCSC": "C25741",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    },
+    {
+     "ref": "C101",
+     "lib": "Device:C_Small",
+     "value": "10nF",
+     "at": [
+      24,
+      10
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05B103KB5NNNC",
+     "fields": {
+      "LCSC": "C15195",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    }
+   ],
+   "wires": [
+    [
+     [
+      -4,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     "R103.1"
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     "R101.1"
+    ],
+    [
+     [
+      -4,
+      12
+     ],
+     [
+      0,
+      12
+     ],
+     "R104.1"
+    ],
+    [
+     [
+      0,
+      12
+     ],
+     "R102.1"
+    ],
+    [
+     "R103.2",
+     [
+      18,
+      0
+     ],
+     [
+      18,
+      12
+     ],
+     "R104.2"
+    ],
+    [
+     [
+      18,
+      6
+     ],
+     [
+      24,
+      6
+     ],
+     [
+      30,
+      6
+     ]
+    ],
+    [
+     [
+      24,
+      6
+     ],
+     "C101.1"
+    ]
+   ],
+   "power": [
+    {
+     "net": "GND",
+     "pin": "R101.2"
+    },
+    {
+     "net": "GND",
+     "pin": "R102.2"
+    },
+    {
+     "net": "GND",
+     "pin": "C101.2"
+    }
+   ],
+   "labels": [
+    {
+     "net": "CC1",
+     "at": [
+      -4,
+      0
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "CC2",
+     "at": [
+      -4,
+      12
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "CC_SNS",
+     "at": [
+      30,
+      6
+     ],
+     "dir": "right"
+    }
+   ],
+   "nc": [],
+   "flags": []
+  },
+  {
+   "title": "Sheet interface",
+   "color": "grey",
+   "parts": [],
+   "wires": [
+    [
+     [
+      -10,
+      0
+     ],
+     [
+      2,
+      0
+     ]
+    ],
+    [
+     [
+      4,
+      4
+     ],
+     [
+      10,
+      4
+     ]
+    ],
+    [
+     [
+      4,
+      6
+     ],
+     [
+      10,
+      6
+     ]
+    ],
+    [
+     [
+      4,
+      10
+     ],
+     [
+      10,
+      10
+     ]
+    ],
+    [
+     [
+      4,
+      14
+     ],
+     [
+      10,
+      14
+     ]
+    ],
+    [
+     [
+      4,
+      18
+     ],
+     [
+      10,
+      18
+     ]
+    ],
+    [
+     [
+      4,
+      22
+     ],
+     [
+      10,
+      22
+     ]
+    ]
+   ],
+   "power": [],
+   "labels": [
+    {
+     "net": "ROOM",
+     "at": [
+      -10,
+      0
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "ROOM",
+     "at": [
+      2,
+      0
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "USB.D_P",
+     "at": [
+      4,
+      4
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "USB.D_P",
+     "at": [
+      10,
+      4
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "USB.D_N",
+     "at": [
+      4,
+      6
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "USB.D_N",
+     "at": [
+      10,
+      6
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "CC_SNS",
+     "at": [
+      4,
+      10
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "CC_SNS",
+     "at": [
+      10,
+      10
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "VBAT_SNS",
+     "at": [
+      4,
+      14
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "VBAT_SNS",
+     "at": [
+      10,
+      14
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "CHG_STAT",
+     "at": [
+      4,
+      18
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "CHG_STAT",
+     "at": [
+      10,
+      18
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "CHG_FAST",
+     "at": [
+      4,
+      22
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "CHG_FAST",
+     "at": [
+      10,
+      22
+     ],
+     "dir": "right"
+    }
+   ],
+   "nc": [],
+   "flags": []
+  },
+  {
+   "title": "LiPo charger with power path (USB 500 mA default, 1.3 A fast mode)",
+   "color": "orange",
+   "parts": [
+    {
+     "ref": "U102",
+     "lib": "Battery_Management:BQ24074RGT",
+     "value": "BQ24074RGT",
+     "at": [
+      0,
+      0
+     ],
+     "fp": "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm",
+     "mpn": "BQ24074RGTR",
+     "fields": {
+      "LCSC": "C54313",
+      "Manufacturer": "Texas Instruments"
+     }
+    },
+    {
+     "ref": "D101",
+     "lib": "Device:D_Zener_Small",
+     "value": "SMF5.0A",
+     "at": [
+      -38,
+      -14
+     ],
+     "fp": "Diode_SMD:D_SOD-123F",
+     "mpn": "SMF5.0A",
+     "rot": 270,
+     "fields": {
+      "LCSC": "C19077497",
+      "Manufacturer": "hongjiacheng"
+     }
+    },
+    {
+     "ref": "C102",
+     "lib": "Device:C_Small",
+     "value": "10uF 25V",
+     "at": [
+      -28,
+      -14
+     ],
+     "fp": "Capacitor_SMD:C_0805_2012Metric",
+     "mpn": "CL21A106KAYNNNE",
+     "fields": {
+      "LCSC": "C15850",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "C103",
+     "lib": "Device:C_Small",
+     "value": "100nF",
+     "at": [
+      -16,
+      -14
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05B104KO5NNNC",
+     "fields": {
+      "LCSC": "C1525",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "R107",
+     "lib": "Device:R_Small_US",
+     "value": "68k",
+     "at": [
+      -32,
+      12
+     ],
+     "fp": "Resistor_SMD:R_0402_1005Metric",
+     "mpn": "0402WGF6802TCE",
+     "fields": {
+      "LCSC": "C36871",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    },
+    {
+     "ref": "R106",
+     "lib": "Device:R_Small_US",
+     "value": "1.2k",
+     "at": [
+      -24,
+      12
+     ],
+     "fp": "Resistor_SMD:R_0402_1005Metric",
+     "mpn": "0402WGF1201TCE",
+     "fields": {
+      "LCSC": "C25862",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    },
+    {
+     "ref": "R105",
+     "lib": "Device:R_Small_US",
+     "value": "910R",
+     "at": [
+      -16,
+      12
+     ],
+     "fp": "Resistor_SMD:R_0402_1005Metric",
+     "mpn": "0402WGF9100TCE",
+     "fields": {
+      "LCSC": "C44933",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    },
+    {
+     "ref": "C104",
+     "lib": "Device:C_Small",
+     "value": "10uF",
+     "at": [
+      22,
+      -4
+     ],
+     "fp": "Capacitor_SMD:C_0603_1608Metric",
+     "mpn": "CL10A106KP8NNNC",
+     "fields": {
+      "LCSC": "C19702",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "C105",
+     "lib": "Device:C_Small",
+     "value": "10uF",
+     "at": [
+      32,
+      -4
+     ],
+     "fp": "Capacitor_SMD:C_0603_1608Metric",
+     "mpn": "CL10A106KP8NNNC",
+     "fields": {
+      "LCSC": "C19702",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "TH101",
+     "lib": "Device:Thermistor_NTC",
+     "value": "10k B3435",
+     "at": [
+      26,
+      11
+     ],
+     "fp": "Resistor_SMD:R_0603_1608Metric",
+     "mpn": "SDNT1608X103F3435FTF",
+     "fields": {
+      "LCSC": "C525660",
+      "Manufacturer": "Sunlord"
+     }
+    }
+   ],
+   "wires": [
+    [
+     "U102.13",
+     [
+      0,
+      -18
+     ],
+     [
+      -38,
+      -18
+     ]
+    ],
+    [
+     [
+      -38,
+      -18
+     ],
+     "D101.1"
+    ],
+    [
+     [
+      -28,
+      -18
+     ],
+     "C102.1"
+    ],
+    [
+     [
+      -16,
+      -18
+     ],
+     "C103.1"
+    ],
+    [
+     "U102.4",
+     [
+      -40,
+      -4
+     ],
+     [
+      -40,
+      14
+     ]
+    ],
+    [
+     "U102.14",
+     [
+      -32,
+      -2
+     ],
+     "R107.1"
+    ],
+    [
+     "U102.12",
+     [
+      -24,
+      6
+     ],
+     "R106.1"
+    ],
+    [
+     "U102.16",
+     [
+      -16,
+      8
+     ],
+     "R105.1"
+    ],
+    [
+     "U102.10",
+     [
+      22,
+      -8
+     ],
+     [
+      32,
+      -8
+     ]
+    ],
+    [
+     [
+      22,
+      -8
+     ],
+     "C104.1"
+    ],
+    [
+     [
+      32,
+      -8
+     ],
+     "C105.1"
+    ],
+    [
+     "U102.2",
+     [
+      16,
+      -2
+     ]
+    ],
+    [
+     "U102.1",
+     [
+      14,
+      2
+     ],
+     [
+      14,
+      4
+     ],
+     [
+      26,
+      4
+     ],
+     "TH101.1"
+    ]
+   ],
+   "power": [
+    {
+     "net": "VBUS",
+     "at": [
+      -28,
+      -18
+     ]
+    },
+    {
+     "net": "GND",
+     "pin": "D101.2"
+    },
+    {
+     "net": "GND",
+     "pin": "C102.2"
+    },
+    {
+     "net": "GND",
+     "pin": "C103.2"
+    },
+    {
+     "net": "GND",
+     "at": [
+      -40,
+      14
+     ]
+    },
+    {
+     "net": "GND",
+     "pin": "R105.2"
+    },
+    {
+     "net": "GND",
+     "pin": "R106.2"
+    },
+    {
+     "net": "GND",
+     "pin": "R107.2"
+    },
+    {
+     "net": "GND",
+     "pin": "U102.8"
+    },
+    {
+     "net": "VSYS",
+     "at": [
+      22,
+      -8
+     ]
+    },
+    {
+     "net": "GND",
+     "pin": "C104.2"
+    },
+    {
+     "net": "GND",
+     "pin": "C105.2"
+    },
+    {
+     "net": "VBAT",
+     "at": [
+      16,
+      -2
+     ]
+    },
+    {
+     "net": "GND",
+     "pin": "TH101.2"
+    }
+   ],
+   "labels": [
+    {
+     "net": "CHG_EN1",
+     "pin": "U102.6"
+    },
+    {
+     "net": "CHG_FAST",
+     "pin": "U102.5"
+    },
+    {
+     "net": "PGOOD_N",
+     "pin": "U102.7"
+    },
+    {
+     "net": "CHG_N",
+     "pin": "U102.9"
+    }
+   ],
+   "nc": [
+    "U102.15"
+   ],
+   "flags": [
+    [
+     -38,
+     -18
+    ]
+   ]
+  },
+  {
+   "title": "Charge indicators",
+   "color": "green",
+   "parts": [
+    {
+     "ref": "D102",
+     "lib": "Device:LED_Small",
+     "value": "RED",
+     "at": [
+      8,
+      0
+     ],
+     "fp": "LED_SMD:LED_0603_1608Metric",
+     "mpn": "KT-0603R",
+     "fields": {
+      "LCSC": "C2286",
+      "Manufacturer": "Hubei KENTO"
+     }
+    },
+    {
+     "ref": "R108",
+     "lib": "Device:R_Small_US",
+     "value": "1k",
+     "at": [
+      18,
+      0
+     ],
+     "fp": "Resistor_SMD:R_0402_1005Metric",
+     "mpn": "0402WGF1001TCE",
+     "rot": 90,
+     "fields": {
+      "LCSC": "C11702",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    },
+    {
+     "ref": "D103",
+     "lib": "Device:LED_Small",
+     "value": "GREEN",
+     "at": [
+      8,
+      8
+     ],
+     "fp": "LED_SMD:LED_0603_1608Metric",
+     "mpn": "19-217/G7C-AN1P2/6T",
+     "fields": {
+      "LCSC": "C2986030",
+      "Manufacturer": "Everlight"
+     }
+    },
+    {
+     "ref": "R109",
+     "lib": "Device:R_Small_US",
+     "value": "1k",
+     "at": [
+      18,
+      8
+     ],
+     "fp": "Resistor_SMD:R_0402_1005Metric",
+     "mpn": "0402WGF1001TCE",
+     "rot": 90,
+     "fields": {
+      "LCSC": "C11702",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    },
+    {
+     "ref": "D104",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      8,
+      16
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    }
+   ],
+   "wires": [
+    [
+     [
+      0,
+      0
+     ],
+     "D102.1"
+    ],
+    [
+     "D102.2",
+     "R108.1"
+    ],
+    [
+     [
+      0,
+      8
+     ],
+     "D103.1"
+    ],
+    [
+     "D103.2",
+     "R109.1"
+    ],
+    [
+     "R108.2",
+     [
+      24,
+      0
+     ],
+     [
+      24,
+      8
+     ],
+     "R109.2"
+    ],
+    [
+     [
+      0,
+      16
+     ],
+     "D104.1"
+    ],
+    [
+     "D104.2",
+     [
+      14,
+      16
+     ]
+    ]
+   ],
+   "power": [
+    {
+     "net": "VSYS",
+     "at": [
+      24,
+      0
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "net": "CHG_N",
+     "at": [
+      0,
+      0
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "PGOOD_N",
+     "at": [
+      0,
+      8
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "CHG_N",
+     "at": [
+      0,
+      16
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "CHG_STAT",
+     "at": [
+      14,
+      16
+     ],
+     "dir": "right"
+    }
+   ],
+   "nc": [],
+   "flags": []
+  },
+  {
+   "title": "Fast-charge select (EN1 = NOT EN2)",
+   "color": "orange",
+   "parts": [
+    {
+     "ref": "Q101",
+     "lib": "Transistor_FET:AO3400A",
+     "value": "AO3400A",
+     "at": [
+      0,
+      0
+     ],
+     "fp": "Package_TO_SOT_SMD:SOT-23",
+     "mpn": "AO3400A",
+     "fields": {
+      "LCSC": "C20917",
+      "Manufacturer": "AOS"
+     }
+    },
+    {
+     "ref": "R110",
+     "lib": "Device:R_Small_US",
+     "value": "100k",
+     "at": [
+      2,
+      -10
+     ],
+     "fp": "Resistor_SMD:R_0402_1005Metric",
+     "mpn": "0402WGF1003TCE",
+     "fields": {
+      "LCSC": "C25741",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    },
+    {
+     "ref": "R111",
+     "lib": "Device:R_Small_US",
+     "value": "100k",
+     "at": [
+      -10,
+      4
+     ],
+     "fp": "Resistor_SMD:R_0402_1005Metric",
+     "mpn": "0402WGF1003TCE",
+     "fields": {
+      "LCSC": "C25741",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    }
+   ],
+   "wires": [
+    [
+     "R110.2",
+     "Q101.3"
+    ],
+    [
+     [
+      2,
+      -6
+     ],
+     [
+      8,
+      -6
+     ]
+    ],
+    [
+     [
+      -16,
+      0
+     ],
+     [
+      -10,
+      0
+     ],
+     "Q101.1"
+    ],
+    [
+     [
+      -10,
+      0
+     ],
+     "R111.1"
+    ]
+   ],
+   "power": [
+    {
+     "net": "VSYS",
+     "pin": "R110.1"
+    },
+    {
+     "net": "GND",
+     "pin": "R111.2"
+    },
+    {
+     "net": "GND",
+     "pin": "Q101.2"
+    }
+   ],
+   "labels": [
+    {
+     "net": "CHG_EN1",
+     "at": [
+      8,
+      -6
+     ],
+     "dir": "right"
+    },
+    {
+     "net": "CHG_FAST",
+     "at": [
+      -16,
+      0
+     ],
+     "dir": "left"
+    }
+   ],
+   "nc": [],
+   "flags": []
+  },
+  {
+   "title": "Battery input, fuse and reverse-polarity cut-off",
+   "color": "red",
+   "parts": [
+    {
+     "ref": "J102",
+     "lib": "Connector_Generic:Conn_01x02",
+     "value": "LiPo JST-PH",
+     "at": [
+      0,
+      0
+     ],
+     "fp": "Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal",
+     "mpn": "S2B-PH-K-S(LF)(SN)",
+     "mirror": "y",
+     "text": "above",
+     "fields": {
+      "LCSC": "C173752",
+      "Manufacturer": "JST"
+     }
+    },
+    {
+     "ref": "F101",
+     "lib": "Device:Polyfuse_Small",
+     "value": "2A hold",
+     "at": [
+      12,
+      0
+     ],
+     "fp": "Fuse:Fuse_1206_3216Metric",
+     "mpn": "BSMD1206-200-12V",
+     "rot": 90,
+     "fields": {
+      "LCSC": "C883135",
+      "Manufacturer": "BHFUSE"
+     }
+    },
+    {
+     "ref": "Q102",
+     "lib": "Transistor_FET:AO3401A",
+     "value": "AO3401A",
+     "at": [
+      28,
+      2
+     ],
+     "fp": "Package_TO_SOT_SMD:SOT-23",
+     "mpn": "AO3401A",
+     "rot": 90,
+     "text": "above",
+     "fields": {
+      "LCSC": "C15127",
+      "Manufacturer": "AOS"
+     }
+    },
+    {
+     "ref": "R112",
+     "lib": "Device:R_Small_US",
+     "value": "100k",
+     "at": [
+      28,
+      14
+     ],
+     "fp": "Resistor_SMD:R_0402_1005Metric",
+     "mpn": "0402WGF1003TCE",
+     "fields": {
+      "LCSC": "C25741",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    },
+    {
+     "ref": "Q103",
+     "lib": "Transistor_FET:AO3401A",
+     "value": "AO3401A",
+     "at": [
+      54,
+      6
+     ],
+     "fp": "Package_TO_SOT_SMD:SOT-23",
+     "mpn": "AO3401A",
+     "mirror": "x",
+     "text": "right",
+     "fields": {
+      "LCSC": "C15127",
+      "Manufacturer": "AOS"
+     }
+    },
+    {
+     "ref": "R113",
+     "lib": "Device:R_Small_US",
+     "value": "100k",
+     "at": [
+      44,
+      6
+     ],
+     "fp": "Resistor_SMD:R_0402_1005Metric",
+     "mpn": "0402WGF1003TCE",
+     "rot": 90,
+     "fields": {
+      "LCSC": "C25741",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    },
+    {
+     "ref": "C106",
+     "lib": "Device:C_Small",
+     "value": "10uF",
+     "at": [
+      68,
+      4
+     ],
+     "fp": "Capacitor_SMD:C_0603_1608Metric",
+     "mpn": "CL10A106KP8NNNC",
+     "fields": {
+      "LCSC": "C19702",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    }
+   ],
+   "wires": [
+    [
+     "J102.1",
+     "F101.1"
+    ],
+    [
+     "F101.2",
+     "Q102.3"
+    ],
+    [
+     [
+      18,
+      0
+     ],
+     [
+      18,
+      6
+     ]
+    ],
+    [
+     "Q102.1",
+     "R112.1"
+    ],
+    [
+     "Q103.3",
+     [
+      56,
+      12
+     ],
+     "R112.1"
+    ],
+    [
+     "R113.2",
+     "Q103.1"
+    ],
+    [
+     [
+      38,
+      6
+     ],
+     "R113.1"
+    ],
+    [
+     "Q102.2",
+     [
+      56,
+      0
+     ],
+     [
+      68,
+      0
+     ]
+    ],
+    [
+     [
+      56,
+      0
+     ],
+     "Q103.2"
+    ],
+    [
+     [
+      68,
+      0
+     ],
+     "C106.1"
+    ]
+   ],
+   "power": [
+    {
+     "net": "GND",
+     "pin": "J102.2"
+    },
+    {
+     "net": "GND",
+     "pin": "R112.2"
+    },
+    {
+     "net": "GND",
+     "pin": "C106.2"
+    },
+    {
+     "net": "VBAT",
+     "at": [
+      68,
+      0
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "net": "BAT_IN",
+     "at": [
+      18,
+      6
+     ],
+     "dir": "bottom"
+    },
+    {
+     "net": "BAT_IN",
+     "at": [
+      38,
+      6
+     ],
+     "dir": "left"
+    }
+   ],
+   "nc": [],
+   "flags": []
+  },
+  {
+   "title": "Battery voltage sense",
+   "color": "teal",
+   "parts": [
+    {
+     "ref": "R114",
+     "lib": "Device:R_Small_US",
+     "value": "1M",
+     "at": [
+      0,
+      0
+     ],
+     "fp": "Resistor_SMD:R_0402_1005Metric",
+     "mpn": "0402WGF1004TCE",
+     "fields": {
+      "LCSC": "C26083",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    },
+    {
+     "ref": "R115",
+     "lib": "Device:R_Small_US",
+     "value": "1M",
+     "at": [
+      0,
+      8
+     ],
+     "fp": "Resistor_SMD:R_0402_1005Metric",
+     "mpn": "0402WGF1004TCE",
+     "fields": {
+      "LCSC": "C26083",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    },
+    {
+     "ref": "C107",
+     "lib": "Device:C_Small",
+     "value": "100nF",
+     "at": [
+      10,
+      8
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05B104KO5NNNC",
+     "fields": {
+      "LCSC": "C1525",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    }
+   ],
+   "wires": [
+    [
+     "R114.2",
+     "R115.1"
+    ],
+    [
+     [
+      0,
+      4
+     ],
+     [
+      10,
+      4
+     ],
+     [
+      16,
+      4
+     ]
+    ],
+    [
+     [
+      10,
+      4
+     ],
+     "C107.1"
+    ]
+   ],
+   "power": [
+    {
+     "net": "VBAT",
+     "pin": "R114.1"
+    },
+    {
+     "net": "GND",
+     "pin": "R115.2"
+    },
+    {
+     "net": "GND",
+     "pin": "C107.2"
+    }
+   ],
+   "labels": [
+    {
+     "net": "VBAT_SNS",
+     "at": [
+      16,
+      4
+     ],
+     "dir": "right"
+    }
+   ],
+   "nc": [],
+   "flags": []
+  },
+  {
+   "title": "Power switch (slide switch drives the load switch gate)",
+   "color": "red",
+   "parts": [
+    {
+     "ref": "Q104",
+     "lib": "Transistor_FET:AO3401A",
+     "value": "AO3401A",
+     "at": [
+      0,
+      2
+     ],
+     "fp": "Package_TO_SOT_SMD:SOT-23",
+     "mpn": "AO3401A",
+     "rot": 90,
+     "mirror": "x",
+     "text": "above",
+     "fields": {
+      "LCSC": "C15127",
+      "Manufacturer": "AOS"
+     }
+    },
+    {
+     "ref": "C108",
+     "lib": "Device:C_Small",
+     "value": "100nF",
+     "at": [
+      -20,
+      6
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05B104KO5NNNC",
+     "text": "left",
+     "fields": {
+      "LCSC": "C1525",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "R116",
+     "lib": "Device:R_Small_US",
+     "value": "100k",
+     "at": [
+      -10,
+      6
+     ],
+     "fp": "Resistor_SMD:R_0402_1005Metric",
+     "mpn": "0402WGF1003TCE",
+     "text": "left",
+     "fields": {
+      "LCSC": "C25741",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    },
+    {
+     "ref": "R117",
+     "lib": "Device:R_Small_US",
+     "value": "10k",
+     "at": [
+      0,
+      14
+     ],
+     "fp": "Resistor_SMD:R_0402_1005Metric",
+     "mpn": "0402WGF1002TCE",
+     "fields": {
+      "LCSC": "C25744",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    },
+    {
+     "ref": "SW101",
+     "lib": "Switch:SW_SPDT",
+     "value": "MSK12C02",
+     "at": [
+      8,
+      20
+     ],
+     "fp": "fm1:SW_SPDT_MSK12C02",
+     "mpn": "MSK12C02",
+     "fields": {
+      "LCSC": "C431540",
+      "Manufacturer": "SHOU HAN"
+     }
+    },
+    {
+     "ref": "C109",
+     "lib": "Device:C_Small",
+     "value": "10uF",
+     "at": [
+      14,
+      4
+     ],
+     "fp": "Capacitor_SMD:C_0603_1608Metric",
+     "mpn": "CL10A106KP8NNNC",
+     "fields": {
+      "LCSC": "C19702",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "C110",
+     "lib": "Device:C_Small",
+     "value": "10uF",
+     "at": [
+      24,
+      4
+     ],
+     "fp": "Capacitor_SMD:C_0603_1608Metric",
+     "mpn": "CL10A106KP8NNNC",
+     "fields": {
+      "LCSC": "C19702",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    }
+   ],
+   "wires": [
+    [
+     [
+      -20,
+      0
+     ],
+     [
+      -10,
+      0
+     ],
+     "Q104.2"
+    ],
+    [
+     [
+      -20,
+      0
+     ],
+     "C108.1"
+    ],
+    [
+     [
+      -10,
+      0
+     ],
+     "R116.1"
+    ],
+    [
+     "C108.2",
+     [
+      -20,
+      10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      0,
+      10
+     ]
+    ],
+    [
+     "R116.2",
+     [
+      -10,
+      10
+     ]
+    ],
+    [
+     "Q104.1",
+     [
+      0,
+      10
+     ],
+     "R117.1"
+    ],
+    [
+     "R117.2",
+     [
+      0,
+      20
+     ],
+     "SW101.2"
+    ],
+    [
+     "Q104.3",
+     [
+      14,
+      0
+     ],
+     [
+      24,
+      0
+     ]
+    ],
+    [
+     [
+      14,
+      0
+     ],
+     "C109.1"
+    ],
+    [
+     [
+      24,
+      0
+     ],
+     "C110.1"
+    ]
+   ],
+   "power": [
+    {
+     "net": "VSYS",
+     "at": [
+      -20,
+      0
+     ]
+    },
+    {
+     "net": "GND",
+     "pin": "SW101.3"
+    },
+    {
+     "net": "VSW",
+     "at": [
+      14,
+      0
+     ]
+    },
+    {
+     "net": "GND",
+     "pin": "C109.2"
+    },
+    {
+     "net": "GND",
+     "pin": "C110.2"
+    }
+   ],
+   "labels": [],
+   "nc": [
+    "SW101.1"
+   ],
+   "flags": [
+    [
+     24,
+     0
+    ]
+   ]
+  },
+  {
+   "title": "+3V3 digital rail, 1 A",
+   "color": "blue",
+   "parts": [
+    {
+     "ref": "U103",
+     "lib": "Regulator_Linear:TLV75733PDBV",
+     "value": "TLV75733P",
+     "at": [
+      0,
+      0
+     ],
+     "fp": "Package_TO_SOT_SMD:SOT-23-5",
+     "mpn": "TLV75733PDBVR",
+     "fields": {
+      "LCSC": "C485517",
+      "Manufacturer": "Texas Instruments"
+     }
+    },
+    {
+     "ref": "C111",
+     "lib": "Device:C_Small",
+     "value": "10uF",
+     "at": [
+      -18,
+      2
+     ],
+     "fp": "Capacitor_SMD:C_0603_1608Metric",
+     "mpn": "CL10A106KP8NNNC",
+     "fields": {
+      "LCSC": "C19702",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "C112",
+     "lib": "Device:C_Small",
+     "value": "10uF",
+     "at": [
+      14,
+      2
+     ],
+     "fp": "Capacitor_SMD:C_0603_1608Metric",
+     "mpn": "CL10A106KP8NNNC",
+     "fields": {
+      "LCSC": "C19702",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "C113",
+     "lib": "Device:C_Small",
+     "value": "100nF",
+     "at": [
+      24,
+      2
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05B104KO5NNNC",
+     "fields": {
+      "LCSC": "C1525",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "R118",
+     "lib": "Device:R_Small_US",
+     "value": "1k",
+     "at": [
+      34,
+      2
+     ],
+     "fp": "Resistor_SMD:R_0402_1005Metric",
+     "mpn": "0402WGF1001TCE",
+     "fields": {
+      "LCSC": "C11702",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    },
+    {
+     "ref": "D105",
+     "lib": "Device:LED_Small",
+     "value": "GREEN",
+     "at": [
+      34,
+      10
+     ],
+     "fp": "LED_SMD:LED_0603_1608Metric",
+     "mpn": "19-217/G7C-AN1P2/6T",
+     "rot": 90,
+     "fields": {
+      "LCSC": "C2986030",
+      "Manufacturer": "Everlight"
+     }
+    }
+   ],
+   "wires": [
+    [
+     "C111.1",
+     [
+      -18,
+      -2
+     ],
+     "U103.1"
+    ],
+    [
+     [
+      -10,
+      -2
+     ],
+     [
+      -10,
+      0
+     ],
+     "U103.3"
+    ],
+    [
+     "U103.5",
+     [
+      14,
+      -2
+     ],
+     [
+      24,
+      -2
+     ],
+     [
+      34,
+      -2
+     ]
+    ],
+    [
+     [
+      14,
+      -2
+     ],
+     "C112.1"
+    ],
+    [
+     [
+      24,
+      -2
+     ],
+     "C113.1"
+    ],
+    [
+     [
+      34,
+      -2
+     ],
+     "R118.1"
+    ],
+    [
+     "R118.2",
+     "D105.2"
+    ]
+   ],
+   "power": [
+    {
+     "net": "VSW",
+     "at": [
+      -18,
+      -2
+     ]
+    },
+    {
+     "net": "+3V3",
+     "at": [
+      14,
+      -2
+     ]
+    },
+    {
+     "net": "GND",
+     "pin": "C111.2"
+    },
+    {
+     "net": "GND",
+     "pin": "C112.2"
+    },
+    {
+     "net": "GND",
+     "pin": "C113.2"
+    },
+    {
+     "net": "GND",
+     "pin": "U103.2"
+    },
+    {
+     "net": "GND",
+     "pin": "D105.1"
+    }
+   ],
+   "labels": [],
+   "nc": [],
+   "flags": []
+  },
+  {
+   "title": "+3V3A low-noise audio rail, 250 mA",
+   "color": "teal",
+   "parts": [
+    {
+     "ref": "U104",
+     "lib": "Regulator_Linear:LP5907MFX-3.3",
+     "value": "LP5907-3.3",
+     "at": [
+      0,
+      0
+     ],
+     "fp": "Package_TO_SOT_SMD:SOT-23-5",
+     "mpn": "LP5907MFX-3.3/NOPB",
+     "fields": {
+      "LCSC": "C80670",
+      "Manufacturer": "Texas Instruments"
+     }
+    },
+    {
+     "ref": "C114",
+     "lib": "Device:C_Small",
+     "value": "1uF",
+     "at": [
+      -18,
+      2
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05A105KA5NQNC",
+     "fields": {
+      "LCSC": "C52923",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "C115",
+     "lib": "Device:C_Small",
+     "value": "1uF",
+     "at": [
+      14,
+      2
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05A105KA5NQNC",
+     "fields": {
+      "LCSC": "C52923",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "C116",
+     "lib": "Device:C_Small",
+     "value": "10uF",
+     "at": [
+      24,
+      2
+     ],
+     "fp": "Capacitor_SMD:C_0603_1608Metric",
+     "mpn": "CL10A106KP8NNNC",
+     "fields": {
+      "LCSC": "C19702",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    }
+   ],
+   "wires": [
+    [
+     "C114.1",
+     [
+      -18,
+      -2
+     ],
+     "U104.1"
+    ],
+    [
+     [
+      -10,
+      -2
+     ],
+     [
+      -10,
+      0
+     ],
+     "U104.3"
+    ],
+    [
+     "U104.5",
+     [
+      14,
+      -2
+     ],
+     [
+      24,
+      -2
+     ]
+    ],
+    [
+     [
+      14,
+      -2
+     ],
+     "C115.1"
+    ],
+    [
+     [
+      24,
+      -2
+     ],
+     "C116.1"
+    ]
+   ],
+   "power": [
+    {
+     "net": "VSW",
+     "at": [
+      -18,
+      -2
+     ]
+    },
+    {
+     "net": "+3V3A",
+     "at": [
+      14,
+      -2
+     ]
+    },
+    {
+     "net": "GND",
+     "pin": "C114.2"
+    },
+    {
+     "net": "GND",
+     "pin": "C115.2"
+    },
+    {
+     "net": "GND",
+     "pin": "C116.2"
+    },
+    {
+     "net": "GND",
+     "pin": "U104.2"
+    }
+   ],
+   "labels": [],
+   "nc": [],
+   "flags": []
+  }
+ ],
+ "netclasses": [
+  {
+   "name": "Power",
+   "color": "red",
+   "nets": [
+    "VBUS",
+    "VSYS",
+    "VBAT",
+    "VSW",
+    "+3V3",
+    "+3V3A"
+   ]
+  },
+  {
+   "name": "USB",
+   "color": "purple",
+   "nets": [
+    "USB.*"
+   ]
+  }
+ ],
+ "notes": [
+  "1. BQ24074 runs the synth from USB while it charges the cell (dynamic power path).",
+  "2. ISET 910 ohm = 0.98 A, ILIM 1.2 k = 1.3 A, TMR 68 k = 9 h safety timer, NTC window 0 to 50 C.",
+  "3. CHG_FAST low or floating keeps the USB 500 mA limit; firmware sets it only after CC_SNS reads a 1.5 A or 3 A source.",
+  "4. Q102 and Q103 block a reversed cell even with USB plugged in; F101 opens on a short.",
+  "5. SW101 only carries gate current: Q104 switches the load with a soft start of about 1 ms.",
+  "6. The charger stays alive with the power switch off."
+ ]
+}

@@ -1,0 +1,347 @@
+{
+ "paper": "A4",
+ "title": "MIDI input",
+ "rev": "A",
+ "date": "2026-12-22",
+ "company": "FM1 pocket FM synthesizer",
+ "comments": [
+  "31.25 kbaud current loop, isolated from the synth ground"
+ ],
+ "blocks": [
+  {
+   "title": "MIDI IN, 3.5 mm TRS Type A, opto-isolated current loop",
+   "color": "purple",
+   "parts": [
+    {
+     "ref": "J401",
+     "lib": "Connector_Audio:AudioJack3_SwitchT",
+     "value": "MIDI IN",
+     "at": [
+      0,
+      0
+     ],
+     "fp": "fm1:Jack_3.5mm_PJ-327C-4A",
+     "mpn": "PJ-327C-4A",
+     "mirror": "x",
+     "text": "above",
+     "fields": {
+      "LCSC": "C145813",
+      "Manufacturer": "Korean Hroparts"
+     }
+    },
+    {
+     "ref": "R401",
+     "lib": "Device:R_Small_US",
+     "value": "220R",
+     "at": [
+      18,
+      2
+     ],
+     "fp": "Resistor_SMD:R_0402_1005Metric",
+     "mpn": "0402WGF2200TCE",
+     "rot": 90,
+     "fields": {
+      "LCSC": "C25091",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    },
+    {
+     "ref": "U401",
+     "lib": "Isolator:H11L1",
+     "value": "H11L1S",
+     "at": [
+      52,
+      10
+     ],
+     "fp": "Package_DIP:SMDIP-6_W9.53mm",
+     "mpn": "H11L1S(TA)",
+     "fields": {
+      "LCSC": "C78589",
+      "Manufacturer": "Everlight"
+     }
+    },
+    {
+     "ref": "D401",
+     "lib": "Device:D_Small",
+     "value": "1N4148W",
+     "at": [
+      30,
+      9
+     ],
+     "fp": "Diode_SMD:D_SOD-123",
+     "mpn": "1N4148W",
+     "rot": 270,
+     "fields": {
+      "LCSC": "C81598",
+      "Manufacturer": "Semtech"
+     }
+    },
+    {
+     "ref": "C402",
+     "lib": "Device:C_Small",
+     "value": "100nF",
+     "at": [
+      6,
+      14
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05B104KO5NNNC",
+     "fields": {
+      "LCSC": "C1525",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    },
+    {
+     "ref": "R402",
+     "lib": "Device:R_Small_US",
+     "value": "1k",
+     "at": [
+      66,
+      0
+     ],
+     "fp": "Resistor_SMD:R_0402_1005Metric",
+     "mpn": "0402WGF1001TCE",
+     "fields": {
+      "LCSC": "C11702",
+      "Manufacturer": "UNI-ROYAL"
+     }
+    },
+    {
+     "ref": "C401",
+     "lib": "Device:C_Small",
+     "value": "100nF",
+     "at": [
+      76,
+      -4
+     ],
+     "fp": "Capacitor_SMD:C_0402_1005Metric",
+     "mpn": "CL05B104KO5NNNC",
+     "fields": {
+      "LCSC": "C1525",
+      "Manufacturer": "Samsung Electro-Mechanics"
+     }
+    }
+   ],
+   "wires": [
+    [
+     "J401.R",
+     [
+      10,
+      0
+     ],
+     [
+      10,
+      2
+     ],
+     "R401.1"
+    ],
+    [
+     "R401.2",
+     [
+      30,
+      2
+     ],
+     [
+      40,
+      2
+     ],
+     [
+      40,
+      8
+     ],
+     [
+      42,
+      8
+     ],
+     "U401.1"
+    ],
+    [
+     "J401.T",
+     [
+      26,
+      -4
+     ],
+     [
+      26,
+      16
+     ],
+     [
+      30,
+      16
+     ],
+     [
+      40,
+      16
+     ],
+     [
+      40,
+      12
+     ],
+     "U401.2"
+    ],
+    [
+     [
+      30,
+      2
+     ],
+     "D401.1"
+    ],
+    [
+     "D401.2",
+     [
+      30,
+      16
+     ]
+    ],
+    [
+     "J401.S",
+     [
+      6,
+      2
+     ],
+     [
+      6,
+      8
+     ],
+     "C402.1"
+    ],
+    [
+     "U401.6",
+     [
+      52,
+      -8
+     ],
+     [
+      76,
+      -8
+     ]
+    ],
+    [
+     [
+      66,
+      -8
+     ],
+     "R402.1"
+    ],
+    [
+     [
+      76,
+      -8
+     ],
+     "C401.1"
+    ],
+    [
+     "U401.4",
+     [
+      66,
+      10
+     ],
+     [
+      72,
+      10
+     ]
+    ],
+    [
+     "R402.2",
+     [
+      66,
+      10
+     ]
+    ]
+   ],
+   "power": [
+    {
+     "net": "GND",
+     "pin": "C402.2"
+    },
+    {
+     "net": "+3V3",
+     "at": [
+      66,
+      -8
+     ]
+    },
+    {
+     "net": "GND",
+     "pin": "U401.5"
+    },
+    {
+     "net": "GND",
+     "pin": "C401.2"
+    }
+   ],
+   "labels": [
+    {
+     "net": "MIDI_RX",
+     "at": [
+      72,
+      10
+     ],
+     "dir": "right"
+    }
+   ],
+   "nc": [
+    "J401.TN"
+   ],
+   "flags": []
+  },
+  {
+   "title": "Sheet interface",
+   "color": "grey",
+   "parts": [],
+   "wires": [
+    [
+     [
+      4,
+      0
+     ],
+     [
+      10,
+      0
+     ]
+    ]
+   ],
+   "power": [],
+   "labels": [
+    {
+     "net": "MIDI_RX",
+     "at": [
+      4,
+      0
+     ],
+     "dir": "left"
+    },
+    {
+     "net": "MIDI_RX",
+     "at": [
+      10,
+      0
+     ],
+     "dir": "right"
+    }
+   ],
+   "nc": [],
+   "flags": []
+  }
+ ],
+ "netclasses": [
+  {
+   "name": "Power",
+   "color": "red",
+   "nets": [
+    "VBUS",
+    "VSYS",
+    "VBAT",
+    "VSW",
+    "+3V3",
+    "+3V3A"
+   ]
+  }
+ ],
+ "notes": [
+  "1. Type A wiring: ring is the current source (DIN pin 4), tip is the sink (DIN pin 5).",
+  "2. The loop is isolated: the sleeve only reaches ground through C402, so there is no ground loop hum.",
+  "3. H11L1 has a Schmitt output; it switches at 1.6 mA, well under the 5 mA of a 5 V source and the 3 mA of a 3.3 V one.",
+  "4. D401 protects the LED from reversed plugs and Type B cables."
+ ]
+}
