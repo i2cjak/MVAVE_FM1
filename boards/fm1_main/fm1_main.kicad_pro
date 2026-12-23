@@ -698,15 +698,15 @@
     "netclass_patterns": [
       {
         "netclass": "Power",
-        "pattern": "*VBUS"
+        "pattern": "VBUS"
       },
       {
         "netclass": "Power",
-        "pattern": "*VSYS"
+        "pattern": "VSYS"
       },
       {
         "netclass": "Power",
-        "pattern": "*VBAT"
+        "pattern": "VBAT"
       },
       {
         "netclass": "Power",
@@ -718,15 +718,11 @@
       },
       {
         "netclass": "Power",
-        "pattern": "*+3V3A"
+        "pattern": "+3V3A"
       },
       {
-        "netclass": "Panel SPI",
-        "pattern": "*TFT.*"
-      },
-      {
-        "netclass": "Panel SPI",
-        "pattern": "*KB.*"
+        "netclass": "USB",
+        "pattern": "*USB.*"
       }
     ]
   },
