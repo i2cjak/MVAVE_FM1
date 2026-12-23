@@ -11,102 +11,6 @@
 		(comment 1 "6-operator, 12-voice FM synthesizer: ESP32-S3, I2S audio, USB audio + MIDI, BLE MIDI, TRS MIDI in")
 	)
 	(lib_symbols)
-	(bus_entry
-		(at 60.96 124.46)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "07d4bb76-63a5-4a54-b97b-35c8e3182bbd")
-	)
-	(bus_entry
-		(at 60.96 119.38)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0bf27d9d-6acc-4564-8216-047a8659a594")
-	)
-	(bus_entry
-		(at 60.96 121.92)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "64c964bc-9e38-4704-b0b9-73434a6c51e4")
-	)
-	(bus_entry
-		(at 60.96 114.3)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7879589a-fc28-4f92-95c8-9f23c48ae859")
-	)
-	(bus_entry
-		(at 60.96 116.84)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "89f70fc7-e811-4a57-9f8b-0ab7035cf4ec")
-	)
-	(bus_entry
-		(at 60.96 127)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c443ad57-05a3-44ea-bd50-1820a2211d06")
-	)
-	(bus
-		(pts
-			(xy 55.88 111.76) (xy 60.96 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "381dbe87-6ab4-4657-a19f-180e4d6f3710")
-	)
-	(bus
-		(pts
-			(xy 60.96 111.76) (xy 60.96 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8f912d1e-86c9-4d1f-a2e3-525a64a79b6f")
-	)
-	(hierarchical_label "TFT{SCLK MOSI CS DC RST BL}"
-		(shape passive)
-		(at 55.88 111.76 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "433e24d2-9787-4211-baab-a108718ab723")
-	)
-	(hierarchical_label "MIDI_RX"
-		(shape passive)
-		(at 71.12 99.06 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "969addca-6896-456c-b3db-03352ac4024f")
-	)
 	(sheet
 		(at 223.52 25.4)
 		(size 50.8 30.48)
@@ -479,7 +383,7 @@
 				(justify left top)
 			)
 		)
-		(pin "MIDI_RX" output
+		(pin "MIDI_RX" passive
 			(at 68.58 33.02 0)
 			(uuid "9f81aba4-f863-4ce7-8f03-ddfb35b5e0df")
 			(effects
