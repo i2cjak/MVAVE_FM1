@@ -698,15 +698,15 @@
     "netclass_patterns": [
       {
         "netclass": "Power",
-        "pattern": "VBUS"
+        "pattern": "*VBUS"
       },
       {
         "netclass": "Power",
-        "pattern": "VSYS"
+        "pattern": "*VSYS"
       },
       {
         "netclass": "Power",
-        "pattern": "VBAT"
+        "pattern": "*VBAT"
       },
       {
         "netclass": "Power",
@@ -721,8 +721,12 @@
         "pattern": "+3V3A"
       },
       {
-        "netclass": "USB",
-        "pattern": "*USB.*"
+        "netclass": "I2S",
+        "pattern": "*I2S.*"
+      },
+      {
+        "netclass": "I2S",
+        "pattern": "*I2S_*"
       }
     ]
   },
