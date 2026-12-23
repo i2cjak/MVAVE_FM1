@@ -3442,6 +3442,42 @@
 		(color 0 0 0 0)
 		(uuid "ff8a8622-d271-4dd5-9014-bc267eb0c30c")
 	)
+	(bus_entry
+		(at 254 218.44)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "592c09ec-8125-4960-9b51-4372de9948dc")
+	)
+	(bus_entry
+		(at 254 223.52)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9c28c7e-ade9-4a8b-8177-341a9cbb39f2")
+	)
+	(bus_entry
+		(at 254 226.06)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0f7fc09-88c9-4147-a696-257487182912")
+	)
+	(bus_entry
+		(at 254 220.98)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f18b7007-4554-4d85-afe2-4b95d16bf786")
+	)
 	(wire
 		(pts
 			(xy 284.48 111.76) (xy 284.48 114.3)
@@ -3921,6 +3957,16 @@
 			(type default)
 		)
 		(uuid "52756b4a-b189-4926-9582-422b6f000f81")
+	)
+	(bus
+		(pts
+			(xy 254 215.9) (xy 254 226.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53f63e94-630f-4964-b46e-2be9c4e541cd")
 	)
 	(wire
 		(pts
@@ -4472,6 +4518,16 @@
 		)
 		(uuid "bc6c2bac-bbfb-46c7-b3d6-7822dd452a25")
 	)
+	(bus
+		(pts
+			(xy 248.92 215.9) (xy 254 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c18d3bf3-9ae4-41e1-bc4b-c05c552869b6")
+	)
 	(wire
 		(pts
 			(xy 121.92 71.12) (xy 121.92 73.66)
@@ -4772,16 +4828,6 @@
 		)
 		(uuid "fd77d74d-8ed2-4b81-a6f2-b9e5abf68899")
 	)
-	(label "SPK_EN"
-		(at 256.54 238.76 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "10ecc896-578f-49ee-844d-a8ad40646fd4")
-	)
 	(label "I2S.LRCK"
 		(at 243.84 175.26 180)
 		(effects
@@ -4832,16 +4878,6 @@
 		)
 		(uuid "2fbbffea-afce-43b0-a732-1b94a7a85c24")
 	)
-	(label "I2S.LRCK"
-		(at 256.54 226.06 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "340bd8eb-bcb0-4eea-8743-9962fac755fc")
-	)
 	(label "HP_DET"
 		(at 269.24 119.38 270)
 		(effects
@@ -4851,16 +4887,6 @@
 			(justify right bottom)
 		)
 		(uuid "35c82f12-6db6-428c-b9c9-cdcd0c26bf96")
-	)
-	(label "HP_EN"
-		(at 256.54 233.68 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "36d55d3d-02ba-41ef-9e6a-e8304f6e8477")
 	)
 	(label "I2S.DOUT"
 		(at 243.84 170.18 180)
@@ -4902,16 +4928,6 @@
 		)
 		(uuid "4e34f27f-a6fb-43f4-b6aa-4a339354faed")
 	)
-	(label "I2S.BCLK"
-		(at 256.54 223.52 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "54297eba-8d35-4741-88bf-6b5c07678ce5")
-	)
 	(label "I2S.MCLK"
 		(at 269.24 220.98 0)
 		(effects
@@ -4941,16 +4957,6 @@
 			(justify right bottom)
 		)
 		(uuid "6b332999-06d8-4fb4-8f4e-7ac2c2efac5d")
-	)
-	(label "I2S.DOUT"
-		(at 256.54 228.6 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "7330d6ed-f6b9-4216-a6de-8b5c724e5a7a")
 	)
 	(label "I2S.LRCK"
 		(at 127 53.34 180)
@@ -5132,26 +5138,6 @@
 		)
 		(uuid "de5d311b-7e24-4506-a9e0-2a3d2d7ac9aa")
 	)
-	(label "HP_DET"
-		(at 256.54 243.84 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "dfcdb8f0-02c7-408d-9c76-87341d53e5f6")
-	)
-	(label "I2S.MCLK"
-		(at 256.54 220.98 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e1414e1c-2ee8-416b-8290-a6ebdb40d209")
-	)
 	(label "DAC_L"
 		(at 190.5 45.72 0)
 		(effects
@@ -5211,6 +5197,50 @@
 			(justify left bottom)
 		)
 		(uuid "fc8b858e-5b35-4415-b37b-c231babaaa96")
+	)
+	(hierarchical_label "SPK_EN"
+		(shape passive)
+		(at 256.54 238.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0476f0d9-a455-46d2-b76e-6d398fced0d0")
+	)
+	(hierarchical_label "HP_EN"
+		(shape passive)
+		(at 256.54 233.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "466bbe94-6b62-4a45-9f3b-460ddc8c3fe5")
+	)
+	(hierarchical_label "I2S{MCLK BCLK LRCK DOUT}"
+		(shape passive)
+		(at 248.92 215.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5853a284-03c2-4793-a509-e0bc1e660728")
+	)
+	(hierarchical_label "HP_DET"
+		(shape passive)
+		(at 256.54 243.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e38c34e5-423b-490e-9949-a936af6b3ae7")
 	)
 	(symbol
 		(lib_name "power:GND")

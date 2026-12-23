@@ -48,7 +48,7 @@
 				(justify left top)
 			)
 		)
-		(pin "I2S{MCLK BCLK LRCK DOUT}" input
+		(pin "I2S{MCLK BCLK LRCK DOUT}" passive
 			(at 223.52 33.02 180)
 			(uuid "05673df8-5499-4562-8f5d-f5af28ae2c54")
 			(effects
@@ -58,7 +58,7 @@
 				(justify left)
 			)
 		)
-		(pin "HP_EN" input
+		(pin "HP_EN" passive
 			(at 223.52 40.64 180)
 			(uuid "114f689d-d691-4b72-8762-005d31a9942a")
 			(effects
@@ -68,7 +68,7 @@
 				(justify left)
 			)
 		)
-		(pin "SPK_EN" input
+		(pin "SPK_EN" passive
 			(at 223.52 48.26 180)
 			(uuid "7e54fc97-fa60-4d3b-bf1f-11caccd76d3e")
 			(effects
@@ -78,7 +78,7 @@
 				(justify left)
 			)
 		)
-		(pin "HP_DET" output
+		(pin "HP_DET" passive
 			(at 274.32 40.64 0)
 			(uuid "3b9a91c3-2e1a-4b91-bf67-263286a67132")
 			(effects
