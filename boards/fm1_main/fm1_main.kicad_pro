@@ -710,7 +710,7 @@
       },
       {
         "netclass": "Power",
-        "pattern": "*VSW"
+        "pattern": "VSW"
       },
       {
         "netclass": "Power",
@@ -719,6 +719,14 @@
       {
         "netclass": "Power",
         "pattern": "*+3V3A"
+      },
+      {
+        "netclass": "Panel SPI",
+        "pattern": "*TFT.*"
+      },
+      {
+        "netclass": "Panel SPI",
+        "pattern": "*KB.*"
       }
     ]
   },
