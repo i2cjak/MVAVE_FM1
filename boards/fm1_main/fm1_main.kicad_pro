@@ -710,7 +710,7 @@
       },
       {
         "netclass": "Power",
-        "pattern": "*VSW"
+        "pattern": "VSW"
       },
       {
         "netclass": "Power",
@@ -718,11 +718,7 @@
       },
       {
         "netclass": "Power",
-        "pattern": "*+3V3A"
-      },
-      {
-        "netclass": "USB",
-        "pattern": "*USB.*"
+        "pattern": "+3V3A"
       },
       {
         "netclass": "I2S",
@@ -731,14 +727,6 @@
       {
         "netclass": "I2S",
         "pattern": "*I2S_*"
-      },
-      {
-        "netclass": "Panel SPI",
-        "pattern": "*TFT.*"
-      },
-      {
-        "netclass": "Panel SPI",
-        "pattern": "*KB.*"
       }
     ]
   },
