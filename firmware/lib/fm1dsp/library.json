@@ -1,0 +1,1 @@
+{ "name": "fm1dsp", "version": "0.1.0", "description": "Portable 6-operator FM engine, effects, sequencer, MIDI parser and key scanner for the FM1", "frameworks": "*", "platforms": "*" }
