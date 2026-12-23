@@ -710,7 +710,7 @@
       },
       {
         "netclass": "Power",
-        "pattern": "VSW"
+        "pattern": "*VSW"
       },
       {
         "netclass": "Power",
@@ -718,15 +718,7 @@
       },
       {
         "netclass": "Power",
-        "pattern": "+3V3A"
-      },
-      {
-        "netclass": "I2S",
-        "pattern": "*I2S.*"
-      },
-      {
-        "netclass": "I2S",
-        "pattern": "*I2S_*"
+        "pattern": "*+3V3A"
       }
     ]
   },
