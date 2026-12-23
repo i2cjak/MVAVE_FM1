@@ -89266,68 +89266,6 @@
 		)
 	)
 	(zone
-		(layer "F.Cu")
-		(uuid "e31cb07f-ea01-4b36-8624-ee884a4ae325")
-		(name "spokes_J101")
-		(hatch edge 0)
-		(connect_pads
-			(clearance 0)
-		)
-		(min_thickness 0.25)
-		(keepout
-			(tracks not_allowed)
-			(vias not_allowed)
-			(pads allowed)
-			(copperpour allowed)
-			(footprints allowed)
-		)
-		(placement
-			(enabled no)
-			(sheetname "")
-		)
-		(fill
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 0)
-		)
-		(polygon
-			(pts
-				(xy 104.6 54.2) (xy 106.6 54.2) (xy 106.6 56.15) (xy 104.6 56.15)
-			)
-		)
-	)
-	(zone
-		(layers "F.Cu" "B.Cu")
-		(uuid "122d2e18-0b61-45cc-a378-245cf01a287a")
-		(name "spokes_J102")
-		(hatch edge 0)
-		(connect_pads
-			(clearance 0)
-		)
-		(min_thickness 0.25)
-		(keepout
-			(tracks not_allowed)
-			(vias not_allowed)
-			(pads allowed)
-			(copperpour allowed)
-			(footprints allowed)
-		)
-		(placement
-			(enabled no)
-			(sheetname "")
-		)
-		(fill
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 0)
-		)
-		(polygon
-			(pts
-				(xy 89.15 68.1) (xy 91.4 68.1) (xy 91.4 70.6) (xy 89.15 70.6)
-			)
-		)
-	)
-	(zone
 		(layers "F.Cu" "B.Cu")
 		(uuid "2652a4f6-7d11-4581-b860-b2456bc83831")
 		(name "no_via_R203")
@@ -89355,37 +89293,6 @@
 		(polygon
 			(pts
 				(xy 76.3 93.9) (xy 78.5 93.9) (xy 78.5 95.1) (xy 76.3 95.1)
-			)
-		)
-	)
-	(zone
-		(layers "F.Cu" "B.Cu")
-		(uuid "5fd38881-2ff8-4461-8e25-73c89ad047f0")
-		(name "spokes_J201")
-		(hatch edge 0)
-		(connect_pads
-			(clearance 0)
-		)
-		(min_thickness 0.25)
-		(keepout
-			(tracks not_allowed)
-			(vias not_allowed)
-			(pads allowed)
-			(copperpour allowed)
-			(footprints allowed)
-		)
-		(placement
-			(enabled no)
-			(sheetname "")
-		)
-		(fill
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 0)
-		)
-		(polygon
-			(pts
-				(xy 99.9 95.6) (xy 101.9 95.6) (xy 101.9 97.9) (xy 99.9 97.9)
 			)
 		)
 	)
