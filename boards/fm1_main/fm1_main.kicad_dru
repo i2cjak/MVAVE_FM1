@@ -11,3 +11,10 @@
 	(constraint edge_clearance (min 0mm))
 	(severity ignore)
 )
+
+(rule "fpc_pin1_dot"
+	(condition "A.memberOfFootprint('J601')")
+	(layer "F.Silkscreen")
+	(constraint line_width (min 0.05mm))
+	(severity ignore)
+)

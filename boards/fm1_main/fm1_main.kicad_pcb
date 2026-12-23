@@ -2383,12 +2383,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW540"
-			(at 0 0 0)
+			(at 0 -3.6 0)
 			(layer "F.SilkS")
 			(uuid "533a94a8-9a7c-4088-90f9-bd8eb9cf4d51")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -3618,12 +3619,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW514"
-			(at 0 0 180)
+			(at 0 3.6 180)
 			(layer "F.SilkS")
 			(uuid "452a4865-fd62-4386-b7bb-a6d06c433292")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -4525,12 +4527,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW521"
-			(at 0 0 180)
+			(at 0 3.6 180)
 			(layer "F.SilkS")
 			(uuid "d548d197-94b4-4b0e-b96a-0142aa625a82")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -5330,7 +5333,7 @@
 		(descr "6-lead surface-mounted (SMD) DIP package, row spacing 9.53mm (375 mils)")
 		(tags "SMD DIP DIL PDIP SMDIP 2.54mm 9.53mm 375mil")
 		(property "Reference" "U401"
-			(at 0 -4.87 0)
+			(at -8.12 2.595 0)
 			(layer "F.SilkS")
 			(uuid "70d53288-e15f-41aa-a97c-7a11f687ffb0")
 			(effects
@@ -8855,12 +8858,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW536"
-			(at 0 0 0)
+			(at 0 -3.6 0)
 			(layer "F.SilkS")
 			(uuid "ebeefef2-9f71-4378-b32c-199f9423bace")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -9070,12 +9074,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW510"
-			(at 0 0 0)
+			(at 0 3.6 0)
 			(layer "F.SilkS")
 			(uuid "a615e747-6178-4abc-a6f0-29138f5dc235")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -9285,12 +9290,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW523"
-			(at 0 0 180)
+			(at 0 3.6 180)
 			(layer "F.SilkS")
 			(uuid "45931209-4588-4d3d-ad6b-718dc6ed891e")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -10110,12 +10116,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "RV501"
-			(at 0 0 0)
+			(at 0 8.95 0)
 			(layer "F.SilkS")
 			(uuid "9e1f1a44-6c03-4f78-8722-4b7ae557d661")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -12153,7 +12160,7 @@
 		(descr "QFN, 16 Pin (https://www.st.com/resource/en/datasheet/tsv521.pdf)")
 		(tags "QFN NoLead")
 		(property "Reference" "U302"
-			(at 0 -2.83 180)
+			(at -1.53 -5.43 180)
 			(layer "F.SilkS")
 			(uuid "ad3cf315-4952-44e3-b288-f258cb7a01c7")
 			(effects
@@ -12789,12 +12796,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW531"
-			(at 0 0 0)
+			(at 0 -3.6 0)
 			(layer "F.SilkS")
 			(uuid "9bff2032-2e6a-4f97-be02-a4b2c819e8ff")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -13447,12 +13455,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW526"
-			(at 0 0 180)
+			(at 0 3.6 180)
 			(layer "F.SilkS")
 			(uuid "214dd724-3ae6-4047-8be5-266d00ecd0fa")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -14364,12 +14373,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "ENC503"
-			(at 0 0 0)
+			(at -3.225 -9 0)
 			(layer "F.SilkS")
 			(uuid "53995a06-bb1d-46b5-97db-da1027cd06ac")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -14641,12 +14651,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW504"
-			(at 0 0 180)
+			(at -6.325 0 180)
 			(layer "F.SilkS")
 			(uuid "ccd36f35-5ebf-4dd0-bb39-e7078287a23d")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -15968,12 +15979,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW507"
-			(at 0 0 180)
+			(at 0 3.6 180)
 			(layer "F.SilkS")
 			(uuid "434d3dcf-77e2-4a14-b7f3-f952603928d5")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -16183,12 +16195,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW508"
-			(at 0 0 0)
+			(at 0 3.6 0)
 			(layer "F.SilkS")
 			(uuid "1fd4220a-6765-4370-80d7-787a71010793")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -17182,12 +17195,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW513"
-			(at 0 0 0)
+			(at 0 3.6 0)
 			(layer "F.SilkS")
 			(uuid "36380379-8abf-42ec-8158-7c446b274030")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -17725,12 +17739,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW519"
-			(at 0 0 180)
+			(at 0 3.6 180)
 			(layer "F.SilkS")
 			(uuid "1ef7ee35-73eb-4fcf-99a0-74dc9dfba40c")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -19823,12 +19838,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW101"
-			(at 0 0 180)
+			(at -3.85 -6.125 180)
 			(layer "F.SilkS")
 			(uuid "9e8d9375-7928-4317-9e6f-5c25ef4f4c05")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -22101,12 +22117,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "ENC504"
-			(at 0 0 0)
+			(at -7.95 0.25 0)
 			(layer "F.SilkS")
 			(uuid "40969600-bfe8-44e1-9919-f481017da099")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -24054,12 +24071,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW524"
-			(at 0 0 0)
+			(at 0 3.6 0)
 			(layer "F.SilkS")
 			(uuid "1bf08502-88fb-4de7-9a0c-04da2b7f0b10")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -24467,7 +24485,7 @@
 		(descr "SOT, 5 Pin (JEDEC MO-178 Var AA https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U103"
-			(at 0 -2.4 0)
+			(at 0 2.5 0)
 			(layer "F.SilkS")
 			(uuid "80afd7aa-df6b-4c1b-bf5f-2d0fb9e04785")
 			(effects
@@ -25232,12 +25250,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW503"
-			(at 0 0 0)
+			(at 0 3.6 0)
 			(layer "F.SilkS")
 			(uuid "e7084146-42fc-4df0-b7ff-ec336a13c5ed")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -25447,12 +25466,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW539"
-			(at 0 0 0)
+			(at 0 -3.6 0)
 			(layer "F.SilkS")
 			(uuid "e187f9a1-cf0a-4b42-8604-a0882aca95e9")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -25664,7 +25684,7 @@
 		(descr "TSSOP, 16 Pin (https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)")
 		(tags "TSSOP SO JEDEC-MO-153-AB Texas_PW0016A Microchip-ST Toshiba-TSSOP16-P-0044-0.65A NXP-SOT403-1 Infineon-P-TSSOP-16-800")
 		(property "Reference" "U502"
-			(at 0 -3.45 0)
+			(at 0 -3.85 0)
 			(layer "F.SilkS")
 			(uuid "75f41dff-ae0c-4610-8b7d-e83383650773")
 			(effects
@@ -26123,7 +26143,7 @@
 		(descr "SOT, 5 Pin (JEDEC MO-178 Var AA https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U104"
-			(at 0 -2.4 0)
+			(at 0 2.5 0)
 			(layer "F.SilkS")
 			(uuid "8a710bdf-88dd-4b10-9e03-870568e8126e")
 			(effects
@@ -27148,12 +27168,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW525"
-			(at 0 0 0)
+			(at 0 3.6 0)
 			(layer "F.SilkS")
 			(uuid "609c0405-2c36-42d3-8cd2-3039b8d40b6e")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -27951,12 +27972,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "J301"
-			(at 0 0 0)
+			(at -4.45 8 0)
 			(layer "F.SilkS")
 			(uuid "0287ff3e-f2e8-4b61-90fc-718a00509a38")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -28167,12 +28189,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW516"
-			(at 0 0 180)
+			(at 0 3.6 180)
 			(layer "F.SilkS")
 			(uuid "ee701390-4871-4a8f-a9cb-c382d97a5877")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -28382,12 +28405,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW509"
-			(at 0 0 180)
+			(at 0 3.6 180)
 			(layer "F.SilkS")
 			(uuid "8305abd0-ded9-47bf-8dfe-26af2e62809c")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -29851,12 +29875,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW537"
-			(at 0 0 0)
+			(at 0 -3.6 0)
 			(layer "F.SilkS")
 			(uuid "66781309-977b-4bcd-8107-0050dbef6e16")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -30068,7 +30093,7 @@
 		(descr "2.4 GHz Wi-Fi and Bluetooth module  https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf")
 		(tags "2.4 GHz Wi-Fi and Bluetooth module")
 		(property "Reference" "U201"
-			(at -10.5 11.4 180)
+			(at 0 -8.65 180)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "abb8588f-8157-4585-8631-171769a4998b")
@@ -31239,7 +31264,7 @@
 		(descr "TQFN, 16 Pin (https://pdfserv.maximintegrated.com/package_dwgs/21-0136.PDF (T1633-5), https://pdfserv.maximintegrated.com/land_patterns/90-0032.PDF)")
 		(tags "TQFN NoLead")
 		(property "Reference" "U303"
-			(at 0 -2.8 0)
+			(at 0 -2.9 0)
 			(layer "F.SilkS")
 			(uuid "2aa2afe9-8186-4b4b-bcfc-645163aa4ab7")
 			(effects
@@ -32381,12 +32406,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW533"
-			(at 0 0 0)
+			(at -4.55 0 0)
 			(layer "F.SilkS")
 			(uuid "6173b044-33cf-4b5d-a1c3-f5f6353ced43")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -32988,12 +33014,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW534"
-			(at 0 0 0)
+			(at 0 3.6 0)
 			(layer "F.SilkS")
 			(uuid "f4b2a815-4ccc-49cf-a54b-bfa427b3ebf6")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -34119,12 +34146,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW535"
-			(at 0 0 0)
+			(at 0 -3.6 0)
 			(layer "F.SilkS")
 			(uuid "8b37ab10-82a7-4b0c-a5d3-871d169a25a8")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -34662,12 +34690,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW522"
-			(at 0 0 0)
+			(at 0 3.6 0)
 			(layer "F.SilkS")
 			(uuid "25c2690f-f5bc-4b9f-9ecf-0a6166d8c2f7")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -36555,12 +36584,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW502"
-			(at 0 0 180)
+			(at 6.325 0 180)
 			(layer "F.SilkS")
 			(uuid "ad1fd303-08b7-4038-9c99-b9215f879c41")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -37345,12 +37375,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "J401"
-			(at 0 0 0)
+			(at 2.3 8 0)
 			(layer "F.SilkS")
 			(uuid "f79145de-7c51-4b9c-872f-8588ccfaa8d9")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -38149,7 +38180,7 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW501"
-			(at 0 3.9 0)
+			(at 0 3.6 0)
 			(layer "F.SilkS")
 			(uuid "16fcb850-cde6-490a-a666-aa4ac26ffcd6")
 			(effects
@@ -38367,7 +38398,7 @@
 		(descr "JST PH series connector, S2B-PH-K (http://www.jst-mfg.com/product/pdf/eng/ePH.pdf)")
 		(tags "connector JST PH horizontal")
 		(property "Reference" "J102"
-			(at 1 -2.55 0)
+			(at -4.55 2.45 0)
 			(layer "F.SilkS")
 			(uuid "dd275ec4-9293-4e2d-9001-9e040441286a")
 			(effects
@@ -39207,7 +39238,7 @@
 		(descr "MSOP, 10 Pin (JEDEC MO-187 variation BA, 0.85mm body thickness, https://www.jedec.org/system/files/docs/mo-187F.pdf)")
 		(tags "MSOP SO TSSOP-10_3x3mm_P0.5mm")
 		(property "Reference" "U301"
-			(at 0 -2.45 180)
+			(at -5.2 0 180)
 			(layer "F.SilkS")
 			(uuid "06fd7e15-51eb-4a57-8dcd-2b1a1407e3e2")
 			(effects
@@ -40036,7 +40067,7 @@
 			(scale 1 1)
 		)
 		(property "Reference" "J601"
-			(at 0 -5.25 0)
+			(at 0 2.81 0)
 			(layer "F.SilkS")
 			(uuid "624172e3-3597-4c27-8753-e43efbc2d222")
 			(effects
@@ -40527,7 +40558,7 @@
 		(descr "Light Touch Switch, 2.2 N, https://www3.panasonic.biz/ac/e_download/control/switch/light-touch/catalog/sw_lt_eng_3529s_side.pdf?f_cd=402906")
 		(tags "tactile switch")
 		(property "Reference" "SW201"
-			(at 0 -2.5 180)
+			(at -2.15 -4.275 180)
 			(layer "F.SilkS")
 			(uuid "684e5c61-dc0e-48af-8525-33a3311ad9e5")
 			(effects
@@ -41935,7 +41966,7 @@
 		(descr "VQFN, 16 Pin (http://www.ti.com/lit/ds/symlink/tlv62095.pdf)")
 		(tags "VQFN NoLead")
 		(property "Reference" "U102"
-			(at 0 -2.83 0)
+			(at -4.93 -1.53 0)
 			(layer "F.SilkS")
 			(uuid "8b3f3764-f19a-4db2-bac2-27b7ebd460f5")
 			(effects
@@ -42769,7 +42800,7 @@
 		(descr "Molex PicoBlade series connector, 53261-0271 (http://www.molex.com/pdm_docs/sd/532610271_sd.pdf)")
 		(tags "connector Molex PicoBlade horizontal")
 		(property "Reference" "J302"
-			(at 0 -4.4 0)
+			(at 0 -4.5 0)
 			(layer "F.SilkS")
 			(uuid "b8264289-a649-46c6-8f22-785d1395b0a5")
 			(effects
@@ -43396,12 +43427,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW512"
-			(at 0 0 0)
+			(at 0 3.6 0)
 			(layer "F.SilkS")
 			(uuid "5a38e870-9ab5-49c4-9515-064de57e0d56")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -43941,7 +43973,7 @@
 		(descr "TSSOP, 16 Pin (https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)")
 		(tags "TSSOP SO JEDEC-MO-153-AB Texas_PW0016A Microchip-ST Toshiba-TSSOP16-P-0044-0.65A NXP-SOT403-1 Infineon-P-TSSOP-16-800")
 		(property "Reference" "U501"
-			(at 0 -3.45 0)
+			(at 5.95 0 0)
 			(layer "F.SilkS")
 			(uuid "36a6aa74-654a-4068-84b6-2f2d20018ba7")
 			(effects
@@ -45420,7 +45452,7 @@
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U101"
-			(at 0 -2.4 270)
+			(at 4.15 -0.275 270)
 			(layer "F.SilkS")
 			(uuid "a4a5f170-0eb0-45ea-8b68-970d91c7bdf3")
 			(effects
@@ -45817,12 +45849,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW518"
-			(at 0 0 0)
+			(at 0 3.6 0)
 			(layer "F.SilkS")
 			(uuid "d5221f41-371a-4966-8888-c17d2504f282")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -46362,7 +46395,7 @@
 		(descr "Through hole straight pin header, 1x06, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x06 2.54mm single row")
 		(property "Reference" "J201"
-			(at 0 -2.38 90)
+			(at 2.57 6.35 90)
 			(layer "F.SilkS")
 			(uuid "fe4fd285-09e3-4220-8720-4283553abd38")
 			(effects
@@ -47184,12 +47217,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "ENC502"
-			(at 0 0 0)
+			(at 0 -11.25 0)
 			(layer "F.SilkS")
 			(uuid "4a55c1fc-e421-4caf-91dc-1676308a8819")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -47967,12 +48001,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW515"
-			(at 0 0 0)
+			(at 0 3.6 0)
 			(layer "F.SilkS")
 			(uuid "6e640785-df9a-4a75-ba15-91727459e6b3")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -48904,7 +48939,7 @@
 		(descr "USB Type-C receptacle for USB 2.0 and PD, http://www.krhro.com/uploads/soft/180320/1-1P320120243.pdf")
 		(tags "usb usb-c 2.0 pd")
 		(property "Reference" "J101"
-			(at 0 -5.645 180)
+			(at -7.42 -2.615 180)
 			(layer "F.SilkS")
 			(uuid "bb1320a1-93eb-4c2d-9cde-3b34619544f0")
 			(effects
@@ -50118,12 +50153,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW520"
-			(at 0 0 0)
+			(at 0 3.6 0)
 			(layer "F.SilkS")
 			(uuid "8cb6cf90-a414-4f0d-9699-fae14c5f6b41")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -50725,12 +50761,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "ENC501"
-			(at 0 0 0)
+			(at -7.95 0.25 0)
 			(layer "F.SilkS")
 			(uuid "570d3456-4301-425c-af04-f293403e0ba1")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -52752,12 +52789,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW505"
-			(at 0 0 0)
+			(at 0 3.6 0)
 			(layer "F.SilkS")
 			(uuid "7993dc19-f782-4ea7-9488-d2da709e8dc5")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -52967,12 +53005,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW511"
-			(at 0 0 180)
+			(at 0 3.6 180)
 			(layer "F.SilkS")
 			(uuid "64e19072-2221-4815-9a14-ccd00de79762")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -53182,12 +53221,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW527"
-			(at 0 0 0)
+			(at 0 3.6 0)
 			(layer "F.SilkS")
 			(uuid "3b64af94-8163-44ac-ac91-2c51eb84dde3")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -54641,12 +54681,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW538"
-			(at 0 0 0)
+			(at 0 -3.6 0)
 			(layer "F.SilkS")
 			(uuid "184a9787-ca88-482b-beab-3f0fb39651a4")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -56110,12 +56151,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW506"
-			(at 0 0 0)
+			(at 0 3.6 0)
 			(layer "F.SilkS")
 			(uuid "3c7eddd7-8433-49eb-b156-d80803373806")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -57177,12 +57219,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW517"
-			(at 0 0 0)
+			(at 0 3.6 0)
 			(layer "F.SilkS")
 			(uuid "cb180369-8642-4bd9-aac6-ffe059dd2ade")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -58176,12 +58219,13 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW532"
-			(at 0 0 0)
+			(at 0 -3.6 0)
 			(layer "F.SilkS")
 			(uuid "f7a36b58-9945-4e56-abe5-9663c3029ecb")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -58405,6 +58449,196 @@
 		(fill no)
 		(layer "Edge.Cuts")
 		(uuid "c0928815-d06c-449a-9705-80332838af3b")
+	)
+	(gr_text "CHG"
+		(at 87.2 50.95 0)
+		(layer "F.SilkS")
+		(uuid "ed68cf65-63ad-4435-954c-1626a771b56e")
+		(effects
+			(font
+				(size 1 1)
+			)
+		)
+	)
+	(gr_text "+"
+		(at 87.9 76.9 0)
+		(layer "F.SilkS")
+		(uuid "141d3787-7e76-4609-8e27-8dff87e570c0")
+		(effects
+			(font
+				(size 1 1)
+			)
+		)
+	)
+	(gr_text "BATT"
+		(at 88.9 78.6 0)
+		(layer "F.SilkS")
+		(uuid "898a396b-3ab0-4dca-8ed3-1a1c03542384")
+		(effects
+			(font
+				(size 1 1)
+			)
+		)
+	)
+	(gr_text "-"
+		(at 89.9 76.9 0)
+		(layer "F.SilkS")
+		(uuid "3019bf11-e585-426f-a27e-15fc397fa00b")
+		(effects
+			(font
+				(size 1 1)
+			)
+		)
+	)
+	(gr_text "USB"
+		(at 90.4 50.95 0)
+		(layer "F.SilkS")
+		(uuid "24f3e668-e409-493a-8bdc-bbcca860b7f9")
+		(effects
+			(font
+				(size 1 1)
+			)
+		)
+	)
+	(gr_text "ON"
+		(at 93.6 50.95 0)
+		(layer "F.SilkS")
+		(uuid "aa9ff3d9-c13d-4eef-a1c0-e95b022bd47d")
+		(effects
+			(font
+				(size 1 1)
+			)
+		)
+	)
+	(gr_text "FM1 MAINBOARD REV A"
+		(at 128.25 108.3 0)
+		(layer "F.SilkS")
+		(uuid "39d08a70-8ac9-4a2b-9156-e87f95e70eb2")
+		(effects
+			(font
+				(size 1 1)
+			)
+		)
+	)
+	(gr_text "6-OP FM SYNTH 2026-12"
+		(at 128.25 110.2 0)
+		(layer "F.SilkS")
+		(uuid "35df9332-c8e1-4633-9c53-c41e8186f0ce")
+		(effects
+			(font
+				(size 1 1)
+			)
+		)
+	)
+	(gr_text "PHONES"
+		(at 163 63.7 0)
+		(layer "F.SilkS")
+		(uuid "38fffc4c-d969-4fc5-b1c2-4212c5fb2407")
+		(effects
+			(font
+				(size 1 1)
+			)
+		)
+	)
+	(gr_text "SPEAKER"
+		(at 201.3 66.2 0)
+		(layer "F.SilkS")
+		(uuid "d8c85653-71bd-4f90-8d47-19f15a9170e2")
+		(effects
+			(font
+				(size 1 1)
+			)
+		)
+	)
+	(gr_text "3V3"
+		(at 88.2 99.75 0)
+		(layer "F.SilkS")
+		(uuid "1540b31f-1cd0-4a5a-981e-5a04723bfb34")
+		(effects
+			(font
+				(size 1 1)
+			)
+		)
+	)
+	(gr_text "EN"
+		(at 90.74 99.3 0)
+		(layer "F.SilkS")
+		(uuid "ed378929-f550-44e4-a5b2-41d6e98c9b1d")
+		(effects
+			(font
+				(size 1 1)
+			)
+		)
+	)
+	(gr_text "TX"
+		(at 93.28 99.3 0)
+		(layer "F.SilkS")
+		(uuid "d6cb448d-3771-49ba-8eaf-f831dbd3b1a2")
+		(effects
+			(font
+				(size 1 1)
+			)
+		)
+	)
+	(gr_text "RX"
+		(at 95.82 99.3 0)
+		(layer "F.SilkS")
+		(uuid "ba3ab9f8-3357-453c-92d1-749fbbcea8d6")
+		(effects
+			(font
+				(size 1 1)
+			)
+		)
+	)
+	(gr_text "BOOT"
+		(at 98.36 100.2 0)
+		(layer "F.SilkS")
+		(uuid "73f29b18-77b8-4ce2-8805-4df82f0bd362")
+		(effects
+			(font
+				(size 1 1)
+			)
+		)
+	)
+	(gr_text "GND"
+		(at 100.9 99.75 0)
+		(layer "F.SilkS")
+		(uuid "2f4542fd-222f-4ff0-8897-c703a0a3ad2f")
+		(effects
+			(font
+				(size 1 1)
+			)
+		)
+	)
+	(gr_text "POWER"
+		(at 117.2 52.95 0)
+		(layer "F.SilkS")
+		(uuid "81a95485-36af-43f1-beb7-e5aca4474fef")
+		(effects
+			(font
+				(size 1 1)
+			)
+		)
+	)
+	(gr_text "BOOT"
+		(at 124.65 52.9 0)
+		(layer "F.SilkS")
+		(uuid "cab049b5-8bc4-4c16-b56b-68d982767be4")
+		(effects
+			(font
+				(size 1 1)
+			)
+		)
+	)
+	(gr_text "MIDI IN"
+		(at 130.95 57.6 0)
+		(layer "F.SilkS")
+		(uuid "dd3dc2d6-101b-4393-ac3a-c4d044bc12a2")
+		(effects
+			(font
+				(size 1 1)
+			)
+		)
 	)
 	(segment
 		(start 176.25 55.625)
