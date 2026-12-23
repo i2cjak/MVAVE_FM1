@@ -1,0 +1,212 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "Encoder_Bourns_PEC11R-4215F-S"
+		(layer "F.Cu")
+		(property "Reference" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(uuid "85c3612b-90cf-426c-8744-38d4a7dd8037")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "58f19ec3-eac8-43f0-a1b4-281ebf93b708")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4579e8af-dfb4-4aeb-9b24-f3aea8411596")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e94d1a8b-3e80-464f-a1cd-64e896ae9912")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -6.35 -2.3)
+			(end -6.35 -6.8)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "342003bb-b9a7-411e-b1d7-49d8ab49329f")
+		)
+		(fp_line
+			(start -6.35 2.3)
+			(end -6.35 6.8)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "1c5d19a4-b487-42d2-95cf-34b8e7bf61c1")
+		)
+		(fp_line
+			(start -6.35 6.8)
+			(end -3.75 6.8)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d5ef75fc-e24e-4094-bc2a-806cd3aafeea")
+		)
+		(fp_line
+			(start 3.75 6.8)
+			(end 6.35 6.8)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "25432829-ae29-45ef-93fe-391c4e1a1936")
+		)
+		(fp_line
+			(start 6.35 -2.3)
+			(end 6.35 -6.8)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "9fa6c003-95eb-469b-8d75-84bbc9f1d8ae")
+		)
+		(fp_line
+			(start 6.35 2.3)
+			(end 6.35 6.8)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4f9614d2-f3bb-46ed-8ace-9b5f72c53f43")
+		)
+		(fp_rect
+			(start -7.15 -8.2)
+			(end 7.15 8.7)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "7c1266e6-51ca-4c0d-80aa-0b0016fedd2d")
+		)
+		(fp_rect
+			(start -6.25 -6.7)
+			(end 6.25 6.7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "ee529fe9-62d7-4424-b742-341a1db87c1a")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 3 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "ecfdf0d6-5d25-45bb-96bf-1b99b6f06433")
+		)
+		(pad "A" thru_hole circle
+			(at -2.5 7.5)
+			(size 1.8 1.8)
+			(drill 1.1)
+			(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+			(remove_unused_layers no)
+			(uuid "49edb5ed-45c1-4d24-818f-2a778aaed3a4")
+		)
+		(pad "B" thru_hole circle
+			(at 2.5 7.5)
+			(size 1.8 1.8)
+			(drill 1.1)
+			(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+			(remove_unused_layers no)
+			(uuid "9f02e0aa-9d52-4823-9df5-08b6a677aaf8")
+		)
+		(pad "C" thru_hole circle
+			(at 0 7.5)
+			(size 1.8 1.8)
+			(drill 1.1)
+			(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+			(remove_unused_layers no)
+			(uuid "fec6f838-c5fb-4ba5-befd-70418a63cf8e")
+		)
+		(pad "MP" thru_hole oval
+			(at -5.7 0)
+			(size 2.4 3.8)
+			(drill oval 1.4 2.8)
+			(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+			(remove_unused_layers no)
+			(uuid "9fd730e9-689c-475b-885b-e4c50e685c28")
+		)
+		(pad "MP" thru_hole oval
+			(at 5.7 0)
+			(size 2.4 3.8)
+			(drill oval 1.4 2.8)
+			(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+			(remove_unused_layers no)
+			(uuid "22061fc9-7468-487c-89c0-5fcd9ac25444")
+		)
+		(pad "S1" thru_hole circle
+			(at -2.5 -7)
+			(size 1.8 1.8)
+			(drill 1.1)
+			(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+			(remove_unused_layers no)
+			(uuid "b9de5320-7c82-44fc-8fe2-f2c453e8748a")
+		)
+		(pad "S2" thru_hole circle
+			(at 2.5 -7)
+			(size 1.8 1.8)
+			(drill 1.1)
+			(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+			(remove_unused_layers no)
+			(uuid "b9ed3af6-788e-46fc-a613-2be6108981de")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/3d/PEC11R-4215F.step"
+			(offset
+				(xyz 0 -0.25 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+)
