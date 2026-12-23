@@ -2527,13 +2527,14 @@
 			)
 		)
 		(property "Value" "TFT 1.3in 240x240"
-			(at 58.42 77.4 0)
+			(at 73.66 73.66 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "fm1:FPC_24P_P0.50_AFC42-S24FMA-1H"
