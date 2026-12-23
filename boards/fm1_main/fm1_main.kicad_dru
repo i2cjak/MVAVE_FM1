@@ -5,16 +5,15 @@
 	(constraint hole_size (min 0.2mm))
 )
 
-(rule "edge_connector_and_antenna_silk"
-	(condition "A.memberOfFootprint('J101') || A.memberOfFootprint('U201')")
-	(layer "F.Silkscreen")
-	(constraint edge_clearance (min 0mm))
-	(severity ignore)
-)
-
 (rule "fpc_pin1_dot"
 	(condition "A.memberOfFootprint('J601')")
 	(layer "F.Silkscreen")
 	(constraint line_width (min 0.05mm))
+	(severity ignore)
+)
+
+(rule "edge_connector_and_antenna_silk"
+	(condition "A.Layer == 'F.Silkscreen' && (A.memberOfFootprint('J101') || A.memberOfFootprint('U201'))")
+	(constraint silk_clearance (min 0mm))
 	(severity ignore)
 )

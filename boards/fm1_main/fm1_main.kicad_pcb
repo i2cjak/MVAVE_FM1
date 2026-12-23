@@ -12160,7 +12160,7 @@
 		(descr "QFN, 16 Pin (https://www.st.com/resource/en/datasheet/tsv521.pdf)")
 		(tags "QFN NoLead")
 		(property "Reference" "U302"
-			(at -1.53 -5.43 180)
+			(at 0 4.73 180)
 			(layer "F.SilkS")
 			(uuid "ad3cf315-4952-44e3-b288-f258cb7a01c7")
 			(effects
@@ -19838,7 +19838,7 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW101"
-			(at -3.85 -6.125 180)
+			(at 9.625 -1.831 180)
 			(layer "F.SilkS")
 			(uuid "9e8d9375-7928-4317-9e6f-5c25ef4f4c05")
 			(effects
@@ -22117,7 +22117,7 @@
 			(scale 1 1)
 		)
 		(property "Reference" "ENC504"
-			(at -7.95 0.25 0)
+			(at 0 10.7 0)
 			(layer "F.SilkS")
 			(uuid "40969600-bfe8-44e1-9919-f481017da099")
 			(effects
@@ -27972,7 +27972,7 @@
 			(scale 1 1)
 		)
 		(property "Reference" "J301"
-			(at -4.45 8 0)
+			(at 3.25 -4.549 0)
 			(layer "F.SilkS")
 			(uuid "0287ff3e-f2e8-4b61-90fc-718a00509a38")
 			(effects
@@ -30093,7 +30093,7 @@
 		(descr "2.4 GHz Wi-Fi and Bluetooth module  https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf")
 		(tags "2.4 GHz Wi-Fi and Bluetooth module")
 		(property "Reference" "U201"
-			(at 0 -8.65 180)
+			(at 0 -7.35 180)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "abb8588f-8157-4585-8631-171769a4998b")
@@ -32406,7 +32406,7 @@
 			(scale 1 1)
 		)
 		(property "Reference" "SW533"
-			(at -4.55 0 0)
+			(at 0 3.6 0)
 			(layer "F.SilkS")
 			(uuid "6173b044-33cf-4b5d-a1c3-f5f6353ced43")
 			(effects
@@ -37375,7 +37375,7 @@
 			(scale 1 1)
 		)
 		(property "Reference" "J401"
-			(at 2.3 8 0)
+			(at 3.25 7.4 0)
 			(layer "F.SilkS")
 			(uuid "f79145de-7c51-4b9c-872f-8588ccfaa8d9")
 			(effects
@@ -40558,7 +40558,7 @@
 		(descr "Light Touch Switch, 2.2 N, https://www3.panasonic.biz/ac/e_download/control/switch/light-touch/catalog/sw_lt_eng_3529s_side.pdf?f_cd=402906")
 		(tags "tactile switch")
 		(property "Reference" "SW201"
-			(at -2.15 -4.275 180)
+			(at 0 -4.3 180)
 			(layer "F.SilkS")
 			(uuid "684e5c61-dc0e-48af-8525-33a3311ad9e5")
 			(effects
@@ -46395,7 +46395,7 @@
 		(descr "Through hole straight pin header, 1x06, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x06 2.54mm single row")
 		(property "Reference" "J201"
-			(at 2.57 6.35 90)
+			(at 0 15.27 90)
 			(layer "F.SilkS")
 			(uuid "fe4fd285-09e3-4220-8720-4283553abd38")
 			(effects
@@ -47217,7 +47217,7 @@
 			(scale 1 1)
 		)
 		(property "Reference" "ENC502"
-			(at 0 -11.25 0)
+			(at 0 10.7 0)
 			(layer "F.SilkS")
 			(uuid "4a55c1fc-e421-4caf-91dc-1676308a8819")
 			(effects
@@ -50761,7 +50761,7 @@
 			(scale 1 1)
 		)
 		(property "Reference" "ENC501"
-			(at -7.95 0.25 0)
+			(at -3.225 10.7 0)
 			(layer "F.SilkS")
 			(uuid "570d3456-4301-425c-af04-f293403e0ba1")
 			(effects
