@@ -5563,6 +5563,24 @@
 		(at 314.96 45.72)
 		(uuid "981fbe85-7145-465c-b509-97dec2b962b3")
 	)
+	(bus_entry
+		(at 208.28 45.72)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6548a7c1-299f-4ebd-b8c2-f8c8e39839b2")
+	)
+	(bus_entry
+		(at 208.28 48.26)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f512024-bb61-4d0c-9e71-a2376d37d402")
+	)
 	(wire
 		(pts
 			(xy 223.52 124.46) (xy 226.06 124.46)
@@ -5872,16 +5890,6 @@
 			(type default)
 		)
 		(uuid "2a246282-f946-4cd1-8b40-3947e5b5cabc")
-	)
-	(wire
-		(pts
-			(xy 193.04 43.18) (xy 213.36 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2b741803-fe22-4e78-97a7-c7cfa45678c8")
 	)
 	(wire
 		(pts
@@ -6533,6 +6541,16 @@
 		)
 		(uuid "9bcf86df-d3cd-441c-aaf8-d14231a5cdf0")
 	)
+	(bus
+		(pts
+			(xy 203.2 43.18) (xy 208.28 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e558a72-1361-4572-9873-4d6937de2b7f")
+	)
 	(wire
 		(pts
 			(xy 353.06 124.46) (xy 353.06 121.92)
@@ -6842,6 +6860,16 @@
 			(type default)
 		)
 		(uuid "ccbecbbf-a013-40c9-90ed-6656dbe8f934")
+	)
+	(bus
+		(pts
+			(xy 208.28 43.18) (xy 208.28 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d07583e7-827b-4e27-8a57-f1bf42e29563")
 	)
 	(wire
 		(pts
@@ -7183,16 +7211,6 @@
 		)
 		(uuid "feb2ab44-c03a-4d7c-8cb7-3477dcd7c92a")
 	)
-	(label "VBAT_SNS"
-		(at 210.82 60.96 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "0006f07d-d56d-4a34-87d4-c00dcee4afdd")
-	)
 	(label "CHG_EN1"
 		(at 157.48 129.54 0)
 		(effects
@@ -7203,16 +7221,6 @@
 		)
 		(uuid "0d052e38-f026-4307-89a8-1316f02ee5b2")
 	)
-	(label "CHG_STAT"
-		(at 210.82 66.04 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "13b5030a-53ec-44df-a9cd-1e5a315a70e0")
-	)
 	(label "USB.D_P"
 		(at 76.2 55.88 0)
 		(effects
@@ -7222,16 +7230,6 @@
 			(justify left bottom)
 		)
 		(uuid "18592a10-c9c4-4004-8bba-e6b52124f4b0")
-	)
-	(label "CC_SNS"
-		(at 210.82 55.88 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "1bb8d987-7d85-45db-9d0f-f58b8be0844a")
 	)
 	(label "CHG_FAST"
 		(at 312.42 58.42 180)
@@ -7252,16 +7250,6 @@
 			(justify left bottom)
 		)
 		(uuid "246ee408-68a4-4bec-9ae1-d2bf4f63a71a")
-	)
-	(label "CHG_FAST"
-		(at 210.82 71.12 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "555a7a2d-bcf5-4dcd-9897-6aeb27149993")
 	)
 	(label "CC2"
 		(at 111.76 58.42 180)
@@ -7313,16 +7301,6 @@
 		)
 		(uuid "6468ed95-93e6-4710-b112-b38652c3d9d0")
 	)
-	(label "ROOM"
-		(at 213.36 43.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "67bd70b6-dbc9-4933-aba1-a9a040f81eb2")
-	)
 	(label "USB.D_N"
 		(at 223.52 50.8 0)
 		(effects
@@ -7352,16 +7330,6 @@
 			(justify left bottom)
 		)
 		(uuid "783f3b2d-15da-4a6d-84df-03a5f11fda53")
-	)
-	(label "ROOM"
-		(at 193.04 43.18 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "7edc2cdc-1d1c-496e-9e4f-b2a3a3627222")
 	)
 	(label "CHG_FAST"
 		(at 223.52 71.12 0)
@@ -7443,26 +7411,6 @@
 		)
 		(uuid "afd7d3cc-a787-4b8a-979d-7041e1f67c8f")
 	)
-	(label "USB.D_N"
-		(at 210.82 50.8 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b5a94073-ae58-48e4-9f53-6215b86634b8")
-	)
-	(label "USB.D_P"
-		(at 210.82 48.26 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b78463f0-58eb-4196-a305-ea0342e5a09d")
-	)
 	(label "CHG_STAT"
 		(at 223.52 66.04 0)
 		(effects
@@ -7522,6 +7470,61 @@
 			(justify left bottom)
 		)
 		(uuid "fc046dfd-9e3a-442d-8f50-c54b4b82ae0c")
+	)
+	(hierarchical_label "USB{D_P D_N}"
+		(shape passive)
+		(at 203.2 43.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1c430440-4659-46e3-b396-ec358c000aca")
+	)
+	(hierarchical_label "CHG_STAT"
+		(shape passive)
+		(at 210.82 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5c62e4a7-6330-4bf4-924c-a15aa083c12f")
+	)
+	(hierarchical_label "CC_SNS"
+		(shape passive)
+		(at 210.82 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5e9fd205-134b-4f6c-94c3-9d191a72425a")
+	)
+	(hierarchical_label "CHG_FAST"
+		(shape passive)
+		(at 210.82 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "913c4474-d332-4aca-923c-f7fee9158fa8")
+	)
+	(hierarchical_label "VBAT_SNS"
+		(shape passive)
+		(at 210.82 60.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9fa232a0-8fd6-4532-852f-aa861da7264e")
 	)
 	(symbol
 		(lib_name "Device:Thermistor_NTC")

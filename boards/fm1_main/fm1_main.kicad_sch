@@ -288,7 +288,7 @@
 				(justify left top)
 			)
 		)
-		(pin "USB{D_P D_N}" bidirectional
+		(pin "USB{D_P D_N}" passive
 			(at 68.58 58.42 0)
 			(uuid "363537ad-5555-49df-855a-450fd0a1b409")
 			(effects
@@ -298,7 +298,7 @@
 				(justify right)
 			)
 		)
-		(pin "CC_SNS" output
+		(pin "CC_SNS" passive
 			(at 68.58 66.04 0)
 			(uuid "3d6148c6-e6b0-4634-8e20-bc6ff6ab56b8")
 			(effects
@@ -308,7 +308,7 @@
 				(justify right)
 			)
 		)
-		(pin "VBAT_SNS" output
+		(pin "VBAT_SNS" passive
 			(at 68.58 73.66 0)
 			(uuid "8d5c131d-e6ef-429d-a183-b89d84ebef14")
 			(effects
@@ -318,7 +318,7 @@
 				(justify right)
 			)
 		)
-		(pin "CHG_STAT" output
+		(pin "CHG_STAT" passive
 			(at 68.58 96.52 0)
 			(uuid "c5d836b2-cf06-4818-ad5a-387bd2a9ae6e")
 			(effects
@@ -328,7 +328,7 @@
 				(justify right)
 			)
 		)
-		(pin "CHG_FAST" input
+		(pin "CHG_FAST" passive
 			(at 68.58 104.14 0)
 			(uuid "8df4ec87-9977-42c4-b88a-4a28467230ad")
 			(effects
