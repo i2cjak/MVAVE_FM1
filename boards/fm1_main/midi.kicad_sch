@@ -1808,16 +1808,6 @@
 		)
 		(uuid "7cfd90fc-1db0-4a44-a02a-f91a197c3bf1")
 	)
-	(label "MIDI_RX"
-		(at 71.12 99.06 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "8da2ace1-71c6-46f2-ab64-09cc30d7bb1e")
-	)
 	(symbol
 		(lib_name "power:+3V3")
 		(lib_id "power:+3V3")

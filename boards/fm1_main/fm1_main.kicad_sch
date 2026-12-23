@@ -96,6 +96,17 @@
 		)
 		(uuid "433e24d2-9787-4211-baab-a108718ab723")
 	)
+	(hierarchical_label "MIDI_RX"
+		(shape passive)
+		(at 71.12 99.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "969addca-6896-456c-b3db-03352ac4024f")
+	)
 	(sheet
 		(at 223.52 25.4)
 		(size 50.8 30.48)
