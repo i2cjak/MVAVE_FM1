@@ -852,6 +852,26 @@
     [
       "664db632-20aa-425a-a0de-1cb0b5e6db8a",
       "MIDI in"
+    ],
+    [
+      "5dde8abf-1203-4318-bd65-9bb5ce0afed2",
+      "Power"
+    ],
+    [
+      "3e911555-cdb0-41e4-bb51-cf43ea1fa457",
+      "MCU"
+    ],
+    [
+      "36c462d0-c5dc-4b5e-b302-0403773e2b63",
+      "Audio"
+    ],
+    [
+      "be5915e1-478b-4685-ba3b-f312d78e09fd",
+      "Display"
+    ],
+    [
+      "bc505609-6dfe-4aa8-900a-c58b17b1c6dc",
+      "Controls"
     ]
   ],
   "text_variables": {},

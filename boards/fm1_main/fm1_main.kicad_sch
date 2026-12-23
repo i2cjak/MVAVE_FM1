@@ -12,6 +12,341 @@
 	)
 	(lib_symbols)
 	(sheet
+		(at 223.52 25.4)
+		(size 50.8 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "36c462d0-c5dc-4b5e-b302-0403773e2b63")
+		(property "Sheetname" "Audio"
+			(at 223.52 24.6884 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "audio.kicad_sch"
+			(at 223.52 56.4646 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "I2S{MCLK BCLK LRCK DOUT}" input
+			(at 223.52 33.02 180)
+			(uuid "05673df8-5499-4562-8f5d-f5af28ae2c54")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HP_EN" input
+			(at 223.52 40.64 180)
+			(uuid "114f689d-d691-4b72-8762-005d31a9942a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPK_EN" input
+			(at 223.52 48.26 180)
+			(uuid "7e54fc97-fa60-4d3b-bf1f-11caccd76d3e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HP_DET" output
+			(at 274.32 40.64 0)
+			(uuid "3b9a91c3-2e1a-4b91-bf67-263286a67132")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "fm1_main"
+				(path "/d7668a66-afe7-44a0-b0e9-cfa86f0e7a50"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 114.3 25.4)
+		(size 63.5 106.68)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3e911555-cdb0-41e4-bb51-cf43ea1fa457")
+		(property "Sheetname" "MCU"
+			(at 114.3 24.6884 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu.kicad_sch"
+			(at 114.3 132.6646 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "MIDI_RX" input
+			(at 114.3 33.02 180)
+			(uuid "459ddea4-6c94-4bd9-a105-140685c9033d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB{D_P D_N}" bidirectional
+			(at 114.3 58.42 180)
+			(uuid "71204941-2bc8-496e-b8df-ad722113f493")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CC_SNS" input
+			(at 114.3 66.04 180)
+			(uuid "a397efb3-69ad-4147-a900-25a2906490f2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VBAT_SNS" input
+			(at 114.3 73.66 180)
+			(uuid "4e371674-abf2-49c0-b2e5-99be66c871da")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2S{MCLK BCLK LRCK DOUT}" output
+			(at 177.8 33.02 0)
+			(uuid "6c723a47-ae13-43d8-8042-e5ba23698200")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HP_EN" output
+			(at 177.8 40.64 0)
+			(uuid "ea970adf-4d38-4a49-acc6-dd4b646a08f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPK_EN" output
+			(at 177.8 48.26 0)
+			(uuid "a715cf7b-5d8c-4792-96be-d7b1522a6678")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TFT{SCLK MOSI CS DC RST BL}" output
+			(at 177.8 76.2 0)
+			(uuid "85fde61e-16b8-42f0-a4ff-af94d46c78b0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "KB{SCK MOSI MISO LATCH}" bidirectional
+			(at 177.8 93.98 0)
+			(uuid "a950770a-6fbd-4061-9bf7-480c040f10ac")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ENC{A1 B1 A2 B2 A3 B3 A4 B4}" input
+			(at 177.8 101.6 0)
+			(uuid "4d40cdc5-52ca-4ebd-9a7a-8d28182fb7cf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VOL" input
+			(at 177.8 109.22 0)
+			(uuid "e09c3f3b-bb7d-45f7-9d74-096cfad8dd76")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "fm1_main"
+				(path "/d7668a66-afe7-44a0-b0e9-cfa86f0e7a50"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 17.78 50.8)
+		(size 50.8 58.42)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5dde8abf-1203-4318-bd65-9bb5ce0afed2")
+		(property "Sheetname" "Power"
+			(at 17.78 50.0884 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 17.78 109.8046 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "USB{D_P D_N}" bidirectional
+			(at 68.58 58.42 0)
+			(uuid "363537ad-5555-49df-855a-450fd0a1b409")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CC_SNS" output
+			(at 68.58 66.04 0)
+			(uuid "3d6148c6-e6b0-4634-8e20-bc6ff6ab56b8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VBAT_SNS" output
+			(at 68.58 73.66 0)
+			(uuid "8d5c131d-e6ef-429d-a183-b89d84ebef14")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CHG_STAT" output
+			(at 68.58 96.52 0)
+			(uuid "c5d836b2-cf06-4818-ad5a-387bd2a9ae6e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CHG_FAST" input
+			(at 68.58 104.14 0)
+			(uuid "8df4ec87-9977-42c4-b88a-4a28467230ad")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "fm1_main"
+				(path "/d7668a66-afe7-44a0-b0e9-cfa86f0e7a50"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 17.78 25.4)
 		(size 50.8 17.78)
 		(exclude_from_sim no)
@@ -62,6 +397,166 @@
 			(project "fm1_main"
 				(path "/d7668a66-afe7-44a0-b0e9-cfa86f0e7a50"
 					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 223.52 88.9)
+		(size 50.8 48.26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "bc505609-6dfe-4aa8-900a-c58b17b1c6dc")
+		(property "Sheetname" "Controls"
+			(at 223.52 88.1884 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "controls.kicad_sch"
+			(at 223.52 137.7446 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "KB{SCK MOSI MISO LATCH}" bidirectional
+			(at 223.52 93.98 180)
+			(uuid "055bcf50-e056-48b7-a373-08d9f8a47344")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ENC{A1 B1 A2 B2 A3 B3 A4 B4}" output
+			(at 223.52 101.6 180)
+			(uuid "6418a85b-a348-439e-8681-1130d76b372c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VOL" output
+			(at 223.52 109.22 180)
+			(uuid "2f6f524a-3533-4752-915d-591b16151906")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CHG_STAT" input
+			(at 223.52 124.46 180)
+			(uuid "f3e6a281-fbf8-4187-8b57-ac381da3508c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CHG_FAST" output
+			(at 223.52 132.08 180)
+			(uuid "4cce51d8-78a1-472b-9691-90157cdbe592")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HP_DET" input
+			(at 274.32 116.84 0)
+			(uuid "2a1c591f-1af5-4977-9900-4ffda2edcae9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "fm1_main"
+				(path "/d7668a66-afe7-44a0-b0e9-cfa86f0e7a50"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 223.52 66.04)
+		(size 50.8 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "be5915e1-478b-4685-ba3b-f312d78e09fd")
+		(property "Sheetname" "Display"
+			(at 223.52 65.3284 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "display.kicad_sch"
+			(at 223.52 81.8646 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "TFT{SCLK MOSI CS DC RST BL}" input
+			(at 223.52 76.2 180)
+			(uuid "8bb4bbea-18a5-4857-884f-1981068a1252")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "fm1_main"
+				(path "/d7668a66-afe7-44a0-b0e9-cfa86f0e7a50"
+					(page "6")
 				)
 			)
 		)
