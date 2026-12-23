@@ -37375,7 +37375,7 @@
 			(scale 1 1)
 		)
 		(property "Reference" "J401"
-			(at 3.25 7.4 0)
+			(at -7.15 -0.225 0)
 			(layer "F.SilkS")
 			(uuid "f79145de-7c51-4b9c-872f-8588ccfaa8d9")
 			(effects
@@ -40558,7 +40558,7 @@
 		(descr "Light Touch Switch, 2.2 N, https://www3.panasonic.biz/ac/e_download/control/switch/light-touch/catalog/sw_lt_eng_3529s_side.pdf?f_cd=402906")
 		(tags "tactile switch")
 		(property "Reference" "SW201"
-			(at 0 -4.3 180)
+			(at -5.325 0.681 180)
 			(layer "F.SilkS")
 			(uuid "684e5c61-dc0e-48af-8525-33a3311ad9e5")
 			(effects
