@@ -15,7 +15,7 @@
     {
      "ref": "J601",
      "lib": "fm1:ER-TFT013-1_FPC24",
-     "value": "TFT 1.3in 240x240",
+     "value": "ER-TFT013-1",
      "at": [
       0,
       0
