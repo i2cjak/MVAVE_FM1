@@ -11,6 +11,296 @@
 		(comment 1 "6-operator, 12-voice FM synthesizer: ESP32-S3, I2S audio, USB audio + MIDI, BLE MIDI, TRS MIDI in")
 	)
 	(lib_symbols)
+	(bus
+		(pts
+			(xy 177.8 101.6) (xy 223.52 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07b00346-e989-49bf-a4cb-8a80f04480eb")
+	)
+	(wire
+		(pts
+			(xy 68.58 33.02) (xy 114.3 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ff26ee0-7e7e-4c53-a3ec-d2e16da2c8f4")
+	)
+	(bus
+		(pts
+			(xy 177.8 33.02) (xy 223.52 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1fb41815-0c6e-4ad8-80e0-df545a71022a")
+	)
+	(bus
+		(pts
+			(xy 177.8 76.2) (xy 223.52 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3324b6a7-918c-4f7b-8e9e-c7a99ef62f28")
+	)
+	(wire
+		(pts
+			(xy 177.8 109.22) (xy 223.52 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a020840-79af-453d-b36a-d3f14af7bca0")
+	)
+	(bus
+		(pts
+			(xy 177.8 93.98) (xy 223.52 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67016632-95d8-40f6-a92f-cc4550f34b90")
+	)
+	(wire
+		(pts
+			(xy 68.58 96.52) (xy 96.52 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d5d3f7e-0223-4900-9693-473e5727de74")
+	)
+	(wire
+		(pts
+			(xy 68.58 66.04) (xy 114.3 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72dfc85a-e5b4-4f38-ae89-9b4f19b97b64")
+	)
+	(wire
+		(pts
+			(xy 88.9 149.86) (xy 213.36 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "773edeb0-a25c-487d-b57b-eb3b24876e9d")
+	)
+	(wire
+		(pts
+			(xy 96.52 96.52) (xy 96.52 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "897830c7-d0cf-4c1c-af6e-1c2cf41e540c")
+	)
+	(wire
+		(pts
+			(xy 281.94 40.64) (xy 281.94 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8fd59d65-2445-4eea-bf8b-7974df63bb50")
+	)
+	(wire
+		(pts
+			(xy 96.52 142.24) (xy 205.74 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "946651c8-a104-46bf-a825-c6c923bce3d7")
+	)
+	(wire
+		(pts
+			(xy 205.74 124.46) (xy 223.52 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8af9856-ec44-4682-8e5b-d1e4d0dfd3ad")
+	)
+	(wire
+		(pts
+			(xy 281.94 116.84) (xy 274.32 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c24e1bcc-0dc1-4a9c-bad5-5f5258804f0b")
+	)
+	(wire
+		(pts
+			(xy 68.58 73.66) (xy 114.3 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3f6c653-5921-4b72-996b-d4926c8a484c")
+	)
+	(wire
+		(pts
+			(xy 177.8 48.26) (xy 223.52 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca0f42e0-f3d7-41ba-a4d6-06b067123fb3")
+	)
+	(wire
+		(pts
+			(xy 88.9 104.14) (xy 88.9 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d33fd0b3-4890-48bf-a17e-eccc5989c7ac")
+	)
+	(bus
+		(pts
+			(xy 68.58 58.42) (xy 114.3 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db6f2b1c-8499-44e4-9d65-cd43d8e1d9b2")
+	)
+	(wire
+		(pts
+			(xy 177.8 40.64) (xy 223.52 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc443820-65b9-4c1c-8963-c53e1d0f4506")
+	)
+	(wire
+		(pts
+			(xy 274.32 40.64) (xy 281.94 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed32eac1-9f6f-4091-82e8-a34d43624075")
+	)
+	(wire
+		(pts
+			(xy 213.36 149.86) (xy 213.36 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4c113fb-d417-4e8a-9fa3-758471a382f0")
+	)
+	(wire
+		(pts
+			(xy 68.58 104.14) (xy 88.9 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7307e07-ed7f-4eef-8094-847751914642")
+	)
+	(wire
+		(pts
+			(xy 213.36 132.08) (xy 223.52 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8c2639a-1313-4ed2-9db1-1cda179dde19")
+	)
+	(wire
+		(pts
+			(xy 205.74 142.24) (xy 205.74 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe80bcb1-cd70-4a4c-8b35-c719d98ace22")
+	)
+	(label "KB{SCK MOSI MISO LATCH}"
+		(at 185.42 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1a3723dc-2305-4244-b036-9d6f9fe8b336")
+	)
+	(label "USB{D_P D_N}"
+		(at 81.28 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "34eddc76-6fc0-4a31-95bf-58bc46190f77")
+	)
+	(label "TFT{SCLK MOSI CS DC RST BL}"
+		(at 185.42 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "74dd096c-4f3d-4a4e-b3a5-93e4e02dc4ee")
+	)
+	(label "I2S{MCLK BCLK LRCK DOUT}"
+		(at 185.42 33.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "88d18810-1348-48e9-8a82-f5b3d4587fad")
+	)
+	(label "ENC{A1 B1 A2 B2 A3 B3 A4 B4}"
+		(at 185.42 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f3868f10-01a6-4ffa-9f42-fefb4fd8b989")
+	)
 	(sheet
 		(at 223.52 25.4)
 		(size 50.8 30.48)
