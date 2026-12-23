@@ -710,7 +710,7 @@
       },
       {
         "netclass": "Power",
-        "pattern": "VSW"
+        "pattern": "*VSW"
       },
       {
         "netclass": "Power",
