@@ -2251,16 +2251,6 @@
 		)
 		(uuid "452f8d48-db81-4850-9e4d-c10fc775dbb7")
 	)
-	(label "TFT.BL"
-		(at 63.5 129.54 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "4edb4dd8-6180-4687-9c61-f290a9f9a816")
-	)
 	(label "TFT.SCLK"
 		(at 76.2 116.84 0)
 		(effects
@@ -2270,36 +2260,6 @@
 			(justify left bottom)
 		)
 		(uuid "5328ee63-087a-4ca1-a13b-867c23520a07")
-	)
-	(label "TFT.SCLK"
-		(at 63.5 116.84 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "5a8d3768-9f94-4971-9132-96c744d3121f")
-	)
-	(label "TFT.DC"
-		(at 63.5 124.46 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "62231909-4495-4392-8be4-475ca9f5ad90")
-	)
-	(label "TFT.RST"
-		(at 63.5 127 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "8ea56edf-bf9f-415f-8f02-1657bdb2efcd")
 	)
 	(label "TFT.DC"
 		(at 43.18 60.96 180)
@@ -2341,16 +2301,6 @@
 		)
 		(uuid "d324a56e-c92f-421a-bfd5-71c60b0764cc")
 	)
-	(label "TFT.MOSI"
-		(at 63.5 119.38 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d404937c-d01e-46c6-838d-f273dc78c075")
-	)
 	(label "TFT.SCLK"
 		(at 43.18 58.42 180)
 		(effects
@@ -2360,16 +2310,6 @@
 			(justify right bottom)
 		)
 		(uuid "d61feb01-12e6-45be-82ab-f4a158283c23")
-	)
-	(label "TFT.CS"
-		(at 63.5 121.92 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d8bc83c8-9bf3-4a95-8335-acd238099ca9")
 	)
 	(label "TFT.MOSI"
 		(at 43.18 63.5 180)
