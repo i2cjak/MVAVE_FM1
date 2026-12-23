@@ -58450,16 +58450,6 @@
 		(layer "Edge.Cuts")
 		(uuid "c0928815-d06c-449a-9705-80332838af3b")
 	)
-	(gr_text "CHG"
-		(at 87.2 50.95 0)
-		(layer "F.SilkS")
-		(uuid "ed68cf65-63ad-4435-954c-1626a771b56e")
-		(effects
-			(font
-				(size 1 1)
-			)
-		)
-	)
 	(gr_text "+"
 		(at 87.9 76.9 0)
 		(layer "F.SilkS")
@@ -58484,26 +58474,6 @@
 		(at 89.9 76.9 0)
 		(layer "F.SilkS")
 		(uuid "3019bf11-e585-426f-a27e-15fc397fa00b")
-		(effects
-			(font
-				(size 1 1)
-			)
-		)
-	)
-	(gr_text "USB"
-		(at 90.4 50.95 0)
-		(layer "F.SilkS")
-		(uuid "24f3e668-e409-493a-8bdc-bbcca860b7f9")
-		(effects
-			(font
-				(size 1 1)
-			)
-		)
-	)
-	(gr_text "ON"
-		(at 93.6 50.95 0)
-		(layer "F.SilkS")
-		(uuid "aa9ff3d9-c13d-4eef-a1c0-e95b022bd47d")
 		(effects
 			(font
 				(size 1 1)
