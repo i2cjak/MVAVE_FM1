@@ -1,0 +1,18 @@
+{
+  "kind": "pcb",
+  "name": "FM1 mainboard rev A",
+  "source": "fm1_main.kicad_pcb",
+  "qty": 5,
+  "options": {
+    "layers": 4,
+    "thickness_mm": 1.6,
+    "color": "green",
+    "finish": "enig",
+    "copper_oz": 1
+  },
+  "features": {
+    "width_mm": 156.5,
+    "height_mm": 91.5,
+    "min_drill_mm": 0.2
+  }
+}

@@ -1,0 +1,131 @@
+{
+ "_about": "Placement corrections: rotation (deg, CCW) and origin shift (mm, footprint frame, y down) from KiCad's footprint to the fab's library footprint of the same part. Derived 2026-12-22 by aligning the pads of both footprints; polarised two-pin parts checked by pin name. Parts not listed need none.",
+ "parts": {
+  "C143790": {
+   "mpn": "PEC11R-4215F-S0024",
+   "rot": 0,
+   "dx": 0,
+   "dy": 0.25
+  },
+  "C15127": {
+   "mpn": "AO3401A",
+   "rot": 180,
+   "dx": 0,
+   "dy": 0
+  },
+  "C165948": {
+   "mpn": "TYPE-C-31-M-12",
+   "rot": 0,
+   "dx": 0,
+   "dy": -1.57
+  },
+  "C173752": {
+   "mpn": "S2B-PH-K-S(LF)(SN)",
+   "rot": 180,
+   "dx": 1.0,
+   "dy": 0
+  },
+  "C20917": {
+   "mpn": "AO3400A",
+   "rot": 180,
+   "dx": 0,
+   "dy": 0
+  },
+  "C209779": {
+   "mpn": "RK09K1130A5R",
+   "rot": 0,
+   "dx": 0,
+   "dy": 3.5
+  },
+  "C25501": {
+   "mpn": "4D02WGJ0330TCE",
+   "rot": 90,
+   "dx": 0,
+   "dy": 0
+  },
+  "C2913202": {
+   "mpn": "ESP32-S3-WROOM-1-N16R8",
+   "rot": 0,
+   "dx": 0,
+   "dy": 3.62
+  },
+  "C29718": {
+   "mpn": "4D03WGJ0103T5E",
+   "rot": 270,
+   "dx": 0,
+   "dy": 0
+  },
+  "C2986030": {
+   "mpn": "19-217/G7C-AN1P2/6T",
+   "rot": 180,
+   "dx": 0,
+   "dy": 0
+  },
+  "C33233": {
+   "mpn": "PAM8908JER",
+   "rot": 270,
+   "dx": 0,
+   "dy": 0
+  },
+  "C41417669": {
+   "mpn": "CJC4344H",
+   "rot": 270,
+   "dx": 0,
+   "dy": 0
+  },
+  "C431540": {
+   "mpn": "MSK12C02",
+   "rot": 0,
+   "dx": 0,
+   "dy": -0.25
+  },
+  "C485517": {
+   "mpn": "TLV75733PDBVR",
+   "rot": 270,
+   "dx": 0,
+   "dy": 0
+  },
+  "C5948": {
+   "mpn": "74HC595PW,118",
+   "rot": 270,
+   "dx": 0,
+   "dy": 0
+  },
+  "C7430468": {
+   "mpn": "ZX-MX1.25-2PWT",
+   "rot": 0,
+   "dx": 0,
+   "dy": -0.97
+  },
+  "C7519": {
+   "mpn": "USBLC6-2SC6",
+   "rot": 270,
+   "dx": 0,
+   "dy": 0
+  },
+  "C78589": {
+   "mpn": "H11L1S(TA)",
+   "rot": 270,
+   "dx": 0,
+   "dy": 0
+  },
+  "C80670": {
+   "mpn": "LP5907MFX-3.3/NOPB",
+   "rot": 180,
+   "dx": 0,
+   "dy": 0
+  },
+  "C80696": {
+   "mpn": "74HC165PW,118",
+   "rot": 270,
+   "dx": 0,
+   "dy": 0
+  },
+  "C910544": {
+   "mpn": "MAX98357AETE+T",
+   "rot": 270,
+   "dx": 0,
+   "dy": 0
+  }
+ }
+}

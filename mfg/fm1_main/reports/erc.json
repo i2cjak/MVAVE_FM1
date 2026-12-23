@@ -1,0 +1,67 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-22T20:15:58",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.99.0",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/d7668a66-afe7-44a0-b0e9-cfa86f0e7a50",
+            "violations": []
+        },
+        {
+            "path": "/MIDI in/",
+            "uuid_path": "/d7668a66-afe7-44a0-b0e9-cfa86f0e7a50/664db632-20aa-425a-a0de-1cb0b5e6db8a",
+            "violations": []
+        },
+        {
+            "path": "/Power/",
+            "uuid_path": "/d7668a66-afe7-44a0-b0e9-cfa86f0e7a50/5dde8abf-1203-4318-bd65-9bb5ce0afed2",
+            "violations": []
+        },
+        {
+            "path": "/MCU/",
+            "uuid_path": "/d7668a66-afe7-44a0-b0e9-cfa86f0e7a50/3e911555-cdb0-41e4-bb51-cf43ea1fa457",
+            "violations": []
+        },
+        {
+            "path": "/Audio/",
+            "uuid_path": "/d7668a66-afe7-44a0-b0e9-cfa86f0e7a50/36c462d0-c5dc-4b5e-b302-0403773e2b63",
+            "violations": []
+        },
+        {
+            "path": "/Display/",
+            "uuid_path": "/d7668a66-afe7-44a0-b0e9-cfa86f0e7a50/be5915e1-478b-4685-ba3b-f312d78e09fd",
+            "violations": []
+        },
+        {
+            "path": "/Controls/",
+            "uuid_path": "/d7668a66-afe7-44a0-b0e9-cfa86f0e7a50/bc505609-6dfe-4aa8-900a-c58b17b1c6dc",
+            "violations": []
+        }
+    ],
+    "source": "fm1_main.kicad_sch"
+}
