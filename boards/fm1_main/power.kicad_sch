@@ -5689,6 +5689,16 @@
 		)
 		(uuid "1553ef8a-814c-4e37-bec6-0912073b5668")
 	)
+	(bus
+		(pts
+			(xy 203.2 43.18) (xy 208.28 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15c3b4d6-3eef-451f-b530-65f166186d73")
+	)
 	(wire
 		(pts
 			(xy 236.22 187.96) (xy 236.22 190.5)
@@ -6981,16 +6991,6 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 43.18) (xy 213.36 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e4d5a773-a051-430e-9fbe-73290772456e")
-	)
-	(wire
-		(pts
 			(xy 307.34 73.66) (xy 307.34 76.2)
 		)
 		(stroke
@@ -7119,6 +7119,16 @@
 		)
 		(uuid "f8c8b1b9-6200-4c31-8d70-1c9dee761c1c")
 	)
+	(bus
+		(pts
+			(xy 208.28 43.18) (xy 208.28 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f93b9ae4-edb6-4d91-9336-8c39d140c9e7")
+	)
 	(wire
 		(pts
 			(xy 314.96 58.42) (xy 312.42 58.42)
@@ -7169,26 +7179,6 @@
 		)
 		(uuid "11cd748e-ebc8-478a-8fa8-1bee154f31b0")
 	)
-	(label "CHG_STAT"
-		(at 210.82 66.04 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "19ecf4a8-f07b-4236-b134-d5b6be8f8d99")
-	)
-	(label "CHG_FAST"
-		(at 210.82 71.12 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2e403595-95fa-4d1e-b4c5-8209afe63087")
-	)
 	(label "CHG_EN1"
 		(at 157.48 129.54 0)
 		(effects
@@ -7208,16 +7198,6 @@
 			(justify left bottom)
 		)
 		(uuid "3aa23565-42f3-4196-99e0-6b2194973029")
-	)
-	(label "ROOM"
-		(at 213.36 43.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "40b8939b-193e-4590-bbff-eae9db44fa5e")
 	)
 	(label "PGOOD_N"
 		(at 35.56 132.08 180)
@@ -7369,26 +7349,6 @@
 		)
 		(uuid "a7efc55e-f582-4e48-8c95-7c5a4c911563")
 	)
-	(label "VBAT_SNS"
-		(at 210.82 60.96 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a8624c9a-1f6e-4888-858e-750afe2178a2")
-	)
-	(label "CC_SNS"
-		(at 210.82 55.88 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a95916cd-46de-416e-a69c-0ffec2c491a1")
-	)
 	(label "BAT_IN"
 		(at 241.3 132.08 270)
 		(effects
@@ -7399,16 +7359,6 @@
 		)
 		(uuid "a9f32d73-e891-42d7-a322-37aececbb47a")
 	)
-	(label "USB.D_N"
-		(at 210.82 50.8 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a9f8ef96-e58e-4b20-9872-270de7a88111")
-	)
 	(label "CHG_N"
 		(at 35.56 121.92 180)
 		(effects
@@ -7418,16 +7368,6 @@
 			(justify right bottom)
 		)
 		(uuid "b530b27b-9287-45ee-9032-a41e0612a172")
-	)
-	(label "USB.D_P"
-		(at 210.82 48.26 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b5a15127-a80a-4cb1-86bc-39463fa8b855")
 	)
 	(label "CC2"
 		(at 45.72 45.72 0)
@@ -7459,16 +7399,6 @@
 		)
 		(uuid "d4da43dc-64ca-4b50-9992-f610486decec")
 	)
-	(label "ROOM"
-		(at 193.04 43.18 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d69e31a9-e6e6-4e06-b961-6eafbe2744c8")
-	)
 	(label "USB.D_P"
 		(at 223.52 48.26 0)
 		(effects
@@ -7478,6 +7408,61 @@
 			(justify left bottom)
 		)
 		(uuid "f73e88ea-c4e7-43c9-919f-963236168a98")
+	)
+	(hierarchical_label "CHG_FAST"
+		(shape passive)
+		(at 210.82 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0eabbb5b-9e05-4b17-b3a5-495cf5b89838")
+	)
+	(hierarchical_label "USB{D_P D_N}"
+		(shape passive)
+		(at 203.2 43.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2c696dc1-b82b-4092-a116-f4b1c41c075f")
+	)
+	(hierarchical_label "CC_SNS"
+		(shape passive)
+		(at 210.82 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2f1168a0-79b2-4948-952e-db964862ec89")
+	)
+	(hierarchical_label "VBAT_SNS"
+		(shape passive)
+		(at 210.82 60.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ac772d4b-7167-4aa5-984e-35831952326b")
+	)
+	(hierarchical_label "CHG_STAT"
+		(shape passive)
+		(at 210.82 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f55c23a9-6dcb-4b5a-beda-c2f435820e83")
 	)
 	(symbol
 		(lib_name "Device:R_Small_US")
